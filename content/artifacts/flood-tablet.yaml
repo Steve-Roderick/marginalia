@@ -1,0 +1,74 @@
+id: flood-tablet
+volume: 3
+volume_title: "Frail Ink & Stubborn Matter"
+volume_total: 4
+order: 1
+bm_registration: "K.3375"
+bm_number: "BM K.3375"
+title: "The Flood Tablet (Gilgamesh XI)"
+date_display: "7th century BC"
+origin: "Library of Ashurbanipal, Nineveh (Iraq)"
+dimensions: "15.2 × 13.3 × 3.2 cm · Baked clay"
+license: "CC BY-NC-SA 4.0"
+
+media:
+  src: "/artifacts/flood-tablet.webp"
+  width: 1500
+  height: 1616
+  alt: "Fragmentary baked clay tablet divided into narrow columns of fine Neo-Assyrian cuneiform, with a diagonal break across its surface."
+  photo_credit: "Photograph by Mike Peel (Wikimedia Commons, CC BY-SA 4.0)."
+  object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
+
+blind_look:
+  prompt: "Before you know which ancient catastrophe is crammed into these hairline wedges: imagine being a Victorian clerk dusting off this broken clay—and realizing it rewrites Genesis."
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+
+close_read:
+  source_language: "Standard Babylonian Cuneiform (Epic of Gilgamesh, Tablet XI)"
+  translator: "Andrew George / Maureen Gallery Kovacs"
+  beats:
+    - id: "build-the-boat"
+      label: "Column I · Tear Down the House"
+      camera: { x: 0.3, y: 0.36, scale: 2.4 }
+      text: "‘Reed hut, reed hut! Wall, wall! O man of Shuruppak, son of Ubara-Tutu: tear down your house and build a boat! Abandon wealth and seek living beings! Spurn possessions and keep alive living beings!’"
+      highlights:
+        - phrase: "Reed hut, reed hut"
+          note: "Sworn to secrecy by the other gods, clever Ea whispers the warning to Utnapishtim’s reed wall so he isn’t technically breaking his oath."
+
+    - id: "gods-cowered"
+      label: "Column III · The Storm Terrifies Heaven"
+      camera: { x: 0.56, y: 0.48, scale: 2.5 }
+      text: "Even the gods were frightened by the Deluge; they retreated, ascending to the heaven of Anu. The gods were cowering like dogs, crouching by the outer wall."
+      highlights:
+        - phrase: "cowering like dogs"
+          note: "Unlike the serene majesty of Genesis, the Babylonian gods immediately lose control of their own flood and panic on the roof."
+
+    - id: "dove-and-raven"
+      label: "Column IV · The Birds & The Mountain"
+      camera: { x: 0.68, y: 0.68, scale: 2.55 }
+      text: "I sent forth a dove and released it. The dove went off, but came back to me; no perch was visible so it circled back to me. I sent forth a raven and released it. The raven went off, and saw the waters slither back; it eats, it scratches, it bobs, but does not circle back."
+      highlights:
+        - phrase: "sent forth a dove"
+          note: "When self-taught British Museum assistant George Smith cleaned the lime off this exact column in 1872, he realized he was reading the story of Noah’s Ark—written a thousand years earlier."
+
+unreliable_label:
+  camera: { x: 0.5, y: 0.5, scale: 1.35 }
+  official_text: "Part of a clay tablet inscribed in Neo-Assyrian cuneiform with Tablet XI of the Epic of Gilgamesh (the Flood Story). Excavated at Kouyunjik (Nineveh); deciphered by George Smith in 1872."
+  redactions:
+    - match: "deciphered by George Smith in 1872"
+      truth: "Upon reading the dove-and-flood lines, the normally shy Victorian banknote engraver jumped up in the British Museum workroom, shouted ‘I am the first man to read that after more than two thousand years of oblivion!’—and began tearing off his clothes in sheer ecstasy."
+    - match: "Part of a clay tablet"
+      truth: "The missing half of the flood story was still buried in Iraq—so the Daily Telegraph paid Smith £1,000 to sail to Nineveh, where he miraculously found the missing seventeen lines within five days of digging."
+
+echo:
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+  work_title: "Darkness (excerpt)"
+  author: "Lord Byron"
+  year: "1816"
+  lines:
+    - "The rivers, lakes, and ocean all stood still,"
+    - "And nothing stirr’d within their silent depths;"
+    - "Ships sailorless lay rotting on the sea,"
+    - "And their masts fell down piecemeal…"
+  commentary: "Every civilization tells itself that its oldest stories began with itself—until a palm-sized lump of baked Iraqi mud quietly hands back an earlier draft."
+  lingering_thought: "What story you grew up treating as an original might actually be a hand-me-down from a vanished world?"

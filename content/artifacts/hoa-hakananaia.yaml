@@ -1,0 +1,74 @@
+id: hoa-hakananaia
+volume: 2
+volume_title: "Stolen Gods & Borrowed Empires"
+volume_total: 4
+order: 4
+bm_registration: "1869,1005.1"
+bm_number: "Oc1869,1005.1"
+title: "Hoa Hakananai’a"
+date_display: "c. AD 1000–1200"
+origin: "Orongo, Rapa Nui (Easter Island)"
+dimensions: "242 × 96 × 47 cm · Four tons of basalt"
+license: "CC BY-NC-SA 4.0"
+
+media:
+  src: "/artifacts/hoa-hakananaia.webp"
+  width: 1800
+  height: 1211
+  alt: "Monumental dark grey basalt ancestor figure (moai) from Rapa Nui, with heavy overhanging brow, deep eye sockets, and long carved nose."
+  photo_credit: "Photograph by APK (Wikimedia Commons, CC BY 4.0)."
+  object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
+
+blind_look:
+  prompt: "Before you know how four tons of volcanic stone crossed half the planet: meet the heavy brow and hollow sockets. Does this face belong indoors?"
+  camera: { x: 0.5, y: 0.45, scale: 1.0 }
+
+close_read:
+  source_language: "Rapa Nui Oral Tradition & HMS Topaze Ship’s Log (1868)"
+  translator: "Jo Anne Van Tilburg / British Museum Archives"
+  beats:
+    - id: "basalt-face"
+      label: "Face · Rare Dark Flow Basalt"
+      camera: { x: 0.5, y: 0.34, scale: 2.3 }
+      text: "Unlike almost all the other nine hundred moai carved from soft yellow volcanic tuff, Hoa Hakananai’a was cut from dense, steel-hard basalt—originally painted in stark red and white mineral pigments."
+      highlights:
+        - phrase: "painted in stark red and white"
+          note: "Seawater washed the paint away when British sailors floated him out on a raft to HMS Topaze in November 1868, leaving only sober museum grey."
+
+    - id: "sacred-house"
+      label: "Torso · Once Buried Waist-Deep at Orongo"
+      camera: { x: 0.5, y: 0.64, scale: 2.2 }
+      text: "He did not stand on an open coastal platform. He stood buried up to his shoulders inside a dark stone house atop the volcanic rim of Orongo, watching over the island’s annual Birdman ceremony."
+      highlights:
+        - phrase: "Birdman ceremony"
+          note: "Centuries after his first carving, islanders re-carved his back with paddles, frigate birds, and sacred eggs—adapting an old ancestor to a new religion."
+
+    - id: "name-meaning"
+      label: "The Name · ‘Lost or Stolen Friend’"
+      camera: { x: 0.5, y: 0.42, scale: 1.85 }
+      text: "‘The natives gave us the name of the statue as Hoa-haka-nana-ia,’ noted ship’s surgeon John Linton Palmer in 1868—a Rapa Nui phrase translated ever since as ‘the hidden or stolen friend.’"
+      highlights:
+        - phrase: "hidden or stolen friend"
+          note: "His name already carried the wound of removal before the ship even weighed anchor for England."
+
+unreliable_label:
+  camera: { x: 0.5, y: 0.46, scale: 1.3 }
+  official_text: "Basalt ancestor figure (moai) from Orongo, Rapa Nui (Easter Island). Collected by Commodore Richard Powell of HMS Topaze in 1868 and presented to Queen Victoria, who donated it to the British Museum in 1869."
+  redactions:
+    - match: "Collected by Commodore Richard Powell of HMS Topaze in 1868"
+      truth: "Levered out of a sacred ceremonial stone house by five hundred sailors and islanders while Rapa Nui’s population was reeling from Peruvian slave raids and smallpox—without any formal treaty or consent."
+    - match: "presented to Queen Victoria, who donated it to the British Museum"
+      truth: "In 2018, Rapa Nui elders traveled to London and wept before him, asking for their ancestor’s return—offering to carve an exact replica in his place."
+
+echo:
+  camera: { x: 0.5, y: 0.46, scale: 1.0 }
+  work_title: "Ulysses (excerpt)"
+  author: "Alfred, Lord Tennyson"
+  year: "1842"
+  lines:
+    - "I am become a name;"
+    - "For always roaming with a hungry heart"
+    - "Much have I seen and known; cities of men"
+    - "And manners, climates, councils, governments…"
+  commentary: "Every museum placard speaks the calm verb ‘collected’—yet four tons of basalt standing under a London skylight still carries the gravity of a volcanic cliff nine thousand miles away."
+  lingering_thought: "When does keeping an object safe stop being care and start being captivity?"

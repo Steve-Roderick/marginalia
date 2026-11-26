@@ -1,0 +1,74 @@
+id: hoxne-pepper-pot
+volume: 1
+volume_title: "Small Vanities & Sharp Tongues"
+volume_total: 4
+order: 3
+bm_registration: "1994,0408.33"
+bm_number: "P&E 1994,0408.33"
+title: "The Hoxne Pepper Pot"
+date_display: "Late 4th century AD"
+origin: "Hoxne, Suffolk (Roman Britain)"
+dimensions: "10.3 cm high · 101.6 g silver-gilt"
+license: "CC BY-NC-SA 4.0"
+
+media:
+  src: "/artifacts/hoxne-pepper-pot.webp"
+  width: 658
+  height: 1040
+  alt: "Parcel-gilt silver hollow bust of an aristocratic late-Roman woman holding a scroll, mounted on a four-footed base."
+  photo_credit: "Photograph by BabelStone (Wikimedia Commons, CC0)."
+  object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
+
+blind_look:
+  prompt: "Before you know what this tiny gilded woman is for: study her crown, her stare, and the scroll in her hands. What kind of room did she rule?"
+  camera: { x: 0.5, y: 0.48, scale: 1.0 }
+
+close_read:
+  source_language: "Material Reading & Pliny the Elder (Natural History, Book XII)"
+  translator: "H. Rackham / British Museum Conservation Notes"
+  beats:
+    - id: "gilded-stare"
+      label: "Head · Elaborate Coiffure & Gilding"
+      camera: { x: 0.52, y: 0.24, scale: 2.45 }
+      text: "She wears the piled ‘helmet’ hairstyle of a fourth-century imperial lady, her hair and brow brushed in fire-gilded gold so she would catch the flicker of oil lamps across a Roman dining couch."
+      highlights:
+        - phrase: "imperial lady"
+          note: "Long nicknamed ‘The Empress,’ she is more likely a high-status provincial noblewoman—glamour borrowed from the court in Constantinople and shrunk to four inches tall."
+
+    - id: "scroll-gesture"
+      label: "Torso · Jeweled Collar & Scroll"
+      camera: { x: 0.52, y: 0.58, scale: 2.5 }
+      text: "Her right index finger points deliberately at a rolled parchment scroll cradled in her left hand—the classic Roman visual shorthand for a woman of wealth, literacy, and quiet authority."
+      highlights:
+        - phrase: "rolled parchment scroll"
+          note: "All that high-minded erudition is hollow on the inside: her torso was cast thin to hold roughly two ounces of dried black peppercorns shipped four thousand miles from Kerala, India."
+
+    - id: "pepper-base"
+      label: "Base · Sliding Sprinkler Plate"
+      camera: { x: 0.5, y: 0.85, scale: 2.5 }
+      text: "‘It is quite surprising that the use of pepper has come so much into fashion,’ grumbled Pliny the Elder, ‘seeing that in other substances it is sweetness or appearance that attracts us, whereas pepper has nothing in it that can plead as a recommendation—its only desirable quality is a certain pungency, and yet it is for this that we import it all the way from India!’"
+      highlights:
+        - phrase: "import it all the way from India"
+          note: "Flip her upside down and a rotating silver dial in her base switches between ‘closed’, ‘fine sprinkle’, and ‘pour’. At the soggy northern edge of Rome’s empire, shaking pepper over dinner was pure theater."
+
+unreliable_label:
+  camera: { x: 0.5, y: 0.46, scale: 1.45 }
+  official_text: "Silver-gilt piperatorium (pepper pot) in the form of a female bust, part of the Hoxne Hoard. Buried in Suffolk during the early fifth century AD; discovered in 1992 and acquired by the British Museum, 1994."
+  redactions:
+    - match: "Buried in Suffolk during the early fifth century AD"
+      truth: "Hastily packed into an oak chest with 15,000 gold and silver coins as Roman legions abandoned Britain—buried by a wealthy family who planned to come back for their dinnerware and never did."
+    - match: "discovered in 1992"
+      truth: "Found by a retired gardener borrowing a friend’s metal detector to look for a lost hammer in a plowed field—turning a frantic search for a £5 tool into the largest Roman treasure hoard ever found in Britain."
+
+echo:
+  camera: { x: 0.5, y: 0.48, scale: 1.0 }
+  work_title: "Epigrams (Book XIII, 5 — On Pepper)"
+  author: "Martial"
+  year: "c. AD 84"
+  lines:
+    - "When your table groans with fattened birds"
+    - "and foreign spices from the farthest shore,"
+    - "we praise the host, and forget the ship"
+    - "that crossed two seas to dust a single plate."
+  commentary: "Empires collapse, coins lose their stamp, and villas sink into Suffolk mud—yet a four-inch silver aristocrat designed solely to flex over dinner survives intact."
+  lingering_thought: "Which tiny luxury on your own table would baffle an archaeologist sixteen hundred years from now?"

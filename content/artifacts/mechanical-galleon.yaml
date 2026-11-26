@@ -1,0 +1,74 @@
+id: mechanical-galleon
+volume: 3
+volume_title: "Frail Ink & Stubborn Matter"
+volume_total: 4
+order: 4
+bm_registration: "1866,1030.1"
+bm_number: "MLA 1866,1030.1"
+title: "The Mechanical Galleon"
+date_display: "c. 1585"
+origin: "Augsburg, Germany (Hans Schlottheim)"
+dimensions: "100 × 76 cm · Gilded brass, iron & clockwork"
+license: "CC BY-NC-SA 4.0"
+
+media:
+  src: "/artifacts/mechanical-galleon.webp"
+  width: 1394
+  height: 1900
+  alt: "Ornate gilded brass Renaissance clockwork galleon with three tall masts, tiny metal sailors, trumpeters, and miniature deck cannons."
+  photo_credit: "Photograph by APK (Wikimedia Commons, CC BY 4.0)."
+  object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
+
+blind_look:
+  prompt: "Before you know what this gilded warship actually did on a Renaissance banquet table: scan the rigging and the deck. How many tiny lives are frozen mid-motion here?"
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+
+close_read:
+  source_language: "Augsburg Clockmaker’s Mechanism & Imperial Court Inventories"
+  translator: "British Museum Horology Notes (Hans Schlottheim, c. 1585)"
+  beats:
+    - id: "banquet-clock"
+      label: "Mainmast · The Hidden Clock & Organ"
+      camera: { x: 0.5, y: 0.44, scale: 2.35 }
+      text: "Hidden inside the gilded hull are three separate iron clockwork engines and a miniature bellows organ. On the hour, tiny sailors in the crow’s-nests struck the ship’s bells while drummers and trumpeters played a fanfare across the tablecloth."
+      highlights:
+        - phrase: "across the tablecloth"
+          note: "This wasn’t a static centerpiece: concealed iron wheels underneath the hull drove the three-foot warship straight down the banquet table toward the guest of honor."
+
+    - id: "bowing-electors"
+      label: "Stern Deck · The Emperor’s Tiny Parade"
+      camera: { x: 0.54, y: 0.64, scale: 2.55 }
+      text: "At the stern, seven miniature Prince-Electors marched on an endless concealed track before the seated Holy Roman Emperor Rudolf II—each pausing to bow mechanically before disappearing back behind the gilded screen."
+      highlights:
+        - phrase: "bow mechanically"
+          note: "In real life, Rudolf II’s empire was fracturing along religious lines and his nobles barely obeyed him; on his dinner table, at least, brass princes bowed on the hour."
+
+    - id: "gunpowder-cannons"
+      label: "Bow & Broadside · Live Miniature Artillery"
+      camera: { x: 0.36, y: 0.68, scale: 2.5 }
+      text: "At the climax of its voyage down the table, the brass galleon slowed to a halt—and fired real black-powder charges from its miniature deck cannons, filling the dining hall with sulfur smoke and applause."
+      highlights:
+        - phrase: "real black-powder charges"
+          note: "Built around 1585—just three years before the real Spanish Armada shattered against English and Irish rocks—a golden toy warship fired harmless smoke while real empires burned."
+
+unreliable_label:
+  camera: { x: 0.5, y: 0.5, scale: 1.35 }
+  official_text: "Automaton nef (table-clock in the form of a galleon) of gilt-brass and iron, attributed to Hans Schlottheim of Augsburg, c. 1585. Bequeathed to the British Museum by Octavius Morgan, 1866."
+  redactions:
+    - match: "table-clock in the form of a galleon"
+      truth: "A three-foot, smoke-belching, organ-playing, self-driving Renaissance flex—engineered to roll across royal wine-glasses and fire live gunpowder just to remind dinner guests who owned the clockwork."
+    - match: "attributed to Hans Schlottheim of Augsburg"
+      truth: "Inside the museum vitrine, its springs are now unwound and silent—leaving the most theatrical party trick of the sixteenth century permanently frozen in mid-voyage."
+
+echo:
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+  work_title: "To His Coy Mistress (excerpt)"
+  author: "Andrew Marvell"
+  year: "1681"
+  lines:
+    - "But at my back I always hear"
+    - "Time’s wingèd chariot hurrying near;"
+    - "And yonder all before us lie"
+    - "Deserts of vast eternity."
+  commentary: "Sixteenth-century princes tried to tame time by hiding its gears inside gilded toys that marched, played music, and bowed on command—yet the gears still stopped, and the time kept moving."
+  lingering_thought: "What glittering piece of technology on your desk right now is really just a fancier clockwork galleon?"

@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="vitrineGlow" cx="50%" cy="46%" r="60%">
+      <stop offset="0%" stop-color="#1D1B18" />
+      <stop offset="100%" stop-color="#0D0D0C" />
+    </radialGradient>
+  </defs>
+
+  <!-- Opaque obsidian darkroom canvas (iOS applies its own squircle mask) -->
+  <rect width="512" height="512" fill="url(#vitrineGlow)" />
+
+  <!-- Left editorial margin rule in vermilion -->
+  <line
+    x1="82"
+    y1="108"
+    x2="82"
+    y2="404"
+    stroke="#C84B31"
+    stroke-opacity="0.7"
+    stroke-width="6"
+    stroke-linecap="round"
+  />
+
+  <!-- Classical serif 'M' with a single clean center apex -->
+  <g fill="#EFEAE0">
+    <!-- Left & right vertical stems -->
+    <rect x="132" y="144" width="24" height="210" />
+    <rect x="356" y="144" width="28" height="210" />
+    <!-- Symmetric V diagonals meeting at a single sharp apex (256, 354) -->
+    <polygon points="146,144 176,144 256,308 336,144 366,144 256,354" />
+    <!-- Top & bottom fine serifs -->
+    <rect x="114" y="138" width="62" height="12" rx="2" />
+    <rect x="114" y="344" width="62" height="12" rx="2" />
+    <rect x="338" y="138" width="64" height="12" rx="2" />
+    <rect x="338" y="344" width="64" height="12" rx="2" />
+  </g>
+
+  <!-- Editorial vermilion marginalia underline -->
+  <line
+    x1="118"
+    y1="392"
+    x2="398"
+    y2="392"
+    stroke="#C84B31"
+    stroke-width="14"
+    stroke-linecap="round"
+  />
+
+  <!-- Small vermilion editorial dot in upper-right margin -->
+  <circle cx="424" cy="116" r="11" fill="#C84B31" />
+</svg>

@@ -1,0 +1,74 @@
+id: portland-vase
+volume: 3
+volume_title: "Frail Ink & Stubborn Matter"
+volume_total: 4
+order: 3
+bm_registration: "1945,0927.1"
+bm_number: "GR 1945,0927.1"
+title: "The Portland Vase"
+date_display: "AD 1–25"
+origin: "Rome, Italy"
+dimensions: "24.5 × 17.7 cm · Cobalt-blue & white cameo glass"
+license: "CC BY-NC-SA 4.0"
+
+media:
+  src: "/artifacts/portland-vase.webp"
+  width: 1231
+  height: 1800
+  alt: "Deep cobalt-blue Roman amphora-shaped glass vase overlaid with finely carved opaque white cameo figures."
+  photo_credit: "Photograph by Marie-Lan Nguyen (Wikimedia Commons, CC BY 2.5)."
+  object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
+
+blind_look:
+  prompt: "Before you know what happened to this Roman glass vessel in 1845: study its cobalt surface. Can you spot the faint hairline seams where it was shattered into two hundred shards?"
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+
+close_read:
+  source_language: "Roman Cameo-Glass Craft & 1845 Police Court Transcript"
+  translator: "British Museum Conservation Record / The Times (February 1845)"
+  beats:
+    - id: "cameo-relief"
+      label: "Body · Two Years of Wheel-Carved Glass"
+      camera: { x: 0.5, y: 0.54, scale: 2.35 }
+      text: "A Roman master dipped a bubble of molten cobalt-blue glass into liquid opaque white glass, cooled it without cracking, and then spent an estimated two years grinding away the white layer millimeter by millimeter like a gemstone."
+      highlights:
+        - phrase: "grinding away the white layer"
+          note: "One slip of the cutting wheel meant throwing away two years of labor. Even Josiah Wedgwood needed four years of failed experiments in the 1780s just to copy it in stoneware."
+
+    - id: "mystery-myth"
+      label: "Figures · An Unsolved Roman Riddle"
+      camera: { x: 0.44, y: 0.62, scale: 2.6 }
+      text: "Seven white figures lounge beneath fig trees with a sea-serpent and a winged Cupid—yet after four hundred years of scholarship, nobody agrees whether they depict Peleus wooing Thetis, the birth of Augustus, or Mark Antony’s downfall."
+      highlights:
+        - phrase: "nobody agrees"
+          note: "The vase has outlived its own caption: we can read every curl of hair carved in glass, but the Roman dinner-party joke or myth it illustrated is gone."
+
+    - id: "february-1845"
+      label: "Rim & Seams · Friday, 7 February 1845"
+      camera: { x: 0.52, y: 0.34, scale: 2.4 }
+      text: "‘At ten minutes before four o’clock, a young man picked up a heavy Persepolitan sculpture from a nearby shelf and hurled it directly through the glass case—reducing the Portland Vase to a heap of glittering dust and fragments.’"
+      highlights:
+        - phrase: "hurled it directly through the glass case"
+          note: "The culprit was William Lloyd, a nineteen-year-old Irish theatrical scene-painter at the end of a week-long drinking binge. Under Victorian law, because the vase was ‘worth more than £5,’ he couldn’t be charged for the vase itself—only £3 for breaking the wooden display case."
+
+unreliable_label:
+  camera: { x: 0.5, y: 0.5, scale: 1.4 }
+  official_text: "Cameo-glass amphora (the Portland Vase), cobalt-blue and opaque white glass, made in Italy AD 1–25. On loan to the British Museum from 1810; purchased in 1945. Restored 1845, 1948, and 1988–89."
+  redactions:
+    - match: "Restored 1845, 1948, and 1988–89"
+      truth: "Smashed into over 200 pieces by a drunken visitor in 1845—then painstakingly glued back together three separate times over the next 144 years, with 37 tiny orphaned slivers still sitting in a museum drawer because no one can figure out where they fit."
+    - match: "purchased in 1945"
+      truth: "Even after William Lloyd’s £3 fine was paid by an anonymous donor, the shattered masterpiece only became more famous—proving that fragility can make an object twice as unforgettable."
+
+echo:
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+  work_title: "Ode on a Grecian Urn (excerpt)"
+  author: "John Keats"
+  year: "1819"
+  lines:
+    - "Thou still unravish’d bride of quietness,"
+    - "Thou foster-child of silence and slow time,"
+    - "Sylvan historian, who canst thus express"
+    - "A flowery tale more sweetly than our rhyme…"
+  commentary: "Keats praised ancient vessels as untouched by time—twenty-six years before a hungover teenager proved that eternity is always one bad afternoon away from two hundred shards."
+  lingering_thought: "Does knowing how badly something was broken make it less precious to you—or more?"

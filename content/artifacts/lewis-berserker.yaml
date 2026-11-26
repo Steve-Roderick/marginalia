@@ -1,0 +1,74 @@
+id: lewis-berserker
+volume: 2
+volume_title: "Stolen Gods & Borrowed Empires"
+volume_total: 4
+order: 2
+bm_registration: "1831,1101.78"
+bm_number: "M&ME 1831,11-1.78"
+title: "The Lewis Berserker"
+date_display: "c. AD 1150–1200"
+origin: "Trondheim, Norway → Isle of Lewis, Scotland"
+dimensions: "10.2 cm high · Walrus ivory"
+license: "CC BY-NC-SA 4.0"
+
+media:
+  src: "/artifacts/lewis-berserker.webp"
+  width: 1092
+  height: 1280
+  alt: "Carved walrus-ivory chess warder wearing a conical helmet, biting the top rim of his kite shield with wide staring eyes."
+  photo_credit: "Photograph by Rob Roy (Wikimedia Commons, CC BY 2.0)."
+  object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
+
+blind_look:
+  prompt: "Before you know what game this little figure played: look at his eyes and his teeth. Is he terrified, or is he trying to terrify you?"
+  camera: { x: 0.5, y: 0.48, scale: 1.0 }
+
+close_read:
+  source_language: "Old Norse Saga Tradition (Ynglinga Saga) & Carved Ivory"
+  translator: "Samuel Laing / British Museum Curatorial Notes"
+  beats:
+    - id: "shield-bite"
+      label: "Face · Teeth on the Shield Rim"
+      camera: { x: 0.5, y: 0.34, scale: 2.5 }
+      text: "‘Odin’s men rushed forwards without armor, were as mad as dogs or wolves, bit their shields, and were strong as bears or wild bulls.’"
+      highlights:
+        - phrase: "bit their shields"
+          note: "Carved into four inches of Arctic walrus tusk: the Norse berserker battle-trance turned into a tabletop rook."
+
+    - id: "wide-eyes"
+      label: "Helmet · Conical Cap & Staring Brow"
+      camera: { x: 0.5, y: 0.2, scale: 2.65 }
+      text: "Every figure in the Lewis hoard shares the same bug-eyed, slightly anxious stare—kings clutching swords across their knees, queens resting their chins in their palms as if bracing for a bad move."
+      highlights:
+        - phrase: "slightly anxious stare"
+          note: "Art historians still debate whether the Trondheim workshop carved solemn awe or quiet comic dread into its luxury chessmen."
+
+    - id: "ivory-coat"
+      label: "Lower Body · Long Tunic & Kite Shield"
+      camera: { x: 0.5, y: 0.68, scale: 2.3 }
+      text: "Originally stained bright red on one side of the board and left cream-white on the other—built from Greenland walrus ivory shipped across the North Atlantic to a Norwegian carving guild."
+      highlights:
+        - phrase: "stained bright red"
+          note: "Microscopic pigment traces show the Viking chessmen weren’t pale ghosts at all: half the army marched across the board in crimson."
+
+unreliable_label:
+  camera: { x: 0.5, y: 0.48, scale: 1.4 }
+  official_text: "Chess-piece (warder/rook); walrus ivory; carved standing warrior with conical helmet, shield, and sword. Found at Uig, Isle of Lewis, 1831; purchased by the British Museum."
+  redactions:
+    - match: "Found at Uig, Isle of Lewis, 1831"
+      truth: "Uncovered in a sandbank after a Hebridean storm—93 pieces from four incomplete sets, likely stashed by a medieval Norwegian merchant who never came back to collect his inventory."
+    - match: "purchased by the British Museum"
+      truth: "Bought in Edinburgh for £84 (splitting the hoard between London and Scotland)—leaving one solitary warder missing until 2019, when a family discovered it sitting in a kitchen drawer and sold it for £735,000."
+
+echo:
+  camera: { x: 0.5, y: 0.48, scale: 1.0 }
+  work_title: "Hávamál (Stanza 77)"
+  author: "Old Norse Edda"
+  year: "c. 10th–13th century"
+  lines:
+    - "Cattle die, kinsmen die,"
+    - "you yourself will also die;"
+    - "one thing I know that never dies:"
+    - "the judgment on each dead man."
+  commentary: "Even the fiercest mythic fury eventually shrinks to fit between a thumb and forefinger—ready to be slid across sixty-four squares."
+  lingering_thought: "What fearsome thing from our own century will someday look charmingly small in a glass case?"

@@ -1,0 +1,366 @@
+---
+import {
+  formatRoman,
+  padTwo,
+  segmentHighlightedText,
+  segmentOfficialLabel,
+  type ArtifactDossier,
+} from '@/lib/artifacts';
+
+interface Props {
+  artifact: ArtifactDossier;
+  prev?: ArtifactDossier;
+  next?: ArtifactDossier;
+}
+
+const { artifact, prev, next } = Astro.props;
+const volumeRoman = formatRoman(artifact.volume);
+const orderPadded = padTwo(artifact.order);
+const totalPadded = padTwo(artifact.volume_total);
+const labelSegments = segmentOfficialLabel(
+  artifact.unreliable_label.official_text,
+  artifact.unreliable_label.redactions,
+);
+---
+
+<div class="reader-shell">
+  <!-- Sticky Darkroom Vitrine Stage -->
+  <aside class="vitrine" data-vitrine aria-label="Artifact vitrine">
+    <header class="vitrine-chrome">
+      <div class="chrome-meta">
+        <a href="/" class="chrome-brand" aria-label="Back to Volume I Contents">Marginalia</a>
+        <span class="chrome-dot" aria-hidden="true">·</span>
+        <span>Vol. {volumeRoman}</span>
+        <span class="chrome-dot" aria-hidden="true">·</span>
+        <span>{orderPadded}/{totalPadded}</span>
+      </div>
+
+      <div class="chrome-actions">
+        <button
+          type="button"
+          class="inspect-btn"
+          data-inspect-toggle
+          aria-pressed="false"
+          aria-label="Toggle free pinch-zoom inspection mode"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+          <span data-inspect-label>Inspect</span>
+        </button>
+      </div>
+    </header>
+
+    <div class="vitrine-viewport" data-vitrine-viewport>
+      <div class="vitrine-stage" data-vitrine-stage>
+        <img
+          class="vitrine-image"
+          data-vitrine-image
+          src={artifact.media.src}
+          width={artifact.media.width}
+          height={artifact.media.height}
+          alt={artifact.media.alt}
+          decoding="async"
+          fetchpriority="high"
+        />
+      </div>
+    </div>
+
+    <div class="vitrine-footer" aria-hidden="true">
+      <span class="vitrine-beat-caption" data-vitrine-caption>I · Blind Look</span>
+      <span class="vitrine-zoom-readout" data-vitrine-zoom>1.0×</span>
+    </div>
+
+    <div class="inspect-controls" role="region" aria-label="Inspection controls">
+      <span>Pinch or scroll to zoom · Drag to pan</span>
+      <button type="button" class="inspect-reset-btn" data-inspect-reset>
+        Reset
+      </button>
+    </div>
+
+    <div class="vitrine-progress" data-vitrine-progress aria-hidden="true"></div>
+  </aside>
+
+  <!-- Single Vertical Scroll Reading Column -->
+  <main class="reading-column">
+    <!-- BEAT I: THE BLIND LOOK -->
+    <section
+      id="blind-look"
+      class="beat-section beat-blind is-current"
+      data-camera-beat="blind-look"
+      data-cam-x={artifact.blind_look.camera.x}
+      data-cam-y={artifact.blind_look.camera.y}
+      data-cam-scale={artifact.blind_look.camera.scale}
+      data-cam-caption="I · Blind Look"
+      aria-labelledby="beat-blind-heading"
+    >
+      <p id="beat-blind-heading" class="beat-eyebrow">I. The Blind Look</p>
+      <blockquote class="blind-prompt">
+        “{artifact.blind_look.prompt}”
+      </blockquote>
+      <div class="blind-cue" aria-hidden="true">
+        <span>Scroll to read</span>
+        <span class="blind-cue-arrow">↓</span>
+      </div>
+    </section>
+
+    <!-- BEAT II: THE CLOSE READ -->
+    <section
+      id="close-read"
+      class="beat-section beat-close-read"
+      aria-labelledby="beat-close-read-heading"
+    >
+      <p id="beat-close-read-heading" class="beat-eyebrow">II. The Close Read</p>
+      <p class="close-read-meta">
+        <span>{artifact.close_read.source_language}</span> · Translated by{' '}
+        {artifact.close_read.translator}
+      </p>
+
+      {
+        artifact.close_read.beats.map((beat, beatIdx) => {
+          const segments = segmentHighlightedText(beat.text, beat.highlights);
+          return (
+            <article
+              class="passage-card"
+              data-camera-beat={beat.id}
+              data-cam-x={beat.camera.x}
+              data-cam-y={beat.camera.y}
+              data-cam-scale={beat.camera.scale}
+              data-cam-caption={beat.label}
+            >
+              <div class="passage-locus">
+                <span>{beat.label}</span>
+                <span>0{beatIdx + 1}</span>
+              </div>
+
+              <p class="passage-quote">
+                “
+                {segments.map((seg) => {
+                  if (seg.type === 'text') {
+                    return seg.content;
+                  }
+                  const noteId = `note-${beat.id}-${seg.highlightIndex}`;
+                  return (
+                    <button
+                      type="button"
+                      class="marginalia-trigger"
+                      data-marginalia-trigger
+                      aria-expanded="false"
+                      aria-controls={noteId}
+                    >
+                      {seg.content}
+                      <span class="marginalia-sup" aria-hidden="true">
+                        ✎
+                      </span>
+                    </button>
+                  );
+                })}
+                ”
+              </p>
+
+              {beatIdx === 0 && (
+                <p class="marginalia-hint">
+                  <span aria-hidden="true">✎</span>
+                  <span>Tap underlined phrases for margin notes</span>
+                </p>
+              )}
+
+              <div class="marginalia-notes">
+                {beat.highlights.map((h, hIdx) => {
+                  const noteId = `note-${beat.id}-${hIdx}`;
+                  return (
+                    <div id={noteId} class="marginalia-note" role="region" aria-label={`Margin note on ${h.phrase}`}>
+                      <div class="marginalia-note-inner">
+                        <div class="marginalia-note-box">
+                          <div class="marginalia-note-head">
+                            <span class="marginalia-note-phrase">✎ “{h.phrase}”</span>
+                            <button
+                              type="button"
+                              class="marginalia-note-close"
+                              data-marginalia-close={noteId}
+                              aria-label="Close margin note"
+                            >
+                              Close
+                            </button>
+                          </div>
+                          <div>{h.note}</div>
+                        </div>
+                      </div>
+                    </div>
+                  );
+                })}
+              </div>
+            </article>
+          );
+        })
+      }
+    </section>
+
+    <!-- BEAT III: THE UNRELIABLE LABEL -->
+    <section
+      id="unreliable-label"
+      class="beat-section beat-label"
+      data-camera-beat="unreliable-label"
+      data-cam-x={artifact.unreliable_label.camera.x}
+      data-cam-y={artifact.unreliable_label.camera.y}
+      data-cam-scale={artifact.unreliable_label.camera.scale}
+      data-cam-caption="III · Catalog Record"
+      aria-labelledby="beat-label-heading"
+    >
+      <p id="beat-label-heading" class="beat-eyebrow">III. The Unreliable Label</p>
+
+      <header class="artifact-reveal-header">
+        <h1 class="artifact-title">{artifact.title}</h1>
+        <p class="artifact-subline">
+          <span>{artifact.date_display}</span>
+          <span aria-hidden="true">·</span>
+          <span>{artifact.origin}</span>
+        </p>
+      </header>
+
+      <div class="catalog-card" data-catalog-card>
+        <div class="catalog-card-top">
+          <span>Museum Catalog</span>
+          <span class="catalog-reg">
+            Reg. {artifact.bm_registration}
+            {artifact.bm_number ? ` · ${artifact.bm_number}` : ''}
+          </span>
+        </div>
+
+        <p class="catalog-body">
+          {
+            labelSegments.map((seg) => {
+              if (seg.type === 'text') {
+                return seg.content;
+              }
+              return (
+                <>
+                  <span class="redaction-target">{seg.content}</span>
+                  <span class="redaction-truth">{seg.truth}</span>
+                </>
+              );
+            })
+          }
+        </p>
+
+        <div class="redaction-toggle-row">
+          <button
+            type="button"
+            class="redaction-toggle-btn"
+            data-redaction-toggle
+            aria-pressed="false"
+          >
+            <span aria-hidden="true">✎</span>
+            <span data-redaction-toggle-text>Mark up the record</span>
+          </button>
+          <span class="redaction-status" data-redaction-status aria-live="polite">
+            Institutional copy
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEAT IV: THE ECHO -->
+    <section
+      id="the-echo"
+      class="beat-section beat-echo"
+      data-camera-beat="echo"
+      data-cam-x={artifact.echo.camera.x}
+      data-cam-y={artifact.echo.camera.y}
+      data-cam-scale={artifact.echo.camera.scale}
+      data-cam-caption="IV · The Echo"
+      aria-labelledby="beat-echo-heading"
+    >
+      <p id="beat-echo-heading" class="beat-eyebrow">IV. The Echo</p>
+
+      <figure class="echo-poem-card">
+        <blockquote class="echo-lines">
+          {artifact.echo.lines.map((line) => <span>{line}</span>)}
+        </blockquote>
+        <figcaption class="echo-attribution">
+          <strong>{artifact.echo.work_title}</strong> — {artifact.echo.author}
+          {artifact.echo.year ? ` (${artifact.echo.year})` : ''}
+        </figcaption>
+      </figure>
+
+      <p class="echo-commentary">{artifact.echo.commentary}</p>
+
+      <div class="lingering-thought">
+        <p class="lingering-label">Carry This With You</p>
+        <p class="lingering-text">{artifact.echo.lingering_thought}</p>
+      </div>
+
+      <div class="share-row">
+        <button
+          type="button"
+          class="share-btn"
+          data-share-blind-look
+          data-share-prompt={artifact.blind_look.prompt}
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path d="M4 12v7a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-7" />
+            <polyline points="16 6 12 2 8 6" />
+            <line x1="12" y1="2" x2="12" y2="15" />
+          </svg>
+          <span>Share Blind Look</span>
+        </button>
+        <span class="share-feedback" data-share-feedback aria-live="polite"></span>
+      </div>
+
+      <nav class="reading-nav" aria-label="Volume navigation">
+        {
+          next && (
+            <a href={`/artifacts/${next.id}/`} class="reading-nav-link">
+              <span class="reading-nav-kicker">
+                {next.volume === artifact.volume
+                  ? `Next in Volume ${volumeRoman} · ${padTwo(next.order)}/${padTwo(next.volume_total)}`
+                  : `Begin Volume ${formatRoman(next.volume)} · ${padTwo(next.order)}/${padTwo(next.volume_total)}`}
+              </span>
+              <span class="reading-nav-title">{next.title} →</span>
+            </a>
+          )
+        }
+        <div class="reading-nav-secondary">
+          <a href={`/#volume-${artifact.volume}`}>← Anthology Contents</a>
+          {prev && <a href={`/artifacts/${prev.id}/`}>← Previous: {prev.title}</a>}
+        </div>
+      </nav>
+
+      <footer class="colophon">
+        <p class="colophon-title">Colophon · Volume {volumeRoman}: {artifact.volume_title}</p>
+        <p>{artifact.media.object_credit} {artifact.media.photo_credit}</p>
+        <p>
+          Marginalia is strictly non-commercial, ad-free, and open-licensed under{' '}
+          {artifact.license}. Dossiers are plain YAML files designed to be read, remixed, and
+          shared freely.
+        </p>
+        <p class="colophon-meta">
+          Dossier: /content/artifacts/{artifact.id}.yaml · Registration: {artifact.bm_registration}
+        </p>
+      </footer>
+    </section>
+  </main>
+</div>
+
+<script>
+  import { initArtifactReader } from '@/scripts/vitrine';
+
+  initArtifactReader();
+</script>

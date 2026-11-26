@@ -1,0 +1,75 @@
+id: cyrus-cylinder
+volume: 2
+volume_title: "Stolen Gods & Borrowed Empires"
+volume_total: 4
+order: 3
+bm_registration: "1880,0617.1941"
+bm_number: "BM 90920"
+title: "The Cyrus Cylinder"
+date_display: "539 BC"
+origin: "Babylon, Iraq"
+dimensions: "22.5 × 10.0 cm · Baked clay"
+license: "CC BY-NC-SA 4.0"
+
+media:
+  src: "/artifacts/cyrus-cylinder.webp"
+  width: 1800
+  height: 1200
+  alt: "Barrel-shaped baked clay cylinder inscribed horizontally in fine Babylonian cuneiform, with a large fractured gap along one edge."
+  photo_credit: "Photograph by Mike Peel (Wikimedia Commons, CC BY-SA 4.0)."
+  object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
+
+blind_look:
+  prompt: "Before you know which conqueror commissioned this clay barrel: look at how neatly it is written—then imagine burying it inside a wall where no human eye could read it."
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+
+close_read:
+  source_language: "Babylonian Cuneiform (Akkadian)"
+  translator: "Irving Finkel (British Museum, 2010)"
+  beats:
+    - id: "divine-endorsement"
+      label: "Lines 11–17 · The God’s Handpick"
+      camera: { x: 0.34, y: 0.48, scale: 2.4 }
+      text: "Marduk, the great lord, scanned and looked through all the countries, searching for a righteous ruler willing to lead him. Then he pronounced the name of Cyrus, King of Anshan, and declared him to become the ruler of all the world."
+      highlights:
+        - phrase: "pronounced the name of Cyrus"
+          note: "Brilliant conqueror’s PR: instead of boasting that he crushed Babylon, Cyrus has Babylon’s own supreme god testify that he begged Cyrus to invade."
+
+    - id: "peaceful-entry"
+      label: "Lines 20–24 · The Bloodless Pitch"
+      camera: { x: 0.58, y: 0.45, scale: 2.5 }
+      text: "My vast troops marched peaceably into Babylon; I did not allow any troublemaker to arise in all the land of Sumer and Akkad. I sought the safety of the city of Babylon and all its sanctuaries."
+      highlights:
+        - phrase: "marched peaceably into Babylon"
+          note: "Other Babylonian chronicles quietly note a bloody battle at Opis days earlier—history’s winners always edit the opening chapter."
+
+    - id: "returning-gods"
+      label: "Lines 30–34 · Repatriating the Statues"
+      camera: { x: 0.72, y: 0.62, scale: 2.35 }
+      text: "I returned the images of the gods, who had resided there, to their places and I let them dwell in eternal abodes. I gathered all their inhabitants and returned to them their dwellings."
+      highlights:
+        - phrase: "returned to them their dwellings"
+          note: "This passage made the cylinder famous as a symbol of tolerance—and echoed the biblical return of exiles to Jerusalem—though Cyrus was following an ancient Mesopotamian script for winning over conquered elites."
+
+unreliable_label:
+  camera: { x: 0.5, y: 0.5, scale: 1.35 }
+  official_text: "Baked clay barrel cylinder inscribed in Babylonian cuneiform with a foundation inscription of Cyrus II of Persia. Excavated at Babylon by Hormuzd Rassam, 1879."
+  redactions:
+    - match: "foundation inscription of Cyrus II of Persia"
+      truth: "Buried inside Babylon’s city wall as a time-capsule press release addressed to future kings and gods—rebranded in the 1970s as ‘the world’s first charter of human rights,’ a phrase that appears nowhere in the clay."
+    - match: "Excavated at Babylon by Hormuzd Rassam, 1879"
+      truth: "Unearthed by an Assyrian-born archaeologist whose name was often sidelined in Victorian London while British newspapers celebrated the find as proof of the Old Testament."
+
+echo:
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+  work_title: "Fame is a fickle food"
+  author: "Emily Dickinson"
+  year: "c. 1885"
+  lines:
+    - "Fame is a fickle food"
+    - "Upon a shifting plate"
+    - "Whose table once a"
+    - "Guest but not"
+    - "The second time is set."
+  commentary: "Cyrus buried a self-serving imperial press release in wet mortar; twenty-five centuries later, the modern world dug it up and read its own highest ideals into the clay."
+  lingering_thought: "How often do we admire an ancient object for what it actually said—versus what we wish it had said?"

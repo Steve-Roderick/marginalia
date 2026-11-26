@@ -1,0 +1,101 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import { getVolumes, padTwo } from '@/lib/artifacts';
+
+const volumes = getVolumes();
+const totalReadings = volumes.reduce((sum, v) => sum + v.artifacts.length, 0);
+const coverImage = volumes[0]?.artifacts[0]?.media.src;
+---
+
+<BaseLayout
+  title="Marginalia — A pocket anthology of unreliable history"
+  description="Twelve museum artifacts across three volumes, read closely in three quiet minutes. Begin unspoiled with a Blind Look, then mark up the official catalog record."
+  ogImage={coverImage}
+>
+  <main class="anthology-shell">
+    <header class="anthology-cover">
+      <p class="anthology-masthead">Marginalia</p>
+      <h1 class="anthology-tagline">A pocket anthology of unreliable history.</h1>
+      <p class="anthology-lede">
+        Museum placards are written to sound neutral, final, and bloodless. Physical artifacts
+        rarely are. Three volumes, {totalReadings} close readings—each built to be read on a phone
+        in three quiet minutes.
+      </p>
+
+      <nav class="volume-pills" aria-label="Jump to volume">
+        {
+          volumes.map((vol) => (
+            <a href={`#volume-${vol.number}`} class="volume-pill">
+              <span class="volume-pill-num">Vol. {vol.roman}</span>
+              <span class="volume-pill-title">{vol.title}</span>
+            </a>
+          ))
+        }
+      </nav>
+    </header>
+
+    {
+      volumes.map((vol) => (
+        <section id={`volume-${vol.number}`} class="volume-section" aria-labelledby={`vol-heading-${vol.number}`}>
+          <div class="volume-banner">
+            <span class="volume-kicker">
+              Volume {vol.roman} · {padTwo(vol.artifacts.length)} Readings
+            </span>
+            <h2 id={`vol-heading-${vol.number}`} class="volume-heading">
+              {vol.title}
+            </h2>
+            {vol.epigraph && <p class="volume-intro">{vol.epigraph}</p>}
+          </div>
+
+          <ol class="toc-list" aria-label={`Volume ${vol.roman} artifacts`}>
+            {vol.artifacts.map((artifact) => (
+              <li>
+                <a href={`/artifacts/${artifact.id}/`} class="toc-card">
+                  <div class="toc-thumb">
+                    <img
+                      src={artifact.media.src}
+                      width={artifact.media.width}
+                      height={artifact.media.height}
+                      alt={artifact.media.alt}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+
+                  <div class="toc-body">
+                    <div class="toc-meta-row">
+                      <span class="toc-order">
+                        {padTwo(artifact.order)} / {padTwo(artifact.volume_total)}
+                      </span>
+                      <span>{artifact.bm_registration}</span>
+                    </div>
+                    <h3 class="toc-title">{artifact.title}</h3>
+                    <p class="toc-origin">
+                      {artifact.date_display} · {artifact.origin}
+                    </p>
+                    <span class="toc-cta">Begin Blind Look →</span>
+                  </div>
+                </a>
+              </li>
+            ))}
+          </ol>
+        </section>
+      ))
+    }
+
+    <footer class="anthology-footer">
+      <div class="offline-pill" data-offline-status>
+        <span class="offline-dot" aria-hidden="true"></span>
+        <span>Complete 3-Volume Static Edition · Offline Ready</span>
+      </div>
+      <p>
+        Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0). Photography credited in
+        each artifact’s colophon.
+      </p>
+      <p>
+        Zero accounts, zero ads, zero trackers. Built to be read slowly on a phone and shared into
+        a group chat or classroom.
+      </p>
+    </footer>
+  </main>
+</BaseLayout>

@@ -1,0 +1,74 @@
+id: rosetta-stone
+volume: 2
+volume_title: "Stolen Gods & Borrowed Empires"
+volume_total: 4
+order: 1
+bm_registration: "1802,0709.1"
+bm_number: "EA 24"
+title: "The Rosetta Stone"
+date_display: "196 BC"
+origin: "Memphis / Rashid (Rosetta), Egypt"
+dimensions: "112.3 × 75.7 × 28.4 cm · Granodiorite"
+license: "CC BY-NC-SA 4.0"
+
+media:
+  src: "/artifacts/rosetta-stone.webp"
+  width: 1500
+  height: 1755
+  alt: "Broken slab of dark grey-pink granodiorite carved with three horizontal bands of script: hieroglyphs at top, Demotic in the middle, and Ancient Greek at the bottom."
+  photo_credit: "Photograph by Hans Hillewaert (Wikimedia Commons, CC BY-SA 4.0)."
+  object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
+
+blind_look:
+  prompt: "Before you remember why this slab is famous: notice the three stacked scripts. What kind of message needs to be carved in three languages at once?"
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+
+close_read:
+  source_language: "Egyptian Hieroglyphs, Demotic & Ancient Greek"
+  translator: "R. S. Simpson / British Museum Translation"
+  beats:
+    - id: "hieroglyphic-band"
+      label: "Upper Band · Sacred Hieroglyphs"
+      camera: { x: 0.5, y: 0.22, scale: 2.25 }
+      text: "Whereas King Ptolemy, living for ever, the beloved of Ptah, the god Epiphanes Eucharistos, has been a benefactor both to the temples and to those who dwell in them, and has remitted the taxes and dues owing to the royal treasury…"
+      highlights:
+        - phrase: "remitted the taxes and dues"
+          note: "Everyone imagines the Rosetta Stone carries a cosmic myth. In reality, it is a dry tax-exemption deal cut between Egyptian priests and a nervous thirteen-year-old Greek pharaoh."
+
+    - id: "demotic-band"
+      label: "Middle Band · Everyday Demotic"
+      camera: { x: 0.5, y: 0.5, scale: 2.4 }
+      text: "It was resolved by the priests of all the temples in the land to increase greatly the existing honors of King Ptolemy—and to set up a statue of the ever-living King in every temple, in the most prominent place."
+      highlights:
+        - phrase: "set up a statue"
+          note: "The priests weren’t flattering Ptolemy for free: in exchange for tax breaks and debt amnesty during a civil rebellion, they agreed to worship him on schedule."
+
+    - id: "greek-band"
+      label: "Lower Band · Administrative Greek"
+      camera: { x: 0.5, y: 0.78, scale: 2.35 }
+      text: "This decree shall be inscribed on a stela of hard stone in sacred and native and Greek characters, and set up in each of the first, second, and third-rank temples beside the image of the ever-living king."
+      highlights:
+        - phrase: "sacred and native and Greek characters"
+          note: "That single bureaucratic footnote—specifying three scripts for the same text—accidentally handed Jean-François Champollion the master key to Egyptian hieroglyphs two thousand years later."
+
+unreliable_label:
+  camera: { x: 0.5, y: 0.5, scale: 1.35 }
+  official_text: "Part of grey and pink granodiorite stela bearing decree of Ptolemy V in hieroglyphs, Demotic, and Greek. Discovered at Rashid (Rosetta) in 1799; presented to the British Museum by King George III in 1802."
+  redactions:
+    - match: "Discovered at Rashid (Rosetta) in 1799"
+      truth: "Pulled out of a crumbling medieval wall where it had been reused as cheap building rubble—by French military engineers digging trenches for Napoleon’s invasion of Egypt."
+    - match: "presented to the British Museum by King George III in 1802"
+      truth: "Seized from the defeated French army under the Treaty of Alexandria as war booty—leaving two European empires arguing over an Egyptian slab neither had been invited to take."
+
+echo:
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+  work_title: "Odes (Book III, 30)"
+  author: "Horace"
+  year: "23 BC"
+  lines:
+    - "I have built a monument more lasting than bronze,"
+    - "higher than the royal spires of the pyramids,"
+    - "which neither biting rain nor raging north wind"
+    - "can pull down, nor the countless march of years."
+  commentary: "Ptolemy V wanted his name remembered as a living god; instead, his tax receipt became the dictionary that let the world hear everyone else who lived in Egypt."
+  lingering_thought: "Which boring piece of modern paperwork might accidentally explain our entire civilization to the future?"

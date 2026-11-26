@@ -1,0 +1,31 @@
+---
+import BaseLayout from '@/layouts/BaseLayout.astro';
+import ArtifactReader from '@/components/ArtifactReader.astro';
+import {
+  getAdjacentArtifacts,
+  getAllArtifacts,
+  type ArtifactDossier,
+} from '@/lib/artifacts';
+
+export function getStaticPaths() {
+  return getAllArtifacts().map((artifact) => ({
+    params: { slug: artifact.id },
+    props: { artifact },
+  }));
+}
+
+interface Props {
+  artifact: ArtifactDossier;
+}
+
+const { artifact } = Astro.props;
+const { prev, next } = getAdjacentArtifacts(artifact.id);
+---
+
+<BaseLayout
+  title={`Marginalia — ${artifact.title}`}
+  description={artifact.blind_look.prompt}
+  ogImage={artifact.media.src}
+>
+  <ArtifactReader artifact={artifact} prev={prev} next={next} />
+</BaseLayout>

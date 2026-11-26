@@ -1,0 +1,212 @@
+ARCHITECTURAL DESIGN DOCUMENT: MARGINALIA (THE UNRELIABLE ARCHIVE)
+Version: 1.0 (MVP / Volume I)
+Target Audience: Secondary & Post-Secondary English Literature Educators
+Hosting Target: Cloudflare Pages (Static Edge Deployment via Wrangler)
+
+================================================================================
+
+1. SYSTEM OVERVIEW & CORE PHILOSOPHY
+================================================================================
+Marginalia is a static, editorial web application that treats physical museum artifacts as close-reading literary texts. Rather than exposing a searchable database of millions of sparse museum records, it presents a curated anthology of 12-15 high-contrast British Museum artifacts organized into thematic "Volumes" (3-4 objects per volume).
+
+Design Principles:
+
+* Zero Backend / Zero Database Runtime: All data enrichment happens offline at build time. The runtime artifact is a pure static bundle (HTML/CSS/JS + JSON/IIIF assets) deployed to Cloudflare Pages.
+* Editorial Restraint: No gamification, scores, quizzes, or user accounts. High-craft typography paired with deep-zoom artifact inspection.
+* Separation of Concerns: Automated build scripts fetch factual metadata, raw catalog records, images, and public-domain literary texts; human editors author the close-reading marginalia and classroom projection prompts.
+
+# ================================================================================
+2. HIGH-LEVEL ARCHITECTURE & DATA PIPELINE
+
+[OFFLINE INGESTION & ENRICHMENT PIPELINE] (Run locally via CLI)
+|
++--> 1. Seed Manifest (seed.yaml / seed.json)
+|       List of BM Registration Numbers + Literary Pairing IDs
+|
++--> 2. External Data Fetchers (Node/Python/Go Build Script)
+|       |-- British Museum CSV Export (Raw catalog descriptions, acquisition notes)
+|       |-- Wikidata SPARQL Endpoint (P195=Q6373 + P217 -> Wikipedia titles, coords)
+|       |-- Wikipedia REST API (Clean narrative summaries, Wikimedia Commons images)
+|       |-- PoetryDB / Gutendex API (Public domain poems & literary excerpts)
+|
++--> 3. Editorial Overlay (authored_notes/*.md or *.json)
+|       |-- Zoom-pin coordinates (x, y, zoom_level) + micro-observations
+|       |-- Lens 1: Inline annotations on translated inscriptions
+|       |-- Lens 2: Institutional framing / bias breakdown ("The Spin")
+|       |-- Lens 3: Thematic literary analysis ("The Resonance")
+|       |-- Classroom Hook: Stripped image prompt for smartboard projection
+|
++--> 4. Static Compiler (Vite / Astro / Eleventy)
+Outputs normalized JSON + pre-rendered HTML/CSS/JS into ./dist
+
+[EDGE DELIVERY]
+|
++--> Cloudflare Pages (`wrangler pages deploy dist`)
+|-- Global CDN caching for JSON/HTML
+|-- Deep-zoom tile rendering via OpenSeadragon (pointing to Wikimedia/BM IIIF)
+
+# ================================================================================
+3. DATA MODEL (NORMALIZED OBJECT SCHEMA)
+
+Each artifact compiles into a single self-contained JSON payload (`data/objects/<slug>.json`):
+
+{
+"id": "ea-nasir-tablet",
+"volume": 1,
+"bm_registration_number": "1953,0411.71",
+"title": "The Complaint Tablet to Ea-nasir",
+"date_display": "c. 1750 BC",
+"origin": { "made": "Ur (Tell el-Muqayyar), Iraq", "found": "Ur, House of Ea-nasir" },
+"license": "CC BY-NC-SA 4.0",
+
+"media": {
+"hero_image_url": "[https://upload.wikimedia.org/](https://upload.wikimedia.org/)...",
+"iiif_manifest_url": "https://...",
+"pins": [
+{
+"id": "pin-1",
+"x": 0.42,
+"y": 0.68,
+"zoom": 3.5,
+"label": "The Sarcastic Pivot",
+"note": "Here the scribe shifts from formal trade salutations to pointed rhetorical questions."
+}
+]
+},
+
+"lenses": {
+"voice": {
+"has_inscription": true,
+"source_language": "Akkadian (Cuneiform)",
+"translator": "A. Leo Oppenheim (1967)",
+"segments": [
+{
+"text": "What do you take me for, that you treat somebody like me with such contempt?",
+"annotation": "Rhetorical framing: Nanni establishes moral high ground before detailing the financial dispute."
+}
+]
+},
+"spin": {
+"original_catalog_entry": "Clay tablet; letter from Nanni to Ea-nasir complaining about copper quality...",
+"acquisition_note": "Purchased from Leonard Woolley excavation division, 1953.",
+"modern_revision": "Found inside Ea-nasir's own home alongside multiple other complaint letters—turning a dry trade record into an ancient archive of unresolved customer rage."
+},
+"resonance": {
+"paired_work_title": "Ozymandias",
+"paired_author": "Percy Bysshe Shelley",
+"paired_text_lines": [
+"My name is Ozymandias, King of Kings;",
+"Look on my Works, ye Mighty, and despair!"
+],
+"editorial_commentary": "Both texts contrast permanent physical mediums (baked clay, carved stone) with fragile human ego."
+}
+},
+
+"classroom_hook": {
+"stripped_image_url": "https://...",
+"prompt": "Read lines 1-6 without knowing the date. Identify the exact word where polite business etiquette breaks down into personal insult.",
+"discussion_angles": ["Tone & Register", "Epistolary Rhetoric", "Unreliable Narration"]
+}
+}
+
+# ================================================================================
+4. FRONTEND APPLICATION ARCHITECTURE
+
+A. Routing Structure
+/                          -> Anthology Index (Volume I-IV overview, curatorial manifesto)
+/volume/:vol_id            -> Thematic Volume view (3-4 artifact cards)
+/artifact/:slug            -> Primary Split-Desk Close-Reading Workspace
+/artifact/:slug/project    -> Distraction-free, high-contrast Classroom Projection Mode
+
+B. Primary Workspace Layout (/artifact/:slug)
++-----------------------------------------------------------------------+
+| HEADER: Volume Title | Artifact Title | BM Reg # | [Project Mode Btn] |
++-----------------------------------+-----------------------------------+
+| LEFT PANE (55% Viewport Width)    | RIGHT PANE (45% Viewport Width)   |
+|                                   |                                   |
+| [Deep-Zoom Canvas: OpenSeadragon] | [Lens Tabs: Voice | Spin | Echo]  |
+|                                   |                                   |
+| - Interactive spatial pins        | - Scrollable editorial typography |
+| - Clicking a pin smoothly pans    | - Inline marginalia callouts      |
+|   & zooms to artifact detail      | - Side-by-side catalog vs. truth  |
+| - Toggleable zoom reset           | - Literary pairing text block     |
+|                                   |                                   |
+|                                   | [Bottom Drawer: Steal for Class]  |
++-----------------------------------+-----------------------------------+
+
+C. Component Breakdown
+
+* ArtifactViewer: Wrapper around OpenSeadragon (or lightweight CSS transform pan/zoom fallback for single high-res images). Syncs active pin state with the Right Pane.
+* LensSwitcher: Stateful tab controller (`voice` | `spin` | `resonance`). Preserves scroll position and updates active pins on the canvas.
+* AnnotatedTextBlock: Renders primary translations or paired poems with interactive highlighted spans that reveal marginalia notes on click/hover.
+* ProjectionOverlay: Full-screen modal/route stripping all navigation, metadata, and answers—displaying only the uncaptioned artifact and the teacher's bell-ringer prompt in 36pt+ legible classroom typography.
+
+# ================================================================================
+5. EXTERNAL API INTEGRATION DETAILS (BUILD-TIME ONLY)
+
+1. Wikidata SPARQL Query (Batch lookup by BM Inventory Number P217):
+SELECT ?inv ?item ?itemLabel ?article ?image ?coord WHERE {
+VALUES ?inv { "1953,0411.71" "1966,1001.1" }
+?item wdt:P195 wd:Q6373 ;
+wdt:P217 ?inv .
+OPTIONAL { ?item wdt:P18 ?image . }
+OPTIONAL { ?item wdt:P625 ?coord . }
+OPTIONAL {
+?article schema:about ?item ;
+schema:isPartOf [https://en.wikipedia.org/](https://en.wikipedia.org/) .
+}
+SERVICE wikibase:label { bd:serviceParam wikibase:language "en". }
+}
+2. Wikipedia REST API:
+GET [https://en.wikipedia.org/api/rest_v1/page/summary/](https://en.wikipedia.org/api/rest_v1/page/summary/){article_title}
+Extracts `extract` (clean summary) and `originalimage.source`.
+3. PoetryDB API:
+GET [https://poetrydb.org/title/](https://poetrydb.org/title/){poem_title}/lines.json
+Extracts line-by-line arrays for clean stanza formatting.
+
+# ================================================================================
+6. CLOUDFLARE PAGES & WRANGLER CONFIGURATION
+
+Repository Layout:
+/scripts
+ingest.mjs          # Fetches Wikidata, Wikipedia, PoetryDB + merges BM CSV
+/content
+bm_export.csv       # Manual CSV export from British Museum search
+editorial/          # Hand-written YAML/JSON files per object (pins + commentary)
+/src
+pages/              # Static routes
+components/         # Viewer, LensSwitcher, ProjectionMode
+/public
+data/objects/       # Compiled JSON payloads output by ingest.mjs
+wrangler.toml         # Cloudflare Pages configuration
+
+wrangler.toml:
+name = "marginalia-archive"
+pages_build_output_dir = "dist"
+compatibility_date = "2026-11-01"
+
+Deployment Flow:
+
+1. npm run ingest     # Compiles external APIs + editorial notes -> public/data/
+2. npm run build      # Builds static HTML/JS/CSS bundle -> dist/
+3. npx wrangler pages deploy dist
+
+# ================================================================================
+7. COMPLIANCE & LICENSING GUARDRAILS
+
+* Attribution Footer: Every artifact view renders mandatory credit:
+"Object data and photography © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
+* ShareAlike Compliance: Site footer includes CC BY-NC-SA 4.0 badge and link to source repository/JSON data so educators can legally remix and adapt lesson materials.
+* Non-Commercial Constraint: Zero ads, paywalls, or commercial sponsorships to remain strictly compliant with British Museum NC terms.
+
+# ================================================================================
+8. PHASED EXECUTION ROADMAP
+
+Phase 1 (Vertical Slice - 1 Object):
+Hardcode JSON for Ea-nasir Tablet (`1953,0411.71`). Build Split-Desk UI, OpenSeadragon pin zooming, 3 Lens tabs, and Projection Mode. Deploy to Cloudflare Pages.
+
+Phase 2 (Ingestion Pipeline + Volume I - 4 Objects):
+Build `ingest.mjs` (Wikidata + Wikipedia + BM CSV parser). Author editorial notes for 3 additional objects (John Dee's Mirror, Hoxne Pepper Pot, Vindolanda Birthday Invite). Release Volume I to pilot teachers.
+
+Phase 3 (Anthology Completion - 12-15 Objects):
+Expand to 3-4 thematic Volumes. Add keyboard navigation (arrow keys for pins/lenses) and print-friendly stylesheet for teachers printing handouts.

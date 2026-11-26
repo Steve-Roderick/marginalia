@@ -1,0 +1,74 @@
+id: sutton-hoo-helmet
+volume: 3
+volume_title: "Frail Ink & Stubborn Matter"
+volume_total: 4
+order: 2
+bm_registration: "1939,1010.93"
+bm_number: "M&ME 1939,1010.93"
+title: "The Sutton Hoo Helmet"
+date_display: "Early 7th century AD"
+origin: "Sutton Hoo, Suffolk (Anglo-Saxon England)"
+dimensions: "31.8 × 21.5 cm · Iron, tinned bronze, garnet & gold"
+license: "CC BY-NC-SA 4.0"
+
+media:
+  src: "/artifacts/sutton-hoo-helmet.webp"
+  width: 1257
+  height: 1800
+  alt: "Reconstructed Anglo-Saxon iron and bronze war helmet with a sculpted human face mask, silver-inlaid eyebrows, mustache, and cheek-guards."
+  photo_credit: "Photograph by Geni (Wikimedia Commons, Public Domain)."
+  object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
+
+blind_look:
+  prompt: "Before you know how many rusted pieces this face was glued back together from: look closely at the eyebrows and the mustache. Do you see the animals hiding in the mask?"
+  camera: { x: 0.5, y: 0.48, scale: 1.0 }
+
+close_read:
+  source_language: "Material Reading & Beowulf (Old English)"
+  translator: "Francis B. Gummere (1910) / British Museum Conservation Archive"
+  beats:
+    - id: "boar-brows"
+      label: "Brows · Garnet-Inlaid Boars & One-Eyed Shadow"
+      camera: { x: 0.5, y: 0.48, scale: 2.45 }
+      text: "Each bronze eyebrow is inlaid with silver wire and tiny cut garnets, ending in gilded boar heads. Look closer: only the right brow has gold foil tucked behind its garnets—so by firelight, one eye glowed while the other stayed dark."
+      highlights:
+        - phrase: "one eye glowed"
+          note: "In Norse and Anglo-Saxon myth, Woden (Odin) sacrificed one eye for wisdom. In a flickering mead-hall, the wearer of this helmet literally became the one-eyed god."
+
+    - id: "flying-dragon"
+      label: "Mask · The Hidden Dragon in the Face"
+      camera: { x: 0.5, y: 0.56, scale: 2.35 }
+      text: "The nose, mustache, and flared eyebrows together form a winged bird of prey swooping down the face—locked nose-to-nose with a gilded dragon whose spine runs across the helmet’s iron crest."
+      highlights:
+        - phrase: "winged bird of prey"
+          note: "It is a visual riddle built for a warrior aristocracy: what looks like a stern human face from ten paces dissolves into predator animals at sword’s reach."
+
+    - id: "beowulf-echo"
+      label: "Crest · ‘Guarded by Boar-Shapes’"
+      camera: { x: 0.5, y: 0.25, scale: 2.2 }
+      text: "‘Around the helmet’s crown, a wealth-wrought band kept watch above, wound with wires, that no battle-hardened blade might sharply wound him when the shield-bearer went out against his foes.’"
+      highlights:
+        - phrase: "kept watch above"
+          note: "Buried inside a 90-foot oak ship dragged half a mile uphill from the River Deben—almost certainly the grave of King Rædwald of East Anglia."
+
+unreliable_label:
+  camera: { x: 0.5, y: 0.48, scale: 1.35 }
+  official_text: "Iron and tinned-bronze helmet with face mask and cheek-pieces, excavated from Mound 1 at Sutton Hoo, Suffolk, in 1939. Donated to the British Museum by Edith Pretty."
+  redactions:
+    - match: "Iron and tinned-bronze helmet"
+      truth: "When excavators opened the collapsed ship chamber in August 1939, the helmet wasn’t a helmet at all—it was a heap of over 500 paper-thin, corroded iron fragments that took British Museum conservators until 1971 to reassemble like a three-dimensional jigsaw puzzle."
+    - match: "excavated from Mound 1 at Sutton Hoo, Suffolk, in 1939"
+      truth: "Dug up in frantic haste by self-taught Suffolk archaeologist Basil Brown just weeks before World War II broke out—then immediately packed into crates and hidden in an abandoned London Underground tunnel to survive the Blitz."
+
+echo:
+  camera: { x: 0.5, y: 0.48, scale: 1.0 }
+  work_title: "Beowulf (lines 3156–3162)"
+  author: "Anonymous Old English Poet"
+  year: "c. 8th–10th century"
+  lines:
+    - "Then the people of the Geats built a mound on the headland,"
+    - "high and broad, seen far by sea-farers,"
+    - "and in the barrow they placed rings and jewels,"
+    - "all such adornments as brave men had taken from the hoard…"
+  commentary: "Rust tried for thirteen hundred years to turn an Anglo-Saxon king’s face back into Suffolk dirt—only for patient hands to stitch five hundred iron splinters back into a gaze."
+  lingering_thought: "If everything you owned broke into five hundred pieces, what single object would be worth thirty years of putting back together?"
