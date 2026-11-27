@@ -1,0 +1,74 @@
+id: piltdown-skull
+volume: 6
+volume_title: "Fakes, Hoaxes & Stolen Relics"
+volume_total: 4
+order: 2
+bm_registration: "NHM E.590–594"
+bm_number: "Natural History Museum, London"
+title: "The Piltdown Man Forgery"
+date_display: "1912 (Exposed 1953)"
+origin: "Barkham Manor, East Sussex, England"
+dimensions: "Human cranium + orangutan mandible · Chemically stained"
+license: "CC BY-NC-SA 4.0"
+
+media:
+  src: "/artifacts/piltdown-skull.webp"
+  width: 1599
+  height: 1400
+  alt: "Historical photograph of the reconstructed Piltdown skull combining dark human cranial fragments with a filed ape jawbone."
+  photo_credit: "Photograph via Wellcome Collection (Wikimedia Commons, CC BY 4.0)."
+  object_credit: "Original specimens held by the Natural History Museum, London."
+
+blind_look:
+  prompt: "A medieval human cranium paired with a Bornean orangutan jawbone, stained brown with iron salts and potassium dichromate to match Sussex gravel. Announced in December 1912 as the ‘missing link,’ it fooled paleontology for forty-one years."
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+
+close_read:
+  source_language: "Geological Society of London Announcement (1912) & 1953 Forensics"
+  translator: "Kenneth Oakley, Joseph Weiner & Wilfrid Le Gros Clark (1953)"
+  beats:
+    - id: "human-cranium"
+      label: "Cranium · A 600-Year-Old Human Skull"
+      camera: { x: 0.48, y: 0.3, scale: 2.35 }
+      text: "The skullcap fragments belonged to a modern human—roughly 600 years old—deliberately broken and soaked in potassium dichromate and iron sulfate so they looked like half-million-year-old Pleistocene fossils."
+      highlights:
+        - phrase: "soaked in potassium dichromate"
+          note: "British scientists eagerly embraced Piltdown because it had a huge ‘intelligent’ English brain paired with an ape jaw—flatly confirming Victorian biases while rival Neanderthal fossils were found in Germany and France."
+
+    - id: "filed-jaw"
+      label: "Mandible · The Filed Orangutan Molars"
+      camera: { x: 0.56, y: 0.72, scale: 2.5 }
+      text: "The lower jaw came from a Bornean orangutan. To hide its ape anatomy, the forger snapped off the hinge joint that would have proved it could not attach to a human skull—and filed the molar teeth flat with a steel file."
+      highlights:
+        - phrase: "filed the molar teeth flat"
+          note: "When Oxford anatomists finally inspected the molars under a microscope in 1953, the scratch marks from a modern metal file were visible in plain sight—alongside paint on the canine tooth."
+
+    - id: "cricket-bat"
+      label: "Associated Find · The Fossil ‘Cricket Bat’"
+      camera: { x: 0.36, y: 0.54, scale: 2.3 }
+      text: "In 1914, amateur antiquarian Charles Dawson pulled an even bolder trophy from the same gravel pit: a sixteen-inch slab of fossil elephant thighbone whittled into the unmistakable shape of an English cricket bat."
+      highlights:
+        - phrase: "English cricket bat"
+          note: "Even that obvious joke passed peer review in 1914—until 1953 testing proved the bone had been carved cleanly with a steel pocketknife, not a flint scraper."
+
+unreliable_label:
+  camera: { x: 0.5, y: 0.5, scale: 1.35 }
+  official_text: "Composite cranial and mandibular remains formerly designated Eoanthropus dawsoni (‘Piltdown Man’), recovered in East Sussex, 1912; exposed as a deliberate hoax by fluorine dating in 1953."
+  redactions:
+    - match: "exposed as a deliberate hoax by fluorine dating in 1953"
+      truth: "For forty years, the real bones were kept locked in a museum safe while visiting scholars were handed plaster casts—preventing anyone from spotting the steel file marks or smelling the chemical stain."
+    - match: "recovered in East Sussex, 1912"
+      truth: "In 2016, a DNA and CT-scan forensic study by the Natural History Museum concluded that amateur lawyer Charles Dawson acted alone—having already faked at least thirty-eight other Sussex antiquities."
+
+echo:
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+  work_title: "An Essay on Criticism (excerpt)"
+  author: "Alexander Pope"
+  year: "1711"
+  lines:
+    - "A little learning is a dang’rous thing;"
+    - "Drink deep, or taste not the Pierian spring:"
+    - "There shallow draughts intoxicate the brain,"
+    - "And drinking largely sobers us again."
+  commentary: "Piltdown Man sidelined genuine African hominin fossils like the Taung Child for three decades simply because it told Edwardian Britain what it wanted to hear."
+  archival_footnote: "In 2016, Natural History Museum researchers extracted ancient DNA from the Piltdown jaw and matched it to a single Bornean orangutan—and found dental putty stuffed inside the teeth holding tiny Sussex gravel pebbles to add fossil weight."

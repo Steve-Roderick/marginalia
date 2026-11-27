@@ -1,0 +1,76 @@
+id: antikythera-mechanism
+volume: 5
+volume_title: "Lost Machines & Dead Maps"
+volume_total: 4
+order: 1
+bm_registration: "NAMA X 15087"
+bm_number: "Fragment A"
+title: "The Antikythera Mechanism"
+date_display: "c. 150–100 BC"
+origin: "Antikythera Shipwreck, Greece"
+dimensions: "18.0 × 15.0 cm (Fragment A) · Corroded bronze gears"
+license: "CC BY-NC-SA 4.0"
+
+media:
+  src: "/artifacts/antikythera-mechanism.webp"
+  width: 1800
+  height: 1192
+  alt: "Green corroded lump of ancient Greek bronze gearwheels fused together by two millennia under the Aegean Sea."
+  photo_credit: "Photograph by Peulle (Wikimedia Commons, CC BY-SA 4.0)."
+  object_credit: "Object record courtesy of the National Archaeological Museum, Athens."
+
+blind_look:
+  prompt: "A shoebox-sized mass of corroded bronze gears hauled from a Roman-era shipwreck 45 meters beneath the Aegean Sea in 1901. X-ray tomography revealed at least thirty interlocking hand-cut gearwheels inside."
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+
+close_read:
+  source_language: "Koine Greek (Microscopic Inscribed Cover Plates)"
+  translator: "Antikythera Mechanism Research Project (2006–2016)"
+  beats:
+    - id: "main-gear"
+      label: "Fragment A · The 223-Tooth Gearwheel"
+      camera: { x: 0.48, y: 0.52, scale: 2.35 }
+      text: "Its largest surviving wheel carries exactly 223 triangular teeth—the exact number of lunar months in the Babylonian Saros eclipse cycle (18 years, 11 days, 8 hours), allowing the operator to turn a hand crank and predict future solar and lunar eclipses."
+      highlights:
+        - phrase: "223 triangular teeth"
+          note: "No comparable precision gear-train is known in Europe until medieval astronomical cathedral clocks appeared more than 1,400 years later."
+
+    - id: "pin-and-slot"
+      label: "Inner Train · Epicyclic Pin-and-Slot Drive"
+      camera: { x: 0.62, y: 0.44, scale: 2.6 }
+      text: "A tiny pin riding inside an off-center slot sped up and slowed down the lunar pointer automatically—mechanically modeling the Moon’s variable elliptical speed around the Earth according to Hipparchus’s lunar theory."
+      highlights:
+        - phrase: "variable elliptical speed"
+          note: "Whoever built it did not merely track average cycles; they encoded non-uniform orbital math into brass teeth less than two millimeters wide."
+
+    - id: "olympic-dial"
+      label: "Back Plate · The Four-Year Games Dial"
+      camera: { x: 0.34, y: 0.56, scale: 2.4 }
+      text: "Micro-CT scans of the corroded back cover uncovered tiny Greek letters naming the four-year Olympiad cycle—marking when the Olympic, Pythian, Isthmian, and Nemean games fell on the calendar."
+      highlights:
+        - phrase: "four-year Olympiad cycle"
+          note: "Greek city-states used different local months; the four-year athletic festivals served as the closest thing the ancient Mediterranean had to a shared universal calendar."
+
+unreliable_label:
+  camera: { x: 0.5, y: 0.5, scale: 1.35 }
+  official_text: "Fragmentary bronze geared astronomical calculator (NAMA X 15087), recovered from the Antikythera shipwreck off Crete in 1901; Hellenistic period, late 2nd century BC."
+  redactions:
+    - match: "recovered from the Antikythera shipwreck off Crete in 1901"
+      truth: "Ignored for eight months in a museum courtyard pile of wet bronze statue limbs until archaeologist Valerios Stais noticed a tiny gearwheel poking out of a split lump of calcified rock in May 1902."
+    - match: "geared astronomical calculator"
+      truth: "For decades, senior classicists insisted the gears must have fallen off a later medieval ship—refusing to believe ancient Greeks built differential-grade mechanical computers."
+
+echo:
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+  work_title: "The Tempest (Act I, Scene 2)"
+  author: "William Shakespeare"
+  year: "1611"
+  lines:
+    - "Full fathom five thy father lies;"
+    - "Of his bones are coral made;"
+    - "Those are pearls that were his eyes:"
+    - "Nothing of him that doth fade,"
+    - "But doth suffer a sea-change"
+    - "Into something rich and strange."
+  commentary: "Two thousand years on the seabed fused thirty bronze gears into a single block of green mineral crust, preserving the only surviving specimen of Hellenistic precision clockwork."
+  archival_footnote: "In 2005, an eight-ton custom X-ray CT scanner (‘BladeRunner’) had to be trucked directly into the National Archaeological Museum in Athens—revealing more than 3,500 characters of an ancient Greek user manual hidden beneath layers of marine corrosion."

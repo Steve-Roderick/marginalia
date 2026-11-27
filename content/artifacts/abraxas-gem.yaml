@@ -1,0 +1,74 @@
+id: abraxas-gem
+volume: 4
+volume_title: "Curses, Spells & Petty Magic"
+volume_total: 4
+order: 4
+bm_registration: "Thorvaldsens I1679"
+bm_number: "I1679 (Roman Egypt)"
+title: "The Abraxas Amulet Gem"
+date_display: "2nd–3rd century AD"
+origin: "Alexandria, Roman Egypt"
+dimensions: "c. 2.2 × 1.7 cm · Carved green jasper intaglio"
+license: "CC BY-NC-SA 4.0"
+
+media:
+  src: "/artifacts/abraxas-gem.webp"
+  width: 1400
+  height: 1687
+  alt: "Oval carved green jasper magical intaglio depicting a rooster-headed figure in Roman armor with twin serpents for legs, holding a whip and shield."
+  photo_credit: "Photograph by Jakob Faurvig, Thorvaldsens Museum (Wikimedia Commons, CC0)."
+  object_credit: "Object data courtesy of Thorvaldsens Museum, Copenhagen (Public Domain / CC0)."
+
+blind_look:
+  prompt: "An oval slab of green jasper small enough to set in a signet ring, carved in Roman Egypt during the second century AD. Its central figure has the head of a rooster, the armor of a Roman legionary, and twin serpents for legs."
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+
+close_read:
+  source_language: "Greek Magical Papyri & Gem Inscriptions (IAW / ABPAΞAΣ)"
+  translator: "Campbell Bonner / Roy Kotansky"
+  beats:
+    - id: "rooster-head"
+      label: "Upper Field · The Solar Rooster"
+      camera: { x: 0.5, y: 0.3, scale: 2.5 }
+      text: "The rooster head marks the dawn—a creature that crows to banish night demons—paired with a raised whip in the right hand to drive the chariot of the sun across the sky."
+      highlights:
+        - phrase: "banish night demons"
+          note: "Carved by workshops in Alexandria for ordinary Mediterranean buyers, these pocket stones blended Egyptian solar theology, Greek letters, and Jewish divine names into a single all-purpose talisman."
+
+    - id: "shield-name"
+      label: "Center · The Shield Inscribed ‘IAO’"
+      camera: { x: 0.5, y: 0.5, scale: 2.55 }
+      text: "Across the oval shield or reverse face runs the Greek spelling of the Hebrew name of God (IAΩ) alongside ‘ABRAXAS’—whose seven Greek letters add up in ancient numerology to exactly 365, the days of the solar year."
+      highlights:
+        - phrase: "add up in ancient numerology to exactly 365"
+          note: "In Greek isopsephy: α(1) + β(2) + ρ(100) + α(1) + ξ(60) + α(1) + ς(200) = 365. The wearer literally carried the entire calendar year on their finger."
+
+    - id: "serpent-legs"
+      label: "Lower Field · Twin Serpents"
+      camera: { x: 0.5, y: 0.74, scale: 2.45 }
+      text: "Instead of human feet, two coiled serpents sprout from beneath the Roman cuirass—borrowed from Greek myths of the earth-born Giants who could never be toppled."
+      highlights:
+        - phrase: "Roman cuirass"
+          note: "Hundreds of surviving ‘anguipede’ gems follow the exact same mass-produced visual template, sold as fever cures, travel charms, and courtroom luck-pieces."
+
+unreliable_label:
+  camera: { x: 0.5, y: 0.5, scale: 1.35 }
+  official_text: "Oval green jasper intaglio amulet depicting the rooster-headed anguipede deity (‘Abraxas’) holding whip and shield, Roman Imperial period, 2nd–3rd century AD."
+  redactions:
+    - match: "the rooster-headed anguipede deity (‘Abraxas’)"
+      truth: "Early Christian writers dismissed these gems as sinister ‘Gnostic heresy,’ yet archaeological finds show ordinary Romans wore them the way people later carried aspirin—mostly against malaria, stomach pain, and bad luck."
+    - match: "green jasper intaglio"
+      truth: "Even the stone color was a prescription: ancient lapidary manuals specifically assigned green jasper to digestive ailments and bloodstone to stopping bleeding."
+
+echo:
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+  work_title: "The Collar (excerpt)"
+  author: "George Herbert"
+  year: "1633"
+  lines:
+    - "Leave thy cold dispute"
+    - "Of what is fit, and not. Forsake thy cage,"
+    - "Thy rope of sands,"
+    - "Which petty thoughts have made, and made to thee…"
+  commentary: "Long before modern occult revivals, the Abraxas gem was a practical piece of Alexandrian street religion—combining Greek, Hebrew, and Egyptian formulas on a two-centimeter pebble."
+  archival_footnote: "Medieval European jewelers frequently recycled ancient Roman Abraxas gems into Christian bishops’ signet rings and reliquaries—mistaking the rooster-headed, snake-legged solar figure for an obscure Old Testament angel."

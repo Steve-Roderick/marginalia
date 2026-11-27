@@ -1,0 +1,74 @@
+id: witch-bottle
+volume: 4
+volume_title: "Curses, Spells & Petty Magic"
+volume_total: 4
+order: 3
+bm_registration: "MOL A23542"
+bm_number: "Guildhall / Museum of London"
+title: "The Greenwich Witch Bottle"
+date_display: "Late 17th century"
+origin: "London, England (Rhenish Stoneware)"
+dimensions: "c. 21 cm high · Salt-glazed Bellarmine jug"
+license: "CC BY-NC-SA 4.0"
+
+media:
+  src: "/artifacts/witch-bottle.webp"
+  width: 1237
+  height: 1900
+  alt: "Brown salt-glazed stoneware Bellarmine jug embossed with a bearded face on its neck, displayed alongside corroded iron pins and nails."
+  photo_credit: "Photograph by Ethan Doyle White (Wikimedia Commons, CC BY-SA 4.0)."
+  object_credit: "Object record courtesy of the Museum of London / Guildhall collections."
+
+blind_look:
+  prompt: "A salt-glazed German wine jug imported into seventeenth-century London, sealed tight with a cork and buried upside-down beneath a hearth. Inside were bent brass pins, iron nails, human hair, fingernail clippings, and urine."
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+
+close_read:
+  source_language: "17th-Century English Folk Recipe (Joseph Blagrave, 1671)"
+  translator: "Alan Massey / Museum of London Archaeology"
+  beats:
+    - id: "bearded-neck"
+      label: "Neck · The Bearded ‘Bellarmine’ Mask"
+      camera: { x: 0.5, y: 0.34, scale: 2.4 }
+      text: "Mass-produced in the Rhineland to ship wine and oil to England, Bartmann jugs carried a scowling bearded face on the neck—nicknamed ‘Bellarmines’ by English Protestants mocking the Catholic Cardinal Roberto Bellarmino."
+      highlights:
+        - phrase: "scowling bearded face"
+          note: "Householders chose Bellarmine jugs for counter-witchcraft specifically because the vessel’s stout belly and glaring face resembled a miniature human body."
+
+    - id: "pins-and-urine"
+      label: "Contents · Bent Pins, Nails & Urine"
+      camera: { x: 0.5, y: 0.64, scale: 2.35 }
+      text: "‘Take your water, and put it into a bottle, with needles, pins, and nails; cork it up fast, and bury it in the earth, or set it on the fire—and the witch shall be tormented until the spell is broken.’"
+      highlights:
+        - phrase: "needles, pins, and nails"
+          note: "The logic was sympathetic counter-magic: boiling or burying the victim’s own urine with sharp iron was meant to cause agonizing bladder retention in the witch who had cast the curse."
+
+    - id: "hearth-burial"
+      label: "Base · Sealed Under the Fireplace"
+      camera: { x: 0.5, y: 0.8, scale: 2.25 }
+      text: "Over two hundred witch bottles have been uncovered during renovations across England and colonial New England—almost always tucked beneath hearthstones, thresholds, or chimney breasts, often inverted."
+      highlights:
+        - phrase: "beneath hearthstones"
+          note: "Chimneys and doorways were considered the weak points where hostile spirits entered a house; burying a bottle under the fire kept its contents perpetually warm."
+
+unreliable_label:
+  camera: { x: 0.5, y: 0.5, scale: 1.35 }
+  official_text: "Rhenish salt-glazed stoneware Bartmann jug repurposed as an apotropaic ‘witch bottle’, late 17th century, excavated in London with organic and metallic contents intact."
+  redactions:
+    - match: "organic and metallic contents intact"
+      truth: "In 2004, an intact corked witch bottle dug up in Greenwich still sloshed with 300-year-old human urine—which chemists analyzed to find nicotine metabolites (from pipe tobacco), twelve iron nails, eight brass pins, ten fingernail clippings, and a lock of hair."
+    - match: "repurposed as an apotropaic ‘witch bottle’"
+      truth: "An illegal underground counter-curse practiced quietly by ordinary Londoners at the exact same moment Isaac Newton was writing the Principia a few miles away."
+
+echo:
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+  work_title: "Macbeth (Act IV, Scene 1)"
+  author: "William Shakespeare"
+  year: "1606"
+  lines:
+    - "Double, double toil and trouble;"
+    - "Fire burn and caldron bubble."
+    - "Cool it with a baboon’s blood,"
+    - "Then the charm is firm and good."
+  commentary: "While printed treatises debated witch trials in Latin, ordinary households relied on a practical, cheap piece of kitchen hardware buried beneath the floorboards."
+  archival_footnote: "Chemical analysis of the intact Greenwich witch bottle (published in the British Journal of Archaeology in 2009) confirmed the liquid was human urine from a male smoker—alongside a tiny heart-shaped piece of leather pierced straight through with a bent brass pin."

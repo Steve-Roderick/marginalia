@@ -1,0 +1,74 @@
+id: incantation-bowl
+volume: 4
+volume_title: "Curses, Spells & Petty Magic"
+volume_total: 4
+order: 2
+bm_registration: "MET 32.150.90"
+bm_number: "32.150.90"
+title: "The Aramaic Incantation Bowl"
+date_display: "c. 5th–7th century AD"
+origin: "Ctesiphon / Nippur, Sasanian Iraq"
+dimensions: "15.2 cm diameter · Ink on earthenware"
+license: "CC BY-NC-SA 4.0"
+
+media:
+  src: "/artifacts/incantation-bowl.webp"
+  width: 792
+  height: 800
+  alt: "Shallow unglazed earthenware bowl with concentric spiral lines of black Aramaic script coiled around its interior."
+  photo_credit: "Photograph courtesy of The Metropolitan Museum of Art (CC0)."
+  object_credit: "Object data courtesy of The Metropolitan Museum of Art Open Access (CC0)."
+
+blind_look:
+  prompt: "An unglazed clay soup bowl, 15.2 centimeters across, covered on the inside with tight spirals of black Aramaic ink. Households in sixth-century Iraq buried these upside-down beneath their doorways."
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+
+close_read:
+  source_language: "Jewish Babylonian Aramaic (Spiral Ink Script)"
+  translator: "Dan Levene / Shaul Shaked"
+  beats:
+    - id: "spiral-trap"
+      label: "Interior · Coiled Script"
+      camera: { x: 0.5, y: 0.48, scale: 2.35 }
+      text: "Bound and sealed are all evil spirits, liliths, male and female demons, and night-phantoms from the house, threshold, and bedchamber of this household—by the great seal-ring of King Solomon."
+      highlights:
+        - phrase: "Bound and sealed"
+          note: "The spiral text was not decorative: scribes believed an invading demon would be forced to read around the tightening coil until it was trapped beneath the overturned clay rim."
+
+    - id: "divorce-decree"
+      label: "Mid-Coil · Legal Eviction of a Demon"
+      camera: { x: 0.36, y: 0.54, scale: 2.5 }
+      text: "Many bowls borrow the exact courtroom vocabulary of a rabbinic writ of divorce (get), formally serving notice to a household demon that its marriage to the family is legally dissolved and it must vacate the premises."
+      highlights:
+        - phrase: "writ of divorce (get)"
+          note: "In late-antique Mesopotamia, magic worked like bureaucracy: if you served a spirit a properly formatted legal eviction notice, it was contractually obligated to leave."
+
+    - id: "pseudo-script"
+      label: "Rim · Fake Spells for Illiterate Buyers"
+      camera: { x: 0.64, y: 0.38, scale: 2.4 }
+      text: "Archaeologists have uncovered dozens of matching bowls from the same kilns covered in convincing-looking gibberish—sold by unscrupulous scribes to illiterate customers who could not tell real Aramaic from squiggles."
+      highlights:
+        - phrase: "convincing-looking gibberish"
+          note: "The Metropolitan Museum owns both genuine Aramaic bowls and ‘pseudo-Aramaic’ counterfeits excavated from the very same Iraqi neighborhoods."
+
+unreliable_label:
+  camera: { x: 0.5, y: 0.5, scale: 1.35 }
+  official_text: "Earthenware incantation bowl inscribed in black ink with a spiral Aramaic apotropaic text, Sasanian period (5th–7th century AD), excavated in Mesopotamia."
+  redactions:
+    - match: "apotropaic text"
+      truth: "A domestic demon-trap buried upside-down under bedroom floors and front doors—commissioned by Jewish, Christian, Zoroastrian, and Mandaean neighbors from the same local scribes."
+    - match: "inscribed in black ink"
+      truth: "Roughly ten percent of surviving bowls are complete frauds written in meaningless pseudo-letters by workshop hustlers who counted on their clients never checking the spelling."
+
+echo:
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+  work_title: "The Tyger (excerpt)"
+  author: "William Blake"
+  year: "1794"
+  lines:
+    - "What the hammer? what the chain,"
+    - "In what furnace was thy brain?"
+    - "What the anvil? what dread grasp,"
+    - "Dare its deadly terrors clasp!"
+  commentary: "Over two thousand incantation bowls have been excavated across Iraq and Iran, preserving the everyday anxieties—fever, miscarriage, bad neighbors—of Sasanian households."
+  archival_footnote: "Because clients paid scribes to name specific household members and enemies, incantation bowls preserve hundreds of ordinary sixth-century women’s names and maternal lineages that never appear in official Sasanian chronicles."

@@ -1,0 +1,72 @@
+id: inca-quipu
+volume: 5
+volume_title: "Lost Machines & Dead Maps"
+volume_total: 4
+order: 4
+bm_registration: "ML600001"
+bm_number: "Museo Larco, Lima"
+title: "The Inca Quipu"
+date_display: "c. AD 1400–1532"
+origin: "Andes (Tawantinsuyu / Inca Empire)"
+dimensions: "Cotton & camelid-fiber cords · Decimal knot system"
+license: "CC BY-NC-SA 4.0"
+
+media:
+  src: "/artifacts/inca-quipu.webp"
+  width: 1484
+  height: 1500
+  alt: "Intricate Andean Inca quipu made of braided cotton and alpaca-wool pendant cords tied with clusters of decimal knots."
+  photo_credit: "Photograph by bobistraveling, Museo Larco, Lima (Wikimedia Commons, CC BY 2.0)."
+  object_credit: "Object record courtesy of Museo Larco, Lima, Peru."
+
+blind_look:
+  prompt: "Braided cotton and alpaca cords dyed in distinct shades and tied with hundreds of tiny knots at measured intervals. Using knotted string alone, the Inca state tracked taxes, armies, and storehouses across 4,000 kilometers of Andes."
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+
+close_read:
+  source_language: "Base-10 Knotted Cord Accounting (Quipucamayoc Tradition)"
+  translator: "Leland Locke (1912) / Gary Urton (Harvard Khipu Database)"
+  beats:
+    - id: "primary-cord"
+      label: "Top · The Primary Cord & Color Coding"
+      camera: { x: 0.5, y: 0.24, scale: 2.3 }
+      text: "Every quipu hangs from a thick horizontal primary cord. Pendant strings loop off it in carefully grouped colors—white, brown, indigo, and barber-pole twists—categorizing maize, llamas, soldiers, or labor tribute."
+      highlights:
+        - phrase: "grouped colors"
+          note: "Even the twist direction of the yarn (S-spun vs. Z-spun) and whether a pendant loops over the front or back of the main cord carried binary administrative data."
+
+    - id: "decimal-knots"
+      label: "Pendant Cords · Base-10 Positional Knots"
+      camera: { x: 0.5, y: 0.54, scale: 2.5 }
+      text: "Three knot types encode a strict base-10 place-value system: figure-eight knots for the number 1, multi-turn long knots for 2 through 9 at the bottom, and stacked single knots higher up for tens, hundreds, and thousands. An empty gap means zero."
+      highlights:
+        - phrase: "An empty gap means zero"
+          note: "Top cords looping upward often sum the exact totals of the pendant cords hanging below them—allowing Inca auditors to cross-check provincial accounts like a physical spreadsheet."
+
+    - id: "burn-order"
+      label: "Lower Strands · The Lost Narrative Cords"
+      camera: { x: 0.5, y: 0.78, scale: 2.35 }
+      text: "Spanish chroniclers watched Inca record-keepers (‘quipucamayocs’) run their fingers down non-numeric cords and recite royal genealogies, census verdicts, and legal testimony—a secondary code still only partially reconstructed."
+      highlights:
+        - phrase: "recite royal genealogies"
+          note: "In 1583, the Third Council of Lima declared quipus ‘books of the devil’ and ordered Catholic priests to burn them—destroying almost the entire state archive of the largest empire in the pre-Columbian Americas."
+
+unreliable_label:
+  camera: { x: 0.5, y: 0.5, scale: 1.35 }
+  official_text: "Inca quipu (knotted-string recording device) of spun cotton and camelid fiber, Late Horizon (c. AD 1400–1532), Peru."
+  redactions:
+    - match: "knotted-string recording device"
+      truth: "A portable three-dimensional database that ran an empire of twelve million people without wheels, iron, or an alphabet—and could be rolled into a courier’s pouch and run across mountain suspension bridges."
+    - match: "Late Horizon (c. AD 1400–1532)"
+      truth: "Fewer than 1,000 Inca quipus survive worldwide today, largely because Spanish colonial officials burned tens of thousands of them in 1583 after realizing Indigenous clerks were using them to dispute colonial tax bills."
+
+echo:
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+  work_title: "A Noiseless Patient Spider (excerpt)"
+  author: "Walt Whitman"
+  year: "1868"
+  lines:
+    - "It launch’d forth filament, filament, filament, out of itself,"
+    - "Ever unreeling them, ever tirelessly speeding them."
+  commentary: "European conquerors assumed a civilization without ink had no records—until modern researchers proved that knotted cotton encoded decimal totals, checksums, and binary twist flags."
+  archival_footnote: "In 2017, Harvard undergraduate Manny Medrano matched six surviving 17th-century quipus from Santa Valley, Peru, to a 1670 Spanish colonial census—proving that cord colors corresponded directly to individual taxpayers’ first names."

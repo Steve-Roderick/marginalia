@@ -104,6 +104,9 @@ const VOLUME_EPIGRAPHS: Record<number, string> = {
   1: 'Customer rage, borrowed magic, dinner-table vanity, and a birthday invite at the edge of empire.',
   2: 'Tax receipts mistaken for epics, carved fury shrunk to a chessboard, and four tons of basalt far from home.',
   3: 'Broken clay that shook Victorian faith, five hundred iron splinters, two hundred glass shards, and brass cannons on a banquet table.',
+  4: 'Lead curses tossed into hot springs, clay demon traps buried under doorways, and stoneware hearth bottles sealed with iron pins.',
+  5: 'Shipwrecked bronze gears, a palm-sized Babylonian world map, an undeciphered Minoan spiral, and knotted Andean ledgers.',
+  6: 'A nineteenth-century German crystal skull, a stained orangutan jaw, a pawned royal reliquary, and dried-ray sea monsters.',
 };
 
 export function getVolumes(): VolumeGroup[] {

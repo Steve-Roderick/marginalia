@@ -1,34 +1,12 @@
-const CACHE_NAME = 'marginalia-v5';
+const CACHE_NAME = 'marginalia-v6';
 
+// Precache the lightweight shell & cover; individual artifact HTML + WebP images
+// are cached automatically on first open so mobile install stays fast across 24+ readings.
 const PRECACHE_URLS = [
   '/',
   '/manifest.webmanifest',
   '/favicon.svg',
   '/apple-touch-icon.png',
-  '/artifacts/ea-nasir-tablet/',
-  '/artifacts/john-dee-mirror/',
-  '/artifacts/hoxne-pepper-pot/',
-  '/artifacts/vindolanda-birthday-invitation/',
-  '/artifacts/rosetta-stone/',
-  '/artifacts/lewis-berserker/',
-  '/artifacts/cyrus-cylinder/',
-  '/artifacts/hoa-hakananaia/',
-  '/artifacts/flood-tablet/',
-  '/artifacts/sutton-hoo-helmet/',
-  '/artifacts/portland-vase/',
-  '/artifacts/mechanical-galleon/',
-  '/artifacts/ea-nasir-tablet.webp',
-  '/artifacts/john-dee-mirror.webp',
-  '/artifacts/hoxne-pepper-pot.webp',
-  '/artifacts/vindolanda-birthday-invitation.webp',
-  '/artifacts/rosetta-stone.webp',
-  '/artifacts/lewis-berserker.webp',
-  '/artifacts/cyrus-cylinder.webp',
-  '/artifacts/hoa-hakananaia.webp',
-  '/artifacts/flood-tablet.webp',
-  '/artifacts/sutton-hoo-helmet.webp',
-  '/artifacts/portland-vase.webp',
-  '/artifacts/mechanical-galleon.webp',
 ];
 
 self.addEventListener('install', (event) => {

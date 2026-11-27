@@ -1,0 +1,74 @@
+id: babylonian-world-map
+volume: 5
+volume_title: "Lost Machines & Dead Maps"
+volume_total: 4
+order: 2
+bm_registration: "1882,0714.509"
+bm_number: "BM 92687"
+title: "The Babylonian Map of the World"
+date_display: "c. 600 BC"
+origin: "Sippar, Iraq (Neo-Babylonian)"
+dimensions: "12.2 × 8.2 cm · Baked clay"
+license: "CC BY-NC-SA 4.0"
+
+media:
+  src: "/artifacts/babylonian-world-map.webp"
+  width: 1800
+  height: 1196
+  alt: "Small baked clay tablet with cuneiform text at the top and an incised circular diagram of rivers, cities, and triangular outer regions below."
+  photo_credit: "Photograph by Osama Shukir Muhammed Amin (Wikimedia Commons, CC BY-SA 4.0)."
+  object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
+
+blind_look:
+  prompt: "A palm-sized clay tablet, 12.2 by 8.2 centimeters, incised with two concentric circles and eight radiating triangles. It is the oldest surviving map of the known world—with Babylon drawn squarely across the middle."
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+
+close_read:
+  source_language: "Neo-Babylonian Cuneiform (Imago Mundi)"
+  translator: "Irving Finkel / Wayne Horowitz"
+  beats:
+    - id: "bitter-river"
+      label: "Center · Babylon & The Bitter River"
+      camera: { x: 0.5, y: 0.62, scale: 2.35 }
+      text: "A horizontal rectangle marks Babylon straddling the Euphrates River, ringed by a circular ocean labeled ‘Bitter River’—the salt sea that Babylonian geographers believed encircled the entire habitable earth."
+      highlights:
+        - phrase: "Bitter River"
+          note: "Neighboring powers—Assyria, Urartu, Elam, and the marshes of southern Iraq—appear as small labeled circles tucked inside the ring, while Egypt and Greece are omitted completely."
+
+    - id: "outer-triangles"
+      label: "Outer Edge · ‘Where the Sun Is Not Seen’"
+      camera: { x: 0.68, y: 0.56, scale: 2.5 }
+      text: "Beyond the Bitter River jut eight triangular regions (nagu), annotated with distances in double-hours of marching. The northern triangle is labeled simply: ‘Where the sun is not seen.’"
+      highlights:
+        - phrase: "Where the sun is not seen"
+          note: "The map deliberately shifts from real geography inside the ring to mythic wilderness outside it—where horned bulls, sea-serpents, and the immortal flood-survivor Utnapishtim dwell."
+
+    - id: "broken-text"
+      label: "Upper Register · The Cosmic Caption"
+      camera: { x: 0.5, y: 0.24, scale: 2.3 }
+      text: "Above the diagram, eleven lines of cuneiform list the ruined cities and monstrous beasts created by Marduk on top of the restless sea—ending with a scribe’s colophon noting it was copied from an even older damaged original."
+      highlights:
+        - phrase: "copied from an even older damaged original"
+          note: "Like a medieval monk copying a torn manuscript, the Babylonian scribe faithfully preserved a centuries-old cosmological diagram already missing pieces."
+
+unreliable_label:
+  camera: { x: 0.5, y: 0.5, scale: 1.35 }
+  official_text: "Clay tablet; Neo-Babylonian map of the world (BM 92687) with cuneiform description on obverse and reverse. Excavated at Sippar by Hormuzd Rassam, 1881; acquired 1882."
+  redactions:
+    - match: "map of the world"
+      truth: "Not a navigation chart at all: no merchant could have walked a mile using it. It is an ideological diagram designed to prove that Babylon sat at the literal geometric center of the universe."
+    - match: "with cuneiform description on obverse and reverse"
+      truth: "In 1995, a graduate student spotted a tiny uncataloged clay fragment in a British Museum drawer that snapped cleanly onto the broken right edge—restoring the missing fourth outer triangle."
+
+echo:
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+  work_title: "On First Looking into Chapman’s Homer (excerpt)"
+  author: "John Keats"
+  year: "1816"
+  lines:
+    - "Much have I travell’d in the realms of gold,"
+    - "And many goodly states and kingdoms seen;"
+    - "Round many western islands have I been"
+    - "Which bards in fealty to Apollo hold."
+  commentary: "Six hundred years before Ptolemy drew latitude and longitude, a Babylonian scribe fit rivers, rival kingdoms, and the edge of darkness onto twelve centimeters of clay."
+  archival_footnote: "Right in the dead center of the tablet’s circular ocean sits a small pinhole—the physical mark left by the sharp point of a Babylonian scribe’s compass needle 2,600 years ago."

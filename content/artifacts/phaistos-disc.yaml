@@ -1,0 +1,74 @@
+id: phaistos-disc
+volume: 5
+volume_title: "Lost Machines & Dead Maps"
+volume_total: 4
+order: 3
+bm_registration: "HM Π 1358"
+bm_number: "Heraklion Museum"
+title: "The Phaistos Disc"
+date_display: "c. 1700 BC (Middle–Late Minoan)"
+origin: "Palace of Phaistos, Crete"
+dimensions: "15.8 cm diameter · 2.1 cm thick · Fired clay"
+license: "CC BY-NC-SA 4.0"
+
+media:
+  src: "/artifacts/phaistos-disc.webp"
+  width: 1798
+  height: 1200
+  alt: "Circular fired clay disc stamped in a clockwise spiral with 45 distinct pictorial symbols separated by vertical dividing lines."
+  photo_credit: "Photograph by Gleb Simonov (Wikimedia Commons, Public Domain)."
+  object_credit: "Object record courtesy of the Heraklion Archaeological Museum, Crete."
+
+blind_look:
+  prompt: "A disc of fired clay, 15.8 centimeters across, stamped on both sides with 241 impressions made from 45 pre-cut metal or wood punches. Found in a Minoan palace basement in 1908, its language remains completely undeciphered."
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+
+close_read:
+  source_language: "Undeciphered Minoan Pictographic Script (45 Unique Stamps)"
+  translator: "Luigi Pernier (1908) / Jean-Pierre Olivier"
+  beats:
+    - id: "movable-type"
+      label: "Outer Ring · Pre-Cut Punches"
+      camera: { x: 0.34, y: 0.44, scale: 2.4 }
+      text: "Unlike Linear A or cuneiform, none of the 241 signs on the Phaistos Disc were drawn by hand. Every plumed head, shield, rosette, and ship was pressed into wet clay using reusable preformed stamps—a form of movable type three thousand years before Gutenberg."
+      highlights:
+        - phrase: "reusable preformed stamps"
+          note: "Why someone manufactured 45 precision punches to print a single surviving clay disc remains one of archaeology’s sharpest puzzles."
+
+    - id: "plumed-head"
+      label: "Spiral Path · The Plumed Head Prefix"
+      camera: { x: 0.54, y: 0.48, scale: 2.55 }
+      text: "The most frequent symbol—a profile human head wearing a mohawk-like plumed crest—appears nineteen times, almost always at the start of a word-group divided by incised vertical lines."
+      highlights:
+        - phrase: "nineteen times"
+          note: "Overlapping clay ridges prove the printer worked from the outer rim inward toward the center, occasionally erasing and re-stamping a sign when they ran short of room."
+
+    - id: "undeciphered-corpus"
+      label: "Center · A One-Document Dead End"
+      camera: { x: 0.5, y: 0.52, scale: 2.3 }
+      text: "With only 61 word-groups across both faces and zero bilingual parallels, cryptographers agree the disc is statistically impossible to decipher unless another inscription in the same script is excavated."
+      highlights:
+        - phrase: "statistically impossible to decipher"
+          note: "That has not stopped dozens of amateur and academic decoders from claiming it is a Minoan prayer, a board game, an astronomical calendar, or a legal land deed—every translation contradicting the last."
+
+unreliable_label:
+  camera: { x: 0.5, y: 0.5, scale: 1.35 }
+  official_text: "Fired clay disc stamped on both faces with a spiral sequence of 241 pictographic signs (45 distinct types). Excavated in Room 101 of the Palace of Phaistos, Crete, by Luigi Pernier in July 1908."
+  redactions:
+    - match: "Excavated in Room 101 of the Palace of Phaistos, Crete, by Luigi Pernier in July 1908"
+      truth: "Found in a dark storage pocket right beside a broken Linear A tablet—making it so bizarrely unique that art dealer Jerome Eisenberg accused Pernier of forging it in 1908 to outshine Arthur Evans at Knossos."
+    - match: "241 pictographic signs (45 distinct types)"
+      truth: "The Greek Ministry of Culture has repeatedly refused thermoluminescence dating on the clay itself because drilling even a tiny sample would damage the disc—keeping the forgery debate permanently alive."
+
+echo:
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+  work_title: "The Rime of the Ancient Mariner (excerpt)"
+  author: "Samuel Taylor Coleridge"
+  year: "1798"
+  lines:
+    - "Day after day, day after day,"
+    - "We stuck, nor breath nor motion;"
+    - "As idle as a painted ship"
+    - "Upon a painted ocean."
+  commentary: "Stamped with forty-five crisp symbols and baked hard enough to survive a Bronze Age palace fire, the disc has outlasted every reader who knew what it said."
+  archival_footnote: "In 2008, the Unicode Consortium officially encoded all 45 Phaistos Disc signs (U+101D0–U+101FF)—making it possible to type an undeciphered 3,700-year-old Minoan script on any modern smartphone."

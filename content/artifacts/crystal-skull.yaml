@@ -1,0 +1,73 @@
+id: crystal-skull
+volume: 6
+volume_title: "Fakes, Hoaxes & Stolen Relics"
+volume_total: 4
+order: 1
+bm_registration: "Am1898C3.1"
+bm_number: "Am1898C3.1"
+title: "The British Museum Crystal Skull"
+date_display: "Late 19th century (Sold as Aztec)"
+origin: "Idar-Oberstein, Germany / Paris → London"
+dimensions: "15.0 × 21.0 cm · 5.25 kg solid rock crystal"
+license: "CC BY-NC-SA 4.0"
+
+media:
+  src: "/artifacts/crystal-skull.webp"
+  width: 1400
+  height: 1607
+  alt: "Life-sized human skull carved from a single solid block of clear Brazilian rock crystal, showing carved teeth and hollow eye sockets."
+  photo_credit: "Photograph by Vassil (Wikimedia Commons, CC0)."
+  object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
+
+blind_look:
+  prompt: "Five and a quarter kilograms of solid Brazilian quartz crystal carved into a life-sized human skull. Purchased from Tiffany & Co. in 1897 as an ancient Aztec relic, it sat in the British Museum’s Mexican gallery for nearly a century."
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+
+close_read:
+  source_language: "British Museum Department of Scientific Research (1996 & 2008)"
+  translator: "Margaret Sax, Jane Walsh & Ian Freestone"
+  beats:
+    - id: "teeth-grooves"
+      label: "Jaw · Rotary Wheel Marks on the Teeth"
+      camera: { x: 0.5, y: 0.72, scale: 2.55 }
+      text: "Under a scanning electron microscope, silicone molds of the tooth grooves showed crisp, parallel striations cut by a fast-spinning metal lapidary wheel coated in synthetic carborundum—a tool that did not exist in pre-Columbian Mexico."
+      highlights:
+        - phrase: "fast-spinning metal lapidary wheel"
+          note: "Aztec lapidaries ground hard stone by hand using wood, bone, and quartz sand—leaving rounded, irregular grooves completely unlike the razor-straight wheel cuts on this jaw."
+
+    - id: "brazilian-quartz"
+      label: "Cranium · Inclusions of Brazilian Quartz"
+      camera: { x: 0.5, y: 0.34, scale: 2.3 }
+      text: "Microscopic chlorite inclusions trapped inside the clear rock crystal matched quartz veins in Brazil or Madagascar—far outside the trade network of the fifteenth-century Aztec Empire, but standard raw stock for nineteenth-century German gem-cutters."
+      highlights:
+        - phrase: "nineteenth-century German gem-cutters"
+          note: "The German lapidary town of Idar-Oberstein imported tons of Brazilian quartz in the 1860s–1880s to supply Paris antiquities dealers with ‘ancient’ curiosities."
+
+    - id: "boban-trail"
+      label: "Orbits · Eugène Boban’s Sales Ledger"
+      camera: { x: 0.5, y: 0.5, scale: 2.4 }
+      text: "Archival detective work traced the skull back to French antiquities dealer Eugène Boban, who failed to sell it in Mexico City in 1885, moved it to New York, and offloaded it to Tiffany & Co. for $950—who then resold it to the British Museum for £120."
+      highlights:
+        - phrase: "Eugène Boban"
+          note: "Boban also supplied a second crystal skull now in the Musée du Quai Branly in Paris—drilled vertically through the crown so it could hold a Catholic crucifix or flower stem."
+
+unreliable_label:
+  camera: { x: 0.5, y: 0.5, scale: 1.35 }
+  official_text: "Life-size human skull carved from a single block of rock crystal (Am1898C3.1). Purchased from Tiffany & Co., New York, in 1897 as an Aztec antiquity; reattributed to 19th-century Europe."
+  redactions:
+    - match: "Purchased from Tiffany & Co., New York, in 1897 as an Aztec antiquity"
+      truth: "When Mexican museum director Leopoldo Batres examined the skull in 1885, he immediately denounced it as a fake and had Boban’s shop investigated—forcing Boban to flee to New York and sell it to Tiffany’s instead."
+    - match: "reattributed to 19th-century Europe"
+      truth: "The British Museum still keeps it on public display in Gallery 24—not as an Aztec masterpiece, but as a monument to Victorian gullibility and scientific forensics."
+
+echo:
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+  work_title: "Hamlet (Act V, Scene 1)"
+  author: "William Shakespeare"
+  year: "c. 1601"
+  lines:
+    - "Alas, poor Yorick! I knew him, Horatio:"
+    - "a fellow of infinite jest, of most excellent fancy…"
+    - "Where be your gibes now? your gambols? your songs?"
+  commentary: "Carved in a European workshop and sold across three continents, the skull fooled curators, collectors, and popular mythology for a hundred years before an electron microscope settled the case."
+  archival_footnote: "In 2008, a joint British Museum and Smithsonian study published in the Journal of Archaeological Science examined silicone impressions of the British Museum and Smithsonian crystal skulls—confirming modern rotary abrasive marks on both."

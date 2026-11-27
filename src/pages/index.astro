@@ -9,7 +9,7 @@ const coverImage = volumes[0]?.artifacts[0]?.media.src;
 
 <BaseLayout
   title="Marginalia — A pocket anthology of unreliable history"
-  description="Twelve museum artifacts across three volumes, read closely in three quiet minutes. Begin unspoiled with a Blind Look, then mark up the official catalog record."
+  description={`${totalReadings} museum artifacts across ${volumes.length} volumes, read closely in three quiet minutes. Begin with a First Look, then mark up the official catalog record.`}
   ogImage={coverImage}
 >
   <main class="anthology-shell">
@@ -18,8 +18,8 @@ const coverImage = volumes[0]?.artifacts[0]?.media.src;
       <h1 class="anthology-tagline">A pocket anthology of unreliable history.</h1>
       <p class="anthology-lede">
         Museum placards are written to sound neutral, final, and bloodless. Physical artifacts
-        rarely are. Three volumes, {totalReadings} close readings—each built to be read on a phone
-        in three quiet minutes.
+        rarely are. {volumes.length} volumes, {totalReadings} close readings—each built to be read
+        on a phone in three quiet minutes.
       </p>
 
       <nav class="volume-pills" aria-label="Jump to volume">
@@ -73,7 +73,7 @@ const coverImage = volumes[0]?.artifacts[0]?.media.src;
                     <p class="toc-origin">
                       {artifact.date_display} · {artifact.origin}
                     </p>
-                    <span class="toc-cta">Begin Blind Look →</span>
+                    <span class="toc-cta">First Look →</span>
                   </div>
                 </a>
               </li>
@@ -86,7 +86,7 @@ const coverImage = volumes[0]?.artifacts[0]?.media.src;
     <footer class="anthology-footer">
       <div class="offline-pill" data-offline-status>
         <span class="offline-dot" aria-hidden="true"></span>
-        <span>Complete 3-Volume Static Edition · Offline Ready</span>
+        <span>{volumes.length}-Volume Static Edition · {totalReadings} Readings · Offline Ready</span>
       </div>
       <p>
         Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0). Photography credited in

@@ -1,0 +1,74 @@
+id: jenny-haniver
+volume: 6
+volume_title: "Fakes, Hoaxes & Stolen Relics"
+volume_total: 4
+order: 4
+bm_registration: "MHNT.ZOO.2010.0.1"
+bm_number: "Muséum de Toulouse"
+title: "The Jenny Haniver"
+date_display: "16th–19th century tradition"
+origin: "Antwerp / Atlantic Ports (Dried Skate Carcass)"
+dimensions: "c. 35 × 22 cm · Desiccated & varnished Rajidae"
+license: "CC BY-NC-SA 4.0"
+
+media:
+  src: "/artifacts/jenny-haniver.webp"
+  width: 1800
+  height: 1112
+  alt: "Dried and varnished guitarfish or skate carcass sculpted to resemble a horned, grimacing winged demon with folded arms."
+  photo_credit: "Photograph by Didier Descouens, Muséum de Toulouse (Wikimedia Commons, CC BY-SA 4.0)."
+  object_credit: "Specimen held by the Muséum de Toulouse, France."
+
+blind_look:
+  prompt: "The dried, sliced, and varnished carcass of a common Atlantic skate or guitarfish. For four hundred years, dockside sailors sculpted these carcasses into horned ‘sea-devils’ and sold them to apothecaries and collectors as genuine monsters."
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+
+close_read:
+  source_language: "Conrad Gessner (Historia Animalium, 1558) & Maritime Craft"
+  translator: "Natural History Archive / Muséum de Toulouse"
+  beats:
+    - id: "false-face"
+      label: "Underside · Nostrils & Mouth as a Grimacing Face"
+      camera: { x: 0.34, y: 0.48, scale: 2.35 }
+      text: "Turned belly-up, a ray’s natural gill slits, nostrils, and curved underside mouth already look startlingly like a frowning human face—requiring only a few strategic knife cuts and wooden pegs while drying in the sun."
+      highlights:
+        - phrase: "natural gill slits, nostrils, and curved underside mouth"
+          note: "Swiss naturalist Conrad Gessner blew the cover on the trick as early as 1558, warning readers in print that the ‘winged dragons’ sold in Antwerp ports were merely mutilated rays."
+
+    - id: "folded-wings"
+      label: "Pectoral Fins · Sculpted ‘Demon Wings’"
+      camera: { x: 0.54, y: 0.46, scale: 2.4 }
+      text: "Sailors trimmed the broad pectoral fins into jagged bat-wings or folded cloaks, pinned the pelvic fins into clawed feet, and coated the shriveled skin in amber varnish until it resembled petrified parchment."
+      highlights:
+        - phrase: "coated the shriveled skin in amber varnish"
+          note: "The name ‘Jenny Haniver’ likely corrupted the French ‘jeune d’Anvers’ (‘youth of Antwerp’)—the Flemish port where fishermen ran a brisk side-business selling dried monsters to gullible travelers."
+
+    - id: "cabinet-trade"
+      label: "Tail · From Renaissance Wunderkammer to Sideshow"
+      camera: { x: 0.72, y: 0.52, scale: 2.35 }
+      text: "Despite Gessner’s 1558 debunking, Jenny Hanivers kept turning up for another three centuries in aristocratic cabinets of curiosity, Mexican curio shops, and traveling fairs—rebranded as basilisks, mermen, and miniature angels."
+      highlights:
+        - phrase: "rebranded as basilisks, mermen, and miniature angels"
+          note: "In 1974, a dried ray carcass photographed in Puerto Rico briefly triggered a local newspaper panic as a captured ‘Garadiavolo’ sea-demon before marine biologists identified it in minutes."
+
+unreliable_label:
+  camera: { x: 0.5, y: 0.5, scale: 1.35 }
+  official_text: "Desiccated and artificially modified specimen of Rajidae (skate/ray), traditionally termed a ‘Jenny Haniver’, preserved in the historical natural-history collection, Muséum de Toulouse."
+  redactions:
+    - match: "artificially modified specimen of Rajidae"
+      truth: "A four-hundred-year-old sailor’s hustle: take a fish nobody wanted to eat, cut its fins while wet, dry it on a ship’s rigging, and sell it to a rich landlubber as a dead basilisk."
+    - match: "historical natural-history collection"
+      truth: "Museums now preserve Jenny Hanivers right alongside real zoological specimens—not as biology, but as physical evidence of how easily a pocketknife and varnish can manufacture a myth."
+
+echo:
+  camera: { x: 0.5, y: 0.5, scale: 1.0 }
+  work_title: "The Kraken (excerpt)"
+  author: "Alfred, Lord Tennyson"
+  year: "1830"
+  lines:
+    - "Below the thunders of the upper deep,"
+    - "Far, far beneath in the abysmal sea,"
+    - "His ancient, dreamless, uninvaded sleep"
+    - "The Kraken sleepeth…"
+  commentary: "Long before photo-editing or digital hoaxes, Antwerp fishermen discovered that an upside-down skate, a sharp blade, and a coat of varnish were enough to populate Europe’s curiosity cabinets with monsters."
+  archival_footnote: "In 1558, Conrad Gessner’s Historia Animalium published both an illustration of a ‘winged sea-dragon’ and an explicit warning that pharmacists were manufacturing them from dried rays—making the Jenny Haniver one of the earliest printed scientific debunks in history."
