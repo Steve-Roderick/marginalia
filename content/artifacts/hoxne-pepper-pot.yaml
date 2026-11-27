@@ -20,7 +20,7 @@ media:
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "Before you know what this tiny gilded woman is for: study her crown, her stare, and the scroll in her hands. What kind of room did she rule?"
+  prompt: "Hollow parcel-gilt silver, 10.3 centimeters tall and weighing 101.6 grams. Inside its four-footed base sits a rotating silver dial engineered to dispense ground black pepper imported from southern India."
   camera: { x: 0.5, y: 0.48, scale: 1.0 }
 
 close_read:
@@ -70,5 +70,5 @@ echo:
     - "and foreign spices from the farthest shore,"
     - "we praise the host, and forget the ship"
     - "that crossed two seas to dust a single plate."
-  commentary: "Empires collapse, coins lose their stamp, and villas sink into Suffolk mud—yet a four-inch silver aristocrat designed solely to flex over dinner survives intact."
-  lingering_thought: "Which tiny luxury on your own table would baffle an archaeologist sixteen hundred years from now?"
+  commentary: "At the northern edge of late Roman Britain, a four-inch silver bust cast solely to sprinkle Kerala peppercorns over dinner survived intact inside an oak chest buried as imperial rule collapsed."
+  archival_footnote: "Eric Lawes, the retired gardener who located the Hoxne Hoard while searching for a lost hammer in November 1992, stopped digging immediately and called archaeologists—preserving the exact stratigraphy of 15,234 coins and 200 gold and silver objects."

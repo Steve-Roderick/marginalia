@@ -20,7 +20,7 @@ media:
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "Before you know when this was written: look closely at the clay, then read the first lines below. Who is angry, and what broke the politeness?"
+  prompt: "Fired clay, 11.6 by 5.0 centimeters, inscribed on both faces and one edge in dense Old Babylonian cuneiform. It survived nearly four millennia because a house fire baked the recipient’s complaint archive solid."
   camera: { x: 0.5, y: 0.46, scale: 1.0 }
 
 close_read:
@@ -76,5 +76,5 @@ echo:
     - "Nothing beside remains. Round the decay"
     - "Of that colossal Wreck, boundless and bare"
     - "The lone and level sands stretch far away."
-  commentary: "Both texts pit permanent mediums—fire-baked clay, carved stone—against fragile human ego. Kings commission monuments to be remembered; Ea-nasir was remembered because he refused to issue a refund."
-  lingering_thought: "What trivial message of yours would embarrass you most if it survived four thousand years?"
+  commentary: "Monumental inscriptions were commissioned to outlast empires; this tablet survived by accident in the ashes of a private copper merchant’s house."
+  archival_footnote: "Sir Leonard Woolley’s 1927 excavation of No. 1 Old Street, Ur, recovered multiple complaint tablets addressed to Ea-nasir in the same room—alongside a floor plan showing his house shrank over time as neighboring walls encroached on it."

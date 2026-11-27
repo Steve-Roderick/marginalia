@@ -68,7 +68,7 @@ export interface ArtifactDossier {
     year?: string;
     lines: string[];
     commentary: string;
-    lingering_thought: string;
+    archival_footnote: string;
   };
 }
 

@@ -20,7 +20,7 @@ media:
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "Before you know which ancient catastrophe is crammed into these hairline wedges: imagine being a Victorian clerk dusting off this broken clay—and realizing it rewrites Genesis."
+  prompt: "A fractured slab of Neo-Assyrian baked clay, 15.2 by 13.3 centimeters, pulled from the ruins of Nineveh in the 1850s. Its narrow cuneiform columns carry a flood narrative older than the Book of Genesis by more than a millennium."
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
 
 close_read:
@@ -70,5 +70,5 @@ echo:
     - "And nothing stirr’d within their silent depths;"
     - "Ships sailorless lay rotting on the sea,"
     - "And their masts fell down piecemeal…"
-  commentary: "Every civilization tells itself that its oldest stories began with itself—until a palm-sized lump of baked Iraqi mud quietly hands back an earlier draft."
-  lingering_thought: "What story you grew up treating as an original might actually be a hand-me-down from a vanished world?"
+  commentary: "Copied for King Ashurbanipal’s seventh-century BC royal library from much older Mesopotamian sources, Tablet XI upended nineteenth-century assumptions about the antiquity of biblical literature."
+  archival_footnote: "When George Smith presented his translation to the Society of Biblical Archaeology on 3 December 1872, Prime Minister William Gladstone sat in the front row; the Daily Telegraph immediately funded Smith’s 1873 expedition to Nineveh, where he found the missing seventeen lines within five days."

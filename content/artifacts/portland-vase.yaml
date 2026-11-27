@@ -20,7 +20,7 @@ media:
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "Before you know what happened to this Roman glass vessel in 1845: study its cobalt surface. Can you spot the faint hairline seams where it was shattered into two hundred shards?"
+  prompt: "Roman cameo glass, 24.5 centimeters tall, cut from cobalt-blue and opaque white layers around AD 1–25. On 7 February 1845, a visitor hurled a nearby sculpture through its display case and shattered it into over two hundred pieces."
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
 
 close_read:
@@ -70,5 +70,5 @@ echo:
     - "Thou foster-child of silence and slow time,"
     - "Sylvan historian, who canst thus express"
     - "A flowery tale more sweetly than our rhyme…"
-  commentary: "Keats praised ancient vessels as untouched by time—twenty-six years before a hungover teenager proved that eternity is always one bad afternoon away from two hundred shards."
-  lingering_thought: "Does knowing how badly something was broken make it less precious to you—or more?"
+  commentary: "Keats wrote his ode to an unbroken vessel twenty-six years before the vase was reduced to shards; it has since been dismantled and reconstructed three separate times."
+  archival_footnote: "Under the Malicious Damage Act of 1827, William Lloyd could not be fined for destroying an object worth more than £5—so the magistrate fined him £3 for breaking the wooden display case. Thirty-seven unplaced glass slivers remain in British Museum storage."

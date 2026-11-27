@@ -20,7 +20,7 @@ media:
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "Before you know what this gilded warship actually did on a Renaissance banquet table: scan the rigging and the deck. How many tiny lives are frozen mid-motion here?"
+  prompt: "Gilded brass, iron, and three concealed clockwork engines, standing one meter tall and built in Augsburg around 1585. Wound to full tension, it rolled across banquet tables, played an internal organ, and fired live black-powder charges."
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
 
 close_read:
@@ -70,5 +70,5 @@ echo:
     - "Time’s wingèd chariot hurrying near;"
     - "And yonder all before us lie"
     - "Deserts of vast eternity."
-  commentary: "Sixteenth-century princes tried to tame time by hiding its gears inside gilded toys that marched, played music, and bowed on command—yet the gears still stopped, and the time kept moving."
-  lingering_thought: "What glittering piece of technology on your desk right now is really just a fancier clockwork galleon?"
+  commentary: "Built three years before the Spanish Armada sailed, Hans Schlottheim’s tabletop warship combined German horology, imperial pageantry, and real gunpowder inside a single dining-hall automaton."
+  archival_footnote: "Only three gilded mechanical galleons by Hans Schlottheim survive—in London, Paris, and Vienna. The British Museum’s example retains its original iron wheel-trains and bellows organ, though its cannons are no longer fired for conservation reasons."

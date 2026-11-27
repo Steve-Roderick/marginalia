@@ -20,7 +20,7 @@ media:
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "Before you know how many rusted pieces this face was glued back together from: look closely at the eyebrows and the mustache. Do you see the animals hiding in the mask?"
+  prompt: "Iron, tinned bronze, silver wire, gold foil, and cut garnets—recovered in August 1939 as more than five hundred corroded fragments from a collapsed burial ship in Suffolk. Conservators spent thirty-two years reassembling it."
   camera: { x: 0.5, y: 0.48, scale: 1.0 }
 
 close_read:
@@ -70,5 +70,5 @@ echo:
     - "high and broad, seen far by sea-farers,"
     - "and in the barrow they placed rings and jewels,"
     - "all such adornments as brave men had taken from the hoard…"
-  commentary: "Rust tried for thirteen hundred years to turn an Anglo-Saxon king’s face back into Suffolk dirt—only for patient hands to stitch five hundred iron splinters back into a gaze."
-  lingering_thought: "If everything you owned broke into five hundred pieces, what single object would be worth thirty years of putting back together?"
+  commentary: "Only four Anglo-Saxon helmets have ever been found; this one survived because acidic Suffolk sand dissolved the wooden ship and skeleton while leaving iron corrosion crusts intact."
+  archival_footnote: "Days after excavation ended in August 1939, Britain declared war on Germany; the entire Sutton Hoo treasure was packed into crates and stored in the disused Aldwych station of the London Underground until 1945."

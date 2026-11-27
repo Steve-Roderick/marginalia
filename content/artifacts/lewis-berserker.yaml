@@ -20,7 +20,7 @@ media:
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "Before you know what game this little figure played: look at his eyes and his teeth. Is he terrified, or is he trying to terrify you?"
+  prompt: "Carved from Arctic walrus ivory, 10.2 centimeters tall, showing a helmeted Norse warrior biting the top rim of his kite shield. Ninety-three pieces from four incomplete sets turned up in a Scottish sandbank in 1831."
   camera: { x: 0.5, y: 0.48, scale: 1.0 }
 
 close_read:
@@ -70,5 +70,5 @@ echo:
     - "you yourself will also die;"
     - "one thing I know that never dies:"
     - "the judgment on each dead man."
-  commentary: "Even the fiercest mythic fury eventually shrinks to fit between a thumb and forefinger—ready to be slid across sixty-four squares."
-  lingering_thought: "What fearsome thing from our own century will someday look charmingly small in a glass case?"
+  commentary: "Carved in twelfth-century Norway from Greenland walrus tusk, the berserker’s battle-trance was scaled down into a luxury tabletop rook."
+  archival_footnote: "Five pieces from the original 1831 hoard remained unaccounted for until 2019, when an Edinburgh family brought a warder kept in a kitchen drawer since 1964 to Sotheby’s—where it sold for £735,000."

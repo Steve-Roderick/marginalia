@@ -76,7 +76,7 @@ const labelSegments = segmentOfficialLabel(
     </div>
 
     <div class="vitrine-footer" aria-hidden="true">
-      <span class="vitrine-beat-caption" data-vitrine-caption>I · Blind Look</span>
+      <span class="vitrine-beat-caption" data-vitrine-caption>I · First Look</span>
       <span class="vitrine-zoom-readout" data-vitrine-zoom>1.0×</span>
     </div>
 
@@ -100,15 +100,15 @@ const labelSegments = segmentOfficialLabel(
       data-cam-x={artifact.blind_look.camera.x}
       data-cam-y={artifact.blind_look.camera.y}
       data-cam-scale={artifact.blind_look.camera.scale}
-      data-cam-caption="I · Blind Look"
+      data-cam-caption="I · First Look"
       aria-labelledby="beat-blind-heading"
     >
-      <p id="beat-blind-heading" class="beat-eyebrow">I. The Blind Look</p>
-      <blockquote class="blind-prompt">
-        “{artifact.blind_look.prompt}”
-      </blockquote>
+      <p id="beat-blind-heading" class="beat-eyebrow">I. First Look</p>
+      <p class="blind-prompt">
+        {artifact.blind_look.prompt}
+      </p>
       <div class="blind-cue" aria-hidden="true">
-        <span>Scroll to read</span>
+        <span>Scroll to inspect</span>
         <span class="blind-cue-arrow">↓</span>
       </div>
     </section>
@@ -295,8 +295,8 @@ const labelSegments = segmentOfficialLabel(
       <p class="echo-commentary">{artifact.echo.commentary}</p>
 
       <div class="lingering-thought">
-        <p class="lingering-label">Carry This With You</p>
-        <p class="lingering-text">{artifact.echo.lingering_thought}</p>
+        <p class="lingering-label">Archival Footnote</p>
+        <p class="lingering-text">{artifact.echo.archival_footnote}</p>
       </div>
 
       <div class="share-row">

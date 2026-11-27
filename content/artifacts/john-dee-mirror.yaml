@@ -20,7 +20,7 @@ media:
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "Before you know whose hand held this: stare into the black glass. Was it made to see your own face—or something standing behind you?"
+  prompt: "A circular disc of polished volcanic glass, 18.5 centimeters across and 1.3 centimeters thick, pierced at the top tab for a cord. Quarried in central Mexico before 1521, it ended up on an Elizabethan astrologer’s desk in London."
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
 
 close_read:
@@ -72,5 +72,5 @@ echo:
     - "And necromantic books are heavenly;"
     - "Lines, circles, scenes, letters, and characters;"
     - "Ay, these are those that Faustus most desires."
-  commentary: "Every owner of this mirror projected their own cosmos onto the same slab of volcanic glass—Aztec deity, Elizabethan angel, Georgian curiosity—while the stone itself remained stubbornly blank."
-  lingering_thought: "What shiny black screen do you stare into each night hoping it will tell you what to do next?"
+  commentary: "The same slab of Pachuca obsidian served Mexica ritual divination, Elizabethan spirit-scrying, and Georgian Gothic collecting—outlasting every cosmology projected onto its surface."
+  archival_footnote: "In 2021, British Museum scientists ran non-destructive X-ray fluorescence on the glass and matched its trace-element signature to the Pachuca obsidian flow in Hidalgo, Mexico—confirming its Aztec origin four centuries after Dee’s death."

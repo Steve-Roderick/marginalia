@@ -20,7 +20,7 @@ media:
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "Before you know how four tons of volcanic stone crossed half the planet: meet the heavy brow and hollow sockets. Does this face belong indoors?"
+  prompt: "Four metric tons of dense flow basalt, 2.42 meters tall, once set waist-deep inside a stone house on the volcanic rim of Orongo. In November 1868, Royal Navy sailors floated it out to HMS Topaze on a timber raft."
   camera: { x: 0.5, y: 0.45, scale: 1.0 }
 
 close_read:
@@ -70,5 +70,5 @@ echo:
     - "For always roaming with a hungry heart"
     - "Much have I seen and known; cities of men"
     - "And manners, climates, councils, governments…"
-  commentary: "Every museum placard speaks the calm verb ‘collected’—yet four tons of basalt standing under a London skylight still carries the gravity of a volcanic cliff nine thousand miles away."
-  lingering_thought: "When does keeping an object safe stop being care and start being captivity?"
+  commentary: "Unlike the hundreds of coastal moai carved from soft volcanic tuff, this basalt figure bridges two distinct eras of Rapa Nui religion—and remains at the center of an active repatriation request."
+  archival_footnote: "In 2012, high-resolution 3D laser scanning of the statue’s back revealed previously unrecorded birdman petroglyphs; in November 2018, a delegation from Rapa Nui met British Museum trustees in London to formally request its return."

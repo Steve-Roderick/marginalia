@@ -20,7 +20,7 @@ media:
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "Before you know where this sliver of wood was found: look at the ink in the bottom-right corner. Notice how the handwriting suddenly changes?"
+  prompt: "Four joined slivers of alder wood, 22.3 centimeters wide and thin as a postcard, recovered from a waterlogged ditch in northern England. Two distinct hands wrote on it in carbon ink."
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
 
 close_read:
@@ -70,5 +70,5 @@ echo:
   lines:
     - "Someone, I tell you, in another time"
     - "will remember us."
-  commentary: "Marble inscriptions boast of emperors and conquered provinces, yet it is a rain-soaked sliver of wood—and four affectionate lines added in a friend’s own hand—that crosses nineteen centuries intact."
-  lingering_thought: "If someone pulled one handwritten note from your desk two thousand years from now, who would it be addressed to?"
+  commentary: "Stone monuments along the Roman frontier record emperors and legions; this thin strip of alder wood preserves the earliest known Latin written in a woman’s own hand."
+  archival_footnote: "The tablet survived only because rain extinguished a Roman garrison bonfire around AD 105 and sealed the wood in oxygen-free peat and bracken; once excavated, the carbon ink fades rapidly on exposure to air and must be recorded under infrared light."

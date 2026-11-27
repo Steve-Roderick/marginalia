@@ -20,7 +20,7 @@ media:
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "Before you remember why this slab is famous: notice the three stacked scripts. What kind of message needs to be carved in three languages at once?"
+  prompt: "A 760-kilogram fragment of dark granodiorite carved with three stacked scripts—hieroglyphs, Demotic, and Ancient Greek. French military engineers pulled it out of a demolished fort wall in 1799."
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
 
 close_read:
@@ -70,5 +70,5 @@ echo:
     - "higher than the royal spires of the pyramids,"
     - "which neither biting rain nor raging north wind"
     - "can pull down, nor the countless march of years."
-  commentary: "Ptolemy V wanted his name remembered as a living god; instead, his tax receipt became the dictionary that let the world hear everyone else who lived in Egypt."
-  lingering_thought: "Which boring piece of modern paperwork might accidentally explain our entire civilization to the future?"
+  commentary: "Carved to record a tax-exemption deal for a thirteen-year-old Ptolemaic king, the broken slab became the bilingual key that unlocked three millennia of Egyptian writing."
+  archival_footnote: "In 1801, British soldiers stenciled ‘CAPTURED IN EGYPT BY THE BRITISH ARMY IN 1801’ in white paint along the slab’s left edge; a 1998 conservation cleaning removed decades of carnauba wax and chalk dust used to make ink rubbings, revealing the original dark granodiorite underneath."

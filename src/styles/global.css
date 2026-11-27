@@ -448,10 +448,10 @@ a {
 .blind-prompt {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: clamp(1.32rem, 5.2vw, 1.62rem);
-  font-style: italic;
+  font-size: clamp(1.26rem, 4.9vw, 1.54rem);
+  font-style: normal;
   font-weight: 400;
-  line-height: 1.48;
+  line-height: 1.52;
   color: var(--ink-bone);
   letter-spacing: -0.005em;
 }
@@ -874,8 +874,8 @@ a {
 .lingering-text {
   margin: 0;
   font-family: var(--font-serif);
-  font-size: 1.16rem;
-  line-height: 1.52;
+  font-size: 1.04rem;
+  line-height: 1.58;
   color: var(--ink-bone);
 }
 
