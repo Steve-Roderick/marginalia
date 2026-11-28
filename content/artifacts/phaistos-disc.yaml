@@ -8,19 +8,19 @@ bm_number: "Heraklion Museum"
 title: "The Phaistos Disc"
 date_display: "c. 1700 BC (Middle–Late Minoan)"
 origin: "Palace of Phaistos, Crete"
-dimensions: "15.8 cm diameter · 2.1 cm thick · Fired clay"
+dimensions: "c. 16 cm diameter · 1.6–2.1 cm thick · Fired clay"
 license: "CC BY-NC-SA 4.0"
 
 media:
   src: "/artifacts/phaistos-disc.webp"
   width: 1798
   height: 1200
-  alt: "Circular fired clay disc stamped in a clockwise spiral with 45 distinct pictorial symbols separated by vertical dividing lines."
+  alt: "Circular fired clay disc stamped in a counterclockwise spiral from the outer rim inward with 45 distinct pictorial symbols separated by vertical dividing lines."
   photo_credit: "Photograph by Gleb Simonov (Wikimedia Commons, Public Domain)."
   object_credit: "Object record courtesy of the Heraklion Archaeological Museum, Crete."
 
 blind_look:
-  prompt: "A disc of fired clay, 15.8 centimeters across, stamped on both sides with 241 impressions made from 45 pre-cut metal or wood punches. Found in a Minoan palace basement in 1908, its language remains completely undeciphered."
+  prompt: "A disc of fired clay, roughly 16 centimeters across, stamped on both sides with 241 impressions made from 45 pre-cut punches. Found in a Minoan palace basement in 1908, its language remains completely undeciphered."
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
 
 close_read:
@@ -30,7 +30,7 @@ close_read:
     - id: "movable-type"
       label: "Outer Ring · Pre-Cut Punches"
       camera: { x: 0.34, y: 0.44, scale: 2.4 }
-      text: "Unlike Linear A or cuneiform, none of the 241 signs on the Phaistos Disc were drawn by hand. Every plumed head, shield, rosette, and ship was pressed into wet clay using reusable preformed stamps—a form of movable type three thousand years before Gutenberg."
+      text: "Unlike Linear A or cuneiform, none of the 241 signs on the Phaistos Disc were drawn by hand. Every plumed head, shield, rosette, and ship was pressed into wet clay using reusable preformed stamps—a stamping technique often compared to movable type more than three thousand years before Gutenberg."
       highlights:
         - phrase: "reusable preformed stamps"
           note: "Why someone manufactured 45 precision punches to print a single surviving clay disc remains one of archaeology’s sharpest puzzles."
@@ -46,9 +46,9 @@ close_read:
     - id: "undeciphered-corpus"
       label: "Center · A One-Document Dead End"
       camera: { x: 0.5, y: 0.52, scale: 2.3 }
-      text: "With only 61 word-groups across both faces and zero bilingual parallels, cryptographers agree the disc is statistically impossible to decipher unless another inscription in the same script is excavated."
+      text: "With only 61 word-groups across both faces and zero bilingual parallels, epigraphers and linguists agree that no proposed decipherment can be independently verified unless another inscription in the same script is excavated."
       highlights:
-        - phrase: "statistically impossible to decipher"
+        - phrase: "independently verified"
           note: "That has not stopped dozens of amateur and academic decoders from claiming it is a Minoan prayer, a board game, an astronomical calendar, or a legal land deed—every translation contradicting the last."
 
 unreliable_label:
@@ -70,5 +70,5 @@ echo:
     - "We stuck, nor breath nor motion;"
     - "As idle as a painted ship"
     - "Upon a painted ocean."
-  commentary: "Stamped with forty-five crisp symbols and baked hard enough to survive a Bronze Age palace fire, the disc has outlasted every reader who knew what it said."
+  commentary: "Stamped with forty-five crisp symbols and intentionally fired in antiquity, the disc has outlasted the palace where it was buried and every reader who knew what it said."
   archival_footnote: "In 2008, the Unicode Consortium officially encoded all 45 Phaistos Disc signs (U+101D0–U+101FF)—making it possible to type an undeciphered 3,700-year-old Minoan script on any modern smartphone."

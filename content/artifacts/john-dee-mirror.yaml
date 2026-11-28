@@ -8,7 +8,7 @@ bm_number: "Am1966,Q.1"
 title: "John Dee’s Obsidian Mirror"
 date_display: "c. 1400–1521 (Aztec) · Used c. 1580s (London)"
 origin: "Pachuca, Mexico → Mortlake, England"
-dimensions: "18.5 cm diameter · 1.3 cm thick"
+dimensions: "18.4 cm diameter · 22.0 cm high · 1.3 cm thick"
 license: "CC BY-NC-SA 4.0"
 
 media:
@@ -20,7 +20,7 @@ media:
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "A circular disc of polished volcanic glass, 18.5 centimeters across and 1.3 centimeters thick, pierced at the top tab for a cord. Quarried in central Mexico before 1521, it ended up on an Elizabethan astrologer’s desk in London."
+  prompt: "A circular disc of polished volcanic glass, 18.4 centimeters across and 1.3 centimeters thick, pierced at the top tab for a cord. Quarried in central Mexico before 1521, it later became linked to the Elizabethan mathematician and astrologer John Dee."
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
 
 close_read:
@@ -30,37 +30,37 @@ close_read:
     - id: "pachuca-glass"
       label: "Surface · Pachuca Volcanic Glass"
       camera: { x: 0.5, y: 0.44, scale: 2.35 }
-      text: "Cut from green-black volcanic obsidian quarried in Pachuca, Mexico, and ground mirror-smooth for Mexica priests of Tezcatlipoca—the Lord of the Smoking Mirror—long before any Englishman ever touched it."
+      text: "Cut from green-black volcanic obsidian quarried in Pachuca, Mexico, and ground mirror-smooth for Mexica ritual use—associated with Tezcatlipoca, the Lord of the Smoking Mirror—long before it crossed the Atlantic."
       highlights:
         - phrase: "Lord of the Smoking Mirror"
-          note: "In Aztec cosmology, obsidian mirrors did not flatter the viewer; they were portals through which Tezcatlipoca watched human folly and revealed hidden truths."
+          note: "In Aztec cosmology, obsidian mirrors did not flatter the viewer; they were instruments of divination through which Tezcatlipoca watched human affairs and revealed hidden truths."
 
     - id: "drilled-tab"
       label: "Top Tab · Suspension Hole"
       camera: { x: 0.52, y: 0.14, scale: 2.75 }
-      text: "Drilled cleanly through its upper tab to be hung by a cord—carried across an ocean in the aftermath of the Spanish conquest, stripped of its name, and sold into European cabinets as a nameless ‘black stone’."
+      text: "Drilled cleanly through its upper tab to be hung by a cord—carried across an ocean after the Spanish conquest, stripped of its Mexican context, and preserved in European cabinets as a mysterious ‘black stone’."
       highlights:
-        - phrase: "stripped of its name"
-          note: "Geochemical XRF testing in 2021 proved what Elizabethan London never knew: Queen Elizabeth’s court astrologer was scrying into looted Aztec ritual glass."
+        - phrase: "stripped of its Mexican context"
+          note: "Geochemical pXRF testing in 2021 proved what Georgian collectors never knew: this mirror traditionally attributed to Queen Elizabeth’s court astrologer was made of Mexican Pachuca obsidian."
 
     - id: "dee-diary"
-      label: "Lower Face · Mortlake, 1582"
+      label: "Lower Face · Mortlake, May 25, 1583"
       camera: { x: 0.5, y: 0.66, scale: 2.5 }
-      text: "There appeared in the stone a little girl of seven or nine years of age, attired in a gown of changeable red and green, who said: ‘I am the daughter of Fortitude, and ravished away from every hour from my youth.’"
+      text: "‘There seemed to come out of the oratory a spiritual creature, like a pretty girl of seven or nine years of age, attired on her head, with her hair rolled up before, and hanging down behind; with a gown of silk, of changeable red and green, and with a train.’"
       highlights:
-        - phrase: "in the stone"
-          note: "Dee himself could rarely see the visions—he relied on his scryer Edward Kelley, a convicted forger with cropped ears, to stare into the obsidian and dictate what the angels said."
+        - phrase: "spiritual creature"
+          note: "Dee relied on his scryer Edward Kelley—reputedly a convicted forger whose ears had been cropped—to perceive visions during their scrying sessions (which Dee’s diaries usually describe using crystal shewstones; this obsidian mirror’s link to Dee rests on 18th-century provenance)."
         - phrase: "changeable red and green"
-          note: "Under raking candlelight, Pachuca obsidian flashes faint greenish-iridescent sheens—a geological quirk that easily fed a tired scryer’s imagination."
+          note: "Under raking candlelight, Pachuca obsidian can flash faint greenish sheens—a geological trait of the Hidalgo volcanic flow."
 
 unreliable_label:
   camera: { x: 0.5, y: 0.48, scale: 1.45 }
-  official_text: "Mirror; circular disc of polished black obsidian with a perforated projection at the top. Associated with Dr John Dee, mathematician and adviser to Queen Elizabeth I. Acquired from the collection of Horace Walpole’s descendants via bequest, 1966."
+  official_text: "Mirror; circular disc of polished black obsidian with a perforated projection at the top. Associated with Dr John Dee, mathematician and adviser to Queen Elizabeth I. Formerly in the collection of Horace Walpole (Strawberry Hill); purchased from the Rev. R. W. Stannard, 1966."
   redactions:
     - match: "Associated with Dr John Dee, mathematician and adviser to Queen Elizabeth I"
-      truth: "Looted from Aztec Mexico, traded into Renaissance Europe, and used by Dee and con-man medium Edward Kelley to summon angels—eventually convincing Dee to share his wife with Kelley on angelic orders."
-    - match: "collection of Horace Walpole’s descendants"
-      truth: "Walpole himself labeled it ‘The Black Stone into which Dr Dee used to call his Spirits,’ turning an imperial relic into Gothic parlor theater."
+      truth: "Crafted from Aztec obsidian in Mexico, brought to Europe after the Spanish conquest, and linked by 18th-century provenance to Dee—whose scrying sessions with medium Edward Kelley eventually led them to share wives on supposed angelic orders."
+    - match: "collection of Horace Walpole (Strawberry Hill)"
+      truth: "Walpole himself labeled it ‘The Black Stone into which Dr Dee used to call his Spirits,’ turning an Aztec obsidian mirror into Georgian Gothic theater."
 
 echo:
   camera: { x: 0.5, y: 0.5, scale: 1.0 }

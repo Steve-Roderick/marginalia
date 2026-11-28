@@ -28,12 +28,12 @@ close_read:
   translator: "R. S. Simpson / British Museum Translation"
   beats:
     - id: "hieroglyphic-band"
-      label: "Upper Band · Sacred Hieroglyphs"
+      label: "Upper Band · Sacred Hieroglyphs (14 Surviving Lines)"
       camera: { x: 0.5, y: 0.22, scale: 2.25 }
-      text: "Whereas King Ptolemy, living for ever, the beloved of Ptah, the god Epiphanes Eucharistos, has been a benefactor both to the temples and to those who dwell in them, and has remitted the taxes and dues owing to the royal treasury…"
+      text: "The upper hieroglyphic register is heavily fractured—only its final fourteen incomplete lines survive on the stone, recording the royal honors decreed for Ptolemy V. The decree’s opening clauses, preserved in the Demotic and Greek below, record tax remissions and temple benefactions."
       highlights:
-        - phrase: "remitted the taxes and dues"
-          note: "Everyone imagines the Rosetta Stone carries a cosmic myth. In reality, it is a dry tax-exemption deal cut between Egyptian priests and a nervous thirteen-year-old Greek pharaoh."
+        - phrase: "tax remissions"
+          note: "Everyone imagines the Rosetta Stone carries a cosmic myth. In reality, it is a dry tax-exemption deal cut between Egyptian priests and a thirteen-year-old Ptolemaic king facing a native Egyptian rebellion."
 
     - id: "demotic-band"
       label: "Middle Band · Everyday Demotic"
@@ -56,19 +56,19 @@ unreliable_label:
   official_text: "Part of grey and pink granodiorite stela bearing decree of Ptolemy V in hieroglyphs, Demotic, and Greek. Discovered at Rashid (Rosetta) in 1799; presented to the British Museum by King George III in 1802."
   redactions:
     - match: "Discovered at Rashid (Rosetta) in 1799"
-      truth: "Pulled out of a crumbling medieval wall where it had been reused as cheap building rubble—by French military engineers digging trenches for Napoleon’s invasion of Egypt."
+      truth: "Pulled out of a crumbling medieval wall where it had been reused as building rubble—by French military engineers strengthening the foundations of Fort Julien during Napoleon’s Egyptian campaign."
     - match: "presented to the British Museum by King George III in 1802"
       truth: "Seized from the defeated French army under the Treaty of Alexandria as war booty—leaving two European empires arguing over an Egyptian slab neither had been invited to take."
 
 echo:
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
-  work_title: "Odes (Book III, 30)"
+  work_title: "Odes (Book III, 30; trans. John Conington, 1863)"
   author: "Horace"
   year: "23 BC"
   lines:
-    - "I have built a monument more lasting than bronze,"
-    - "higher than the royal spires of the pyramids,"
-    - "which neither biting rain nor raging north wind"
-    - "can pull down, nor the countless march of years."
+    - "And now ’tis done: more durable than brass"
+    - "My monument shall be, and raise its head"
+    - "O’er royal pyramids: it shall not dread"
+    - "Corroding rain or angry Boreas…"
   commentary: "Carved to record a tax-exemption deal for a thirteen-year-old Ptolemaic king, the broken slab became the bilingual key that unlocked three millennia of Egyptian writing."
-  archival_footnote: "In 1801, British soldiers stenciled ‘CAPTURED IN EGYPT BY THE BRITISH ARMY IN 1801’ in white paint along the slab’s left edge; a 1998 conservation cleaning removed decades of carnauba wax and chalk dust used to make ink rubbings, revealing the original dark granodiorite underneath."
+  archival_footnote: "Painted in white along the slab’s sides are ‘CAPTURED IN EGYPT BY THE BRITISH ARMY 1801’ and ‘PRESENTED BY KING GEORGE III’; a 1998–99 conservation cleaning removed layers of carnauba wax, printer’s ink, white infill, and visitor grease, revealing the dark granodiorite underneath."

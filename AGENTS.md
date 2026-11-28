@@ -8,6 +8,7 @@ Read `VISION.md` before making structural or design changes. Keep these principl
 
 - **Phone-First, Thumb-Driven:** Design for vertical mobile glass first; adapt gracefully to desktop (`>= 960px` split vitrine + narrow reading column). Never rely on hover-only interactions.
 - **Restraint Over Engagement:** Zero accounts, zero analytics/trackers, zero ads, zero quizzes, zero gamification.
+- **Factual Fidelity, No Embellishment:** Stick strictly to verified historical, archaeological, and textual facts. Never invent details, dramatize unproven motivations, or present speculation as fact.
 - **Zero Backend, Minimal Client JS:** Keep all content compiled at build time via Astro static output. Avoid adding heavy JS frameworks or third-party viewer bundles (e.g., no OpenSeadragon).
 - **Palette & Typography:**
   - Obsidian canvas: `#0D0D0C`
@@ -37,19 +38,23 @@ Read `VISION.md` before making structural or design changes. Keep these principl
 
 Each file in `content/artifacts/<slug>.yaml` must conform to `ArtifactDossier` in `src/lib/artifacts.ts`:
 
-1. **Camera Coordinates (`x`, `y`, `scale`):**
+1. **Factual Accuracy & No Embellishment:**
+   - Stick strictly to verifiable historical, archaeological, and museum-documented facts.
+   - Do not embellish, invent biographical/sensory details, or state conjecture as established fact; when scholarly interpretation is uncertain, state that uncertainty plainly.
+   - Verify dates, provenance, materials, translations, and literary quotations against authoritative sources before writing or editing.
+2. **Camera Coordinates (`x`, `y`, `scale`):**
    - `x` and `y` are normalized `[0.0, 1.0]` coordinates relative to the artifact image (`0.5, 0.5` is dead center).
    - `scale` is `1.0` for full-object framing (Blind Look & Echo) and typically `2.2–2.8` for Close Read details.
    - Always inspect the actual WebP image before choosing coordinates.
-2. **Exact Substring Matching:**
+3. **Exact Substring Matching:**
    - Every `close_read.beats[].highlights[].phrase` must appear verbatim inside its beat's `text`.
    - Every `unreliable_label.redactions[].match` must appear verbatim inside `unreliable_label.official_text`.
-3. **Media & Licensing:**
+4. **Media & Licensing:**
    - Use only verified Creative Commons or Public Domain photography (e.g., Wikimedia Commons).
    - Convert images to optimized WebP in `public/artifacts/<slug>.webp` and record exact pixel `width` and `height` in the YAML `media` block.
    - Populate both `media.photo_credit` and `media.object_credit`.
    - Paired literary excerpts in `echo` must be public domain.
-4. **Offline Service Worker:**
+5. **Offline Service Worker:**
    - When adding/removing artifacts or static assets, update `PRECACHE_URLS` and bump `CACHE_NAME` in `public/sw.js`.
 
 ---

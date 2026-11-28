@@ -6,10 +6,10 @@ order: 2
 bm_registration: "MET 32.150.90"
 bm_number: "32.150.90"
 title: "The Aramaic Incantation Bowl"
-date_display: "c. 5th–7th century AD"
-origin: "Ctesiphon / Nippur, Sasanian Iraq"
-dimensions: "15.2 cm diameter · Ink on earthenware"
-license: "CC BY-NC-SA 4.0"
+date_display: "c. 5th–6th century AD"
+origin: "Ctesiphon, Sasanian Iraq"
+dimensions: "19.2 cm diameter · 7.5 cm high · Ink on earthenware"
+license: "CC0 1.0"
 
 media:
   src: "/artifacts/incantation-bowl.webp"
@@ -20,20 +20,20 @@ media:
   object_credit: "Object data courtesy of The Metropolitan Museum of Art Open Access (CC0)."
 
 blind_look:
-  prompt: "An unglazed clay soup bowl, 15.2 centimeters across, covered on the inside with tight spirals of black Aramaic ink. Households in sixth-century Iraq buried these upside-down beneath their doorways."
+  prompt: "An unglazed clay bowl, 19.2 centimeters across, covered on the inside with tight spirals of black Aramaic ink. Households in Sasanian Iraq buried vessels like this upside-down beneath their floors and doorways."
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
 
 close_read:
   source_language: "Jewish Babylonian Aramaic (Spiral Ink Script)"
-  translator: "Dan Levene / Shaul Shaked"
+  translator: "Representative Aramaic Bowl Formula (after Levene / Shaked)"
   beats:
     - id: "spiral-trap"
       label: "Interior · Coiled Script"
       camera: { x: 0.5, y: 0.48, scale: 2.35 }
-      text: "Bound and sealed are all evil spirits, liliths, male and female demons, and night-phantoms from the house, threshold, and bedchamber of this household—by the great seal-ring of King Solomon."
+      text: "Standard Jewish Babylonian Aramaic incantation formulas invoke the seal-ring of King Solomon to bind and seal away evil spirits, liliths, male and female demons, and night-phantoms from a family’s house, threshold, and bedchamber."
       highlights:
-        - phrase: "Bound and sealed"
-          note: "The spiral text was not decorative: scribes believed an invading demon would be forced to read around the tightening coil until it was trapped beneath the overturned clay rim."
+        - phrase: "bind and seal away"
+          note: "Scholars suggest the spiral layout and inverted burial were intended symbolically to bind or trap malevolent spirits beneath the overturned clay rim."
 
     - id: "divorce-decree"
       label: "Mid-Coil · Legal Eviction of a Demon"
@@ -44,21 +44,21 @@ close_read:
           note: "In late-antique Mesopotamia, magic worked like bureaucracy: if you served a spirit a properly formatted legal eviction notice, it was contractually obligated to leave."
 
     - id: "pseudo-script"
-      label: "Rim · Fake Spells for Illiterate Buyers"
+      label: "Rim · Illegible Pseudo-Script Bowls"
       camera: { x: 0.64, y: 0.38, scale: 2.4 }
-      text: "Archaeologists have uncovered dozens of matching bowls from the same kilns covered in convincing-looking gibberish—sold by unscrupulous scribes to illiterate customers who could not tell real Aramaic from squiggles."
+      text: "Archaeologists have also uncovered numerous bowls covered in illegible pseudo-script—which scholars variously interpret as imitations sold to illiterate buyers or deliberate ritual symbols where the visual appearance of writing carried apotropaic power."
       highlights:
-        - phrase: "convincing-looking gibberish"
-          note: "The Metropolitan Museum owns both genuine Aramaic bowls and ‘pseudo-Aramaic’ counterfeits excavated from the very same Iraqi neighborhoods."
+        - phrase: "illegible pseudo-script"
+          note: "The Metropolitan Museum owns both legible Aramaic bowls and ‘pseudo-script’ bowls excavated from Sasanian Mesopotamian sites."
 
 unreliable_label:
   camera: { x: 0.5, y: 0.5, scale: 1.35 }
-  official_text: "Earthenware incantation bowl inscribed in black ink with a spiral Aramaic apotropaic text, Sasanian period (5th–7th century AD), excavated in Mesopotamia."
+  official_text: "Earthenware incantation bowl inscribed in black ink with a spiral Aramaic apotropaic text, Sasanian period (5th–6th century AD), excavated at Ctesiphon."
   redactions:
     - match: "apotropaic text"
-      truth: "A domestic demon-trap buried upside-down under bedroom floors and front doors—commissioned by Jewish, Christian, Zoroastrian, and Mandaean neighbors from the same local scribes."
+      truth: "A domestic demon-trap buried upside-down under bedroom floors and front doors—commissioned by Jewish, Christian, Zoroastrian, and Mandaean neighbors from local scribes."
     - match: "inscribed in black ink"
-      truth: "Roughly ten percent of surviving bowls are complete frauds written in meaningless pseudo-letters by workshop hustlers who counted on their clients never checking the spelling."
+      truth: "A significant minority of surviving bowls are written in illegible pseudo-letters—debated by scholars as either imitations for illiterate clients or mystical symbols valued for the visual form of writing itself."
 
 echo:
   camera: { x: 0.5, y: 0.5, scale: 1.0 }

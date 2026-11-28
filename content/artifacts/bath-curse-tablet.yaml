@@ -20,7 +20,7 @@ media:
   object_credit: "Object record courtesy of the Roman Baths Museum, Bath (UNESCO Memory of the World)."
 
 blind_look:
-  prompt: "Thin sheets of hammered lead and pewter, scratched with a metal stylus, rolled tight, and dropped into a boiling mineral spring in Roman Britain. More than 130 of them were dredged from the mud beneath Bath."
+  prompt: "Thin sheets of hammered lead and pewter, scratched with a metal stylus, rolled tight, and dropped into a hot mineral spring in Roman Britain. More than 130 of them were dredged from the mud beneath Bath."
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
 
 close_read:
@@ -44,7 +44,7 @@ close_read:
           note: "Epigrapher Roger Tomlin spent years unrolling corroded lead sheets under raking light; several were written by literate clerks for hire, while others were scratched by people who barely knew the alphabet."
 
     - id: "silver-coins"
-      label: "Tab. Sulis 98 · Six Silver Coins"
+      label: "Tab. Sulis 8 · Six Silver Coins"
       camera: { x: 0.5, y: 0.62, scale: 2.2 }
       text: "I have given to the goddess Sulis the six silver coins which I have lost. It is for the goddess to exact them from the names written below: Senicianus and Saturninus and Anniola."
       highlights:
@@ -56,9 +56,9 @@ unreliable_label:
   official_text: "Lead-alloy votive tablets (defixiones) inscribed in Roman cursive Latin, deposited in the sacred spring of Sulis Minerva at Aquae Sulis (Bath), 2nd–4th century AD."
   redactions:
     - match: "votive tablets (defixiones)"
-      truth: "Ancient Roman small-claims court by black magic—ordinary bathers asking a hot-spring goddess to liquefy the intestines of whoever walked out of the changing room wearing their jacket."
+      truth: "Ancient Roman small-claims court by curse—ordinary visitors asking the hot-spring goddess to punish thieves (with penalties ranging from sleeplessness to having their ‘intestines quite eaten away’) over stolen cloaks, rings, and coins."
     - match: "deposited in the sacred spring"
-      truth: "Weighted down with lead so they would sink straight into the scalding reservoir alongside 12,000 Roman coins, where anaerobic mud preserved the scratches for seventeen centuries."
+      truth: "Weighted down with lead so they would sink straight into the steaming 46 °C thermal reservoir alongside 12,000 Roman coins, where anaerobic mud preserved the scratches for seventeen centuries."
 
 echo:
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
@@ -71,4 +71,4 @@ echo:
     - "And I waterd it in fears,"
     - "Night & morning with my tears…"
   commentary: "Unlike imperial Latin inscriptions carved by governors and senators, the Bath lead tablets record the exact spelling, grievances, and private fury of working-class Roman Britain."
-  archival_footnote: "In 2014, UNESCO added the 130 Bath curse tablets to its UK Memory of the World Register—noting that one tablet contains the only known surviving written example of the ancient British Celtic language."
+  archival_footnote: "In 2014, UNESCO added the 130 Bath curse tablets to its UK Memory of the World Register—noting that one tablet (Tab. Sulis 14) contains the only known surviving continuous written text in the ancient British Celtic (Brittonic) language."

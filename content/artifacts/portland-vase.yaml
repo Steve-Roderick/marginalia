@@ -38,27 +38,27 @@ close_read:
     - id: "mystery-myth"
       label: "Figures · An Unsolved Roman Riddle"
       camera: { x: 0.44, y: 0.62, scale: 2.6 }
-      text: "Seven white figures lounge beneath fig trees with a sea-serpent and a winged Cupid—yet after four hundred years of scholarship, nobody agrees whether they depict Peleus wooing Thetis, the birth of Augustus, or Mark Antony’s downfall."
+      text: "Seven white figures gather beneath trees alongside a sea-serpent and a winged Cupid—yet after four hundred years of scholarship, nobody agrees whether they depict Peleus wooing Thetis, the birth of Augustus, or Mark Antony’s downfall."
       highlights:
         - phrase: "nobody agrees"
-          note: "The vase has outlived its own caption: we can read every curl of hair carved in glass, but the Roman dinner-party joke or myth it illustrated is gone."
+          note: "The vase has outlived its own caption: we can read every curl of hair carved in glass, but the exact myth or historical allegory it illustrated remains debated."
 
     - id: "february-1845"
       label: "Rim & Seams · Friday, 7 February 1845"
       camera: { x: 0.52, y: 0.34, scale: 2.4 }
-      text: "‘At ten minutes before four o’clock, a young man picked up a heavy Persepolitan sculpture from a nearby shelf and hurled it directly through the glass case—reducing the Portland Vase to a heap of glittering dust and fragments.’"
+      text: "At ten minutes before four o’clock on 7 February 1845, a visitor picked up a nearby Persepolitan stone sculpture and hurled it directly through the display case—shattering the Portland Vase into more than two hundred fragments."
       highlights:
-        - phrase: "hurled it directly through the glass case"
-          note: "The culprit was William Lloyd, a nineteen-year-old Irish theatrical scene-painter at the end of a week-long drinking binge. Under Victorian law, because the vase was ‘worth more than £5,’ he couldn’t be charged for the vase itself—only £3 for breaking the wooden display case."
+        - phrase: "hurled it directly through the display case"
+          note: "The culprit gave the name William Lloyd (actually William Mulcahy, a young Irish theatrical scene-painter in his early twenties). Because summary jurisdiction under the Malicious Damage Act 1827 only covered damage up to £5, the magistrate fined him £3 for breaking the display case rather than for the vase itself."
 
 unreliable_label:
   camera: { x: 0.5, y: 0.5, scale: 1.4 }
   official_text: "Cameo-glass amphora (the Portland Vase), cobalt-blue and opaque white glass, made in Italy AD 1–25. On loan to the British Museum from 1810; purchased in 1945. Restored 1845, 1948, and 1988–89."
   redactions:
     - match: "Restored 1845, 1948, and 1988–89"
-      truth: "Smashed into over 200 pieces by a drunken visitor in 1845—then painstakingly glued back together three separate times over the next 144 years, with 37 tiny orphaned slivers still sitting in a museum drawer because no one can figure out where they fit."
+      truth: "Smashed into over 200 pieces in 1845—then reconstructed three separate times over the next 144 years. Thirty-seven tiny fragments left unplaced in 1845 were lost for a century before being returned in 1945, and most were finally incorporated during the 1988–89 restoration."
     - match: "purchased in 1945"
-      truth: "Even after William Lloyd’s £3 fine was paid by an anonymous donor, the shattered masterpiece only became more famous—proving that fragility can make an object twice as unforgettable."
+      truth: "Placed on loan at the British Museum by the Duke of Portland in 1810, the vase remained privately owned through its 1845 smashing and first reconstruction before the museum formally purchased it in 1945."
 
 echo:
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
@@ -71,4 +71,4 @@ echo:
     - "Sylvan historian, who canst thus express"
     - "A flowery tale more sweetly than our rhyme…"
   commentary: "Keats wrote his ode to an unbroken vessel twenty-six years before the vase was reduced to shards; it has since been dismantled and reconstructed three separate times."
-  archival_footnote: "Under the Malicious Damage Act of 1827, William Lloyd could not be fined for destroying an object worth more than £5—so the magistrate fined him £3 for breaking the wooden display case. Thirty-seven unplaced glass slivers remain in British Museum storage."
+  archival_footnote: "Under the Malicious Damage Act of 1827, summary magistrate fines were capped at objects worth £5 or less—so William Mulcahy (‘William Lloyd’) was fined £3 for breaking the display case. Thirty-seven glass slivers left unplaced in 1845 resurfaced a century later, with most finally fitted back into the vase in 1988–89."

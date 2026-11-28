@@ -8,7 +8,7 @@ bm_number: "MLA 1866,1030.1"
 title: "The Mechanical Galleon"
 date_display: "c. 1585"
 origin: "Augsburg, Germany (Hans Schlottheim)"
-dimensions: "100 × 76 cm · Gilded brass, iron & clockwork"
+dimensions: "104.0 × 78.5 × 20.3 cm · Gilded brass, iron, silver & enamel"
 license: "CC BY-NC-SA 4.0"
 
 media:
@@ -41,24 +41,24 @@ close_read:
       text: "At the stern, seven miniature Prince-Electors marched on an endless concealed track before the seated Holy Roman Emperor Rudolf II—each pausing to bow mechanically before disappearing back behind the gilded screen."
       highlights:
         - phrase: "bow mechanically"
-          note: "In real life, Rudolf II’s empire was fracturing along religious lines and his nobles barely obeyed him; on his dinner table, at least, brass princes bowed on the hour."
+          note: "Although the enthroned figure depicts Emperor Rudolf II and the seven Prince-Electors, early inventory records connect this galleon to the Dresden Kunstkammer of Augustus I, Elector of Saxony."
 
     - id: "gunpowder-cannons"
       label: "Bow & Broadside · Live Miniature Artillery"
       camera: { x: 0.36, y: 0.68, scale: 2.5 }
-      text: "At the climax of its voyage down the table, the brass galleon slowed to a halt—and fired real black-powder charges from its miniature deck cannons, filling the dining hall with sulfur smoke and applause."
+      text: "At the climax of its run down the banquet table, the brass galleon slowed to a halt—and fired small black-powder charges from its miniature deck cannons."
       highlights:
-        - phrase: "real black-powder charges"
-          note: "Built around 1585—just three years before the real Spanish Armada shattered against English and Irish rocks—a golden toy warship fired harmless smoke while real empires burned."
+        - phrase: "small black-powder charges"
+          note: "Built around 1585—three years before the Spanish Armada sailed—the tabletop warship combined Augsburg clockwork with miniature pyrotechnics."
 
 unreliable_label:
   camera: { x: 0.5, y: 0.5, scale: 1.35 }
-  official_text: "Automaton nef (table-clock in the form of a galleon) of gilt-brass and iron, attributed to Hans Schlottheim of Augsburg, c. 1585. Bequeathed to the British Museum by Octavius Morgan, 1866."
+  official_text: "Automaton nef (table-clock in the form of a galleon) of gilt-brass and iron, attributed to Hans Schlottheim of Augsburg, c. 1585. Presented to the British Museum by Octavius Morgan, 1866."
   redactions:
     - match: "table-clock in the form of a galleon"
-      truth: "A three-foot, smoke-belching, organ-playing, self-driving Renaissance flex—engineered to roll across royal wine-glasses and fire live gunpowder just to remind dinner guests who owned the clockwork."
+      truth: "A three-foot, organ-playing, self-propelled Renaissance court spectacle—engineered to roll down a banquet table, parade mechanical electors, and fire miniature black-powder cannons."
     - match: "attributed to Hans Schlottheim of Augsburg"
-      truth: "Inside the museum vitrine, its springs are now unwound and silent—leaving the most theatrical party trick of the sixteenth century permanently frozen in mid-voyage."
+      truth: "Modified over the centuries, its original rolling wheels were replaced with static ball feet, many deck figures are later replacements, and its internal clockwork and organ are no longer operational."
 
 echo:
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
@@ -71,4 +71,4 @@ echo:
     - "And yonder all before us lie"
     - "Deserts of vast eternity."
   commentary: "Built three years before the Spanish Armada sailed, Hans Schlottheim’s tabletop warship combined German horology, imperial pageantry, and real gunpowder inside a single dining-hall automaton."
-  archival_footnote: "Only three gilded mechanical galleons by Hans Schlottheim survive—in London, Paris, and Vienna. The British Museum’s example retains its original iron wheel-trains and bellows organ, though its cannons are no longer fired for conservation reasons."
+  archival_footnote: "Only three gilded mechanical galleons by Hans Schlottheim survive—in London, Vienna, and the Musée national de la Renaissance in Écouen (near Paris). The British Museum’s example has lost its original rolling wheels and its clockwork and bellows organ are no longer functional."

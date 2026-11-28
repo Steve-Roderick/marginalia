@@ -20,7 +20,7 @@ media:
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "Iron, tinned bronze, silver wire, gold foil, and cut garnets—recovered in August 1939 as more than five hundred corroded fragments from a collapsed burial ship in Suffolk. Conservators spent thirty-two years reassembling it."
+  prompt: "Iron, tinned bronze, silver wire, gold foil, and cut garnets—recovered in August 1939 as more than five hundred corroded fragments from a collapsed burial ship in Suffolk. First reconstructed in 1945–46, it was dismantled and reassembled in its current form in 1970–71."
   camera: { x: 0.5, y: 0.48, scale: 1.0 }
 
 close_read:
@@ -33,7 +33,7 @@ close_read:
       text: "Each bronze eyebrow is inlaid with silver wire and tiny cut garnets, ending in gilded boar heads. Look closer: only the right brow has gold foil tucked behind its garnets—so by firelight, one eye glowed while the other stayed dark."
       highlights:
         - phrase: "one eye glowed"
-          note: "In Norse and Anglo-Saxon myth, Woden (Odin) sacrificed one eye for wisdom. In a flickering mead-hall, the wearer of this helmet literally became the one-eyed god."
+          note: "Archaeologists Neil Price and Paul Mortimer (2014) proposed that this asymmetry was deliberate—evoking the one-eyed Germanic god Woden (Odin in later Norse myth) when seen by firelight."
 
     - id: "flying-dragon"
       label: "Mask · The Hidden Dragon in the Face"
@@ -44,31 +44,32 @@ close_read:
           note: "It is a visual riddle built for a warrior aristocracy: what looks like a stern human face from ten paces dissolves into predator animals at sword’s reach."
 
     - id: "beowulf-echo"
-      label: "Crest · ‘Guarded by Boar-Shapes’"
+      label: "Crest · ‘Wound with Wires’"
       camera: { x: 0.5, y: 0.25, scale: 2.2 }
-      text: "‘Around the helmet’s crown, a wealth-wrought band kept watch above, wound with wires, that no battle-hardened blade might sharply wound him when the shield-bearer went out against his foes.’"
+      text: "‘O’er the roof of the helmet high, a ridge, wound with wires, kept ward o’er the head, lest the relict-of-files might pierce invade, sharp in the strife…’"
       highlights:
-        - phrase: "kept watch above"
-          note: "Buried inside a 90-foot oak ship dragged half a mile uphill from the River Deben—almost certainly the grave of King Rædwald of East Anglia."
+        - phrase: "kept ward o’er the head"
+          note: "Buried inside a 90-foot oak ship dragged half a mile uphill from the River Deben—widely thought by scholars to be the burial of King Rædwald of East Anglia (d. c. 624), though the occupant’s identity remains unconfirmed."
 
 unreliable_label:
   camera: { x: 0.5, y: 0.48, scale: 1.35 }
   official_text: "Iron and tinned-bronze helmet with face mask and cheek-pieces, excavated from Mound 1 at Sutton Hoo, Suffolk, in 1939. Donated to the British Museum by Edith Pretty."
   redactions:
     - match: "Iron and tinned-bronze helmet"
-      truth: "When excavators opened the collapsed ship chamber in August 1939, the helmet wasn’t a helmet at all—it was a heap of over 500 paper-thin, corroded iron fragments that took British Museum conservators until 1971 to reassemble like a three-dimensional jigsaw puzzle."
+      truth: "When excavators opened the collapsed ship chamber in August 1939, the helmet was a heap of over 500 paper-thin, corroded iron fragments—first pieced together by Herbert Maryon in 1945–46, then dismantled and reassembled in its current form by Nigel Williams in 1970–71."
     - match: "excavated from Mound 1 at Sutton Hoo, Suffolk, in 1939"
-      truth: "Dug up in frantic haste by self-taught Suffolk archaeologist Basil Brown just weeks before World War II broke out—then immediately packed into crates and hidden in an abandoned London Underground tunnel to survive the Blitz."
+      truth: "Mound 1 was first opened by self-taught Suffolk archaeologist Basil Brown and then excavated by Charles Phillips’s team in July–August 1939, weeks before World War II broke out—then packed into crates and stored in a disused London Underground station to survive the Blitz."
 
 echo:
   camera: { x: 0.5, y: 0.48, scale: 1.0 }
-  work_title: "Beowulf (lines 3156–3162)"
+  work_title: "Beowulf (lines 3156–3160; trans. Francis B. Gummere, 1910)"
   author: "Anonymous Old English Poet"
   year: "c. 8th–10th century"
   lines:
-    - "Then the people of the Geats built a mound on the headland,"
-    - "high and broad, seen far by sea-farers,"
-    - "and in the barrow they placed rings and jewels,"
-    - "all such adornments as brave men had taken from the hoard…"
-  commentary: "Only four Anglo-Saxon helmets have ever been found; this one survived because acidic Suffolk sand dissolved the wooden ship and skeleton while leaving iron corrosion crusts intact."
+    - "The folk of the Weders fashioned there"
+    - "on the headland a barrow broad and high,"
+    - "by ocean-farers far descried:"
+    - "in ten days’ time their toil had raised it,"
+    - "the battle-brave’s beacon."
+  commentary: "Only six major Anglo-Saxon helmets have ever been found; this one survived because acidic Suffolk sand dissolved the wooden ship and skeleton while leaving iron corrosion crusts intact."
   archival_footnote: "Days after excavation ended in August 1939, Britain declared war on Germany; the entire Sutton Hoo treasure was packed into crates and stored in the disused Aldwych station of the London Underground until 1945."

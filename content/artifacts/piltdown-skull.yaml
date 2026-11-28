@@ -28,12 +28,12 @@ close_read:
   translator: "Kenneth Oakley, Joseph Weiner & Wilfrid Le Gros Clark (1953)"
   beats:
     - id: "human-cranium"
-      label: "Cranium · A 600-Year-Old Human Skull"
+      label: "Cranium · Medieval Human Skull Fragments"
       camera: { x: 0.48, y: 0.3, scale: 2.35 }
-      text: "The skullcap fragments belonged to a modern human—roughly 600 years old—deliberately broken and soaked in potassium dichromate and iron sulfate so they looked like half-million-year-old Pleistocene fossils."
+      text: "The Piltdown I skullcap fragments belonged to a medieval human—radiocarbon dated to roughly 620 ± 100 years old (with Piltdown I and II drawing on at least two human skulls)—deliberately broken and soaked in potassium dichromate and iron sulfate to resemble Pleistocene fossils."
       highlights:
         - phrase: "soaked in potassium dichromate"
-          note: "British scientists eagerly embraced Piltdown because it had a huge ‘intelligent’ English brain paired with an ape jaw—flatly confirming Victorian biases while rival Neanderthal fossils were found in Germany and France."
+          note: "British scientists eagerly embraced Piltdown because it paired a large human braincase with an ape-like jaw—confirming prevailing early twentieth-century British expectations while rival Neanderthal fossils were found in Germany and France."
 
     - id: "filed-jaw"
       label: "Mandible · The Filed Orangutan Molars"
@@ -46,19 +46,19 @@ close_read:
     - id: "cricket-bat"
       label: "Associated Find · The Fossil ‘Cricket Bat’"
       camera: { x: 0.36, y: 0.54, scale: 2.3 }
-      text: "In 1914, amateur antiquarian Charles Dawson pulled an even bolder trophy from the same gravel pit: a sixteen-inch slab of fossil elephant thighbone whittled into the unmistakable shape of an English cricket bat."
+      text: "In 1914, solicitor and amateur antiquarian Charles Dawson pulled an even bolder find from the same gravel pit: a sixteen-inch slab of fossil elephant thighbone carved into a flat, tapered implement that commentators later nicknamed the ‘cricket bat.’"
       highlights:
-        - phrase: "English cricket bat"
-          note: "Even that obvious joke passed peer review in 1914—until 1953 testing proved the bone had been carved cleanly with a steel pocketknife, not a flint scraper."
+        - phrase: "cricket bat"
+          note: "Presented in 1914 as an early Paleolithic bone tool, it was accepted for decades—until 1953 testing proved the bone had been shaped with a modern steel knife, not a flint scraper."
 
 unreliable_label:
   camera: { x: 0.5, y: 0.5, scale: 1.35 }
   official_text: "Composite cranial and mandibular remains formerly designated Eoanthropus dawsoni (‘Piltdown Man’), recovered in East Sussex, 1912; exposed as a deliberate hoax by fluorine dating in 1953."
   redactions:
     - match: "exposed as a deliberate hoax by fluorine dating in 1953"
-      truth: "For forty years, the real bones were kept locked in a museum safe while visiting scholars were handed plaster casts—preventing anyone from spotting the steel file marks or smelling the chemical stain."
+      truth: "For decades, access to the original bones was tightly restricted at the museum while most visiting scholars had to study plaster casts—hiding the steel file marks and artificial chemical staining."
     - match: "recovered in East Sussex, 1912"
-      truth: "In 2016, a DNA and CT-scan forensic study by the Natural History Museum concluded that amateur lawyer Charles Dawson acted alone—having already faked at least thirty-eight other Sussex antiquities."
+      truth: "In 2016, a DNA and CT-scan forensic study by the Natural History Museum concluded that the evidence strongly points to a single forger—solicitor and amateur antiquarian Charles Dawson, who is suspected of fabricating dozens of other Sussex antiquities."
 
 echo:
   camera: { x: 0.5, y: 0.5, scale: 1.0 }

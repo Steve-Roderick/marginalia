@@ -7,8 +7,8 @@ bm_registration: "1986,1001.64"
 bm_number: "Tab. Vindol. II 291"
 title: "The Vindolanda Birthday Invitation"
 date_display: "c. AD 100"
-origin: "Vindolanda Fort, Northumberland (Hadrian’s Wall)"
-dimensions: "22.3 × 9.8 cm · Ink on alder wood"
+origin: "Vindolanda Fort, Northumberland (Stanegate frontier)"
+dimensions: "22.3 × 9.6 cm · Ink on alder wood"
 license: "CC BY-NC-SA 4.0"
 
 media:
@@ -20,7 +20,7 @@ media:
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "Four joined slivers of alder wood, 22.3 centimeters wide and thin as a postcard, recovered from a waterlogged ditch in northern England. Two distinct hands wrote on it in carbon ink."
+  prompt: "Four joined slivers of alder wood, 22.3 centimeters wide and thin as a postcard, recovered from waterlogged anaerobic deposits in northern England. Two distinct hands wrote on it in carbon ink."
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
 
 close_read:
@@ -33,9 +33,9 @@ close_read:
       text: "Claudia Severa to her Lepidina, greetings. On 11 September, sister, for the day of the celebration of my birthday, I give you a warm invitation to make sure that you come to us, to make the day more enjoyable for me by your arrival."
       highlights:
         - phrase: "11 September"
-          note: "Two thousand years ago, a woman at a windswept frontier fort in northern England put a date on the calendar and refused to celebrate alone."
+          note: "Two thousand years ago, a Roman officer’s wife in northern England wrote ahead to invite a close friend to her birthday celebration."
         - phrase: "sister"
-          note: "Not biological sisters—both were wives of Roman garrison commanders stationed a day’s ride apart along the Scottish frontier, leaning on each other for warmth."
+          note: "Not biological sisters—an affectionate term of address between two wives of Roman equestrian commanders stationed along Britain’s northern frontier."
 
     - id: "polite-regards"
       label: "Upper Right · Domestic Diplomacy"
@@ -43,7 +43,7 @@ close_read:
       text: "Give my greetings to your Cerialis. My Aelius and my little son send him their greetings."
       highlights:
         - phrase: "my little son"
-          note: "Roman military history is usually written in legions and spears; here a commander’s wife slips her toddler into the margins of an official garrison post."
+          note: "Roman military history is usually written in legions and campaigns; here an officer’s wife includes family greetings from her husband Aelius Brocchus and their young son."
 
     - id: "own-hand"
       label: "Lower Right · Claudia Severa’s Own Hand"
@@ -51,24 +51,24 @@ close_read:
       text: "I shall expect you, sister. Farewell, sister, my dearest soul, as I hope to prosper, and hail."
       highlights:
         - phrase: "my dearest soul"
-          note: "Here Claudia Severa takes the reed pen from her scribe and writes four crooked, urgent lines herself—the earliest known surviving handwriting in Latin by a woman."
+          note: "Here Claudia Severa takes the reed pen from her scribe and adds a personal closing in a less formal second hand—the earliest known surviving handwriting in Latin by a woman."
 
 unreliable_label:
   camera: { x: 0.5, y: 0.5, scale: 1.35 }
-  official_text: "Wood writing tablet; ink letter of invitation from Claudia Severa to Sulpicia Lepidina. Excavated from anaerobic ditch deposits at Vindolanda, Northumberland; acquired 1986."
+  official_text: "Wood writing tablet; ink letter of invitation from Claudia Severa to Sulpicia Lepidina. Excavated from anaerobic deposits at Vindolanda, Northumberland; acquired 1986."
   redactions:
-    - match: "Excavated from anaerobic ditch deposits"
-      truth: "Tossed onto a damp Roman bonfire when the garrison packed up to move—rescued from ash only because the northern English rain put the fire out and sealed the wood in wet peat and stable muck."
+    - match: "Excavated from anaerobic deposits"
+      truth: "Preserved in waterlogged, oxygen-free soil and organic refuse associated with the Period III fort (c. AD 97–105)—conditions that kept paper-thin wooden leaves from rotting for nineteen centuries."
     - match: "ink letter of invitation"
-      truth: "A postcard-thin strip of birch and alder carrying the oldest surviving voice of a woman’s own pen in the Latin language—asking her best friend not to miss her birthday party."
+      truth: "A postcard-thin strip of alder wood carrying the oldest surviving lines written by a woman’s own hand in the Latin language—inviting her friend to her birthday."
 
 echo:
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
-  work_title: "Fragment 147"
+  work_title: "Fragment 147 (trans. J. M. Edmonds, 1922)"
   author: "Sappho"
   year: "c. 600 BC"
   lines:
-    - "Someone, I tell you, in another time"
-    - "will remember us."
+    - "I tell you that even in time-to-come"
+    - "some one will remember us."
   commentary: "Stone monuments along the Roman frontier record emperors and legions; this thin strip of alder wood preserves the earliest known Latin written in a woman’s own hand."
-  archival_footnote: "The tablet survived only because rain extinguished a Roman garrison bonfire around AD 105 and sealed the wood in oxygen-free peat and bracken; once excavated, the carbon ink fades rapidly on exposure to air and must be recorded under infrared light."
+  archival_footnote: "The tablet survived in waterlogged, oxygen-free deposits at the Period III fort (c. AD 97–105), built decades before Hadrian’s Wall; once excavated, the carbon ink fades rapidly on exposure to air and must be recorded under infrared light."

@@ -8,7 +8,7 @@ bm_number: "P&E 1994,0408.33"
 title: "The Hoxne Pepper Pot"
 date_display: "Late 4th century AD"
 origin: "Hoxne, Suffolk (Roman Britain)"
-dimensions: "10.3 cm high · 101.6 g silver-gilt"
+dimensions: "10.3 cm high · 107.9 g silver-gilt"
 license: "CC BY-NC-SA 4.0"
 
 media:
@@ -20,7 +20,7 @@ media:
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "Hollow parcel-gilt silver, 10.3 centimeters tall and weighing 101.6 grams. Inside its four-footed base sits a rotating silver dial engineered to dispense ground black pepper imported from southern India."
+  prompt: "Hollow parcel-gilt silver, 10.3 centimeters tall and weighing 107.9 grams. Inside its four-footed base sits a rotating silver dial engineered to dispense ground black pepper imported from southern India."
   camera: { x: 0.5, y: 0.48, scale: 1.0 }
 
 close_read:
@@ -41,7 +41,7 @@ close_read:
       text: "Her right index finger points deliberately at a rolled parchment scroll cradled in her left hand—the classic Roman visual shorthand for a woman of wealth, literacy, and quiet authority."
       highlights:
         - phrase: "rolled parchment scroll"
-          note: "All that high-minded erudition is hollow on the inside: her torso was cast thin to hold roughly two ounces of dried black peppercorns shipped four thousand miles from Kerala, India."
+          note: "All that high-minded erudition is hollow on the inside: her thin-cast torso held ground black pepper imported thousands of miles from southern India."
 
     - id: "pepper-base"
       label: "Base · Sliding Sprinkler Plate"
@@ -49,26 +49,26 @@ close_read:
       text: "‘It is quite surprising that the use of pepper has come so much into fashion,’ grumbled Pliny the Elder, ‘seeing that in other substances it is sweetness or appearance that attracts us, whereas pepper has nothing in it that can plead as a recommendation—its only desirable quality is a certain pungency, and yet it is for this that we import it all the way from India!’"
       highlights:
         - phrase: "import it all the way from India"
-          note: "Flip her upside down and a rotating silver dial in her base switches between ‘closed’, ‘fine sprinkle’, and ‘pour’. At the soggy northern edge of Rome’s empire, shaking pepper over dinner was pure theater."
+          note: "Flip her upside down and a rotating silver dial in her base switches between ‘closed’, ‘fine sprinkle’, and ‘open for refilling’. At the northern edge of Rome’s empire, shaking Indian pepper over dinner was an unmistakable display of wealth."
 
 unreliable_label:
   camera: { x: 0.5, y: 0.46, scale: 1.45 }
   official_text: "Silver-gilt piperatorium (pepper pot) in the form of a female bust, part of the Hoxne Hoard. Buried in Suffolk during the early fifth century AD; discovered in 1992 and acquired by the British Museum, 1994."
   redactions:
     - match: "Buried in Suffolk during the early fifth century AD"
-      truth: "Hastily packed into an oak chest with 15,000 gold and silver coins as Roman legions abandoned Britain—buried by a wealthy family who planned to come back for their dinnerware and never did."
+      truth: "Carefully wrapped in cloth and packed in compartments inside an oak chest alongside over 15,000 gold and silver coins during the end of Roman rule in Britain—buried for reasons that remain unknown."
     - match: "discovered in 1992"
-      truth: "Found by a retired gardener borrowing a friend’s metal detector to look for a lost hammer in a plowed field—turning a frantic search for a £5 tool into the largest Roman treasure hoard ever found in Britain."
+      truth: "Found by retired gardener Eric Lawes while using his own metal detector to search a plowed field for a friend’s lost hammer—uncovering the largest hoard of late Roman gold and silver ever found in Britain."
 
 echo:
   camera: { x: 0.5, y: 0.48, scale: 1.0 }
-  work_title: "Epigrams (Book XIII, 5 — On Pepper)"
+  work_title: "Epigrams (Book XIII, 5 — On Pepper; trans. W. C. A. Ker, 1920)"
   author: "Martial"
   year: "c. AD 84"
   lines:
-    - "When your table groans with fattened birds"
-    - "and foreign spices from the farthest shore,"
-    - "we praise the host, and forget the ship"
-    - "that crossed two seas to dust a single plate."
-  commentary: "At the northern edge of late Roman Britain, a four-inch silver bust cast solely to sprinkle Kerala peppercorns over dinner survived intact inside an oak chest buried as imperial rule collapsed."
+    - "When there falls to your lot a wax-coloured beccafico,"
+    - "which shines with fat back,"
+    - "you will, if you are wise,"
+    - "add pepper to it."
+  commentary: "At the northern edge of late Roman Britain, a four-inch silver bust cast solely to sprinkle ground Indian pepper over dinner survived intact inside an oak chest buried as imperial rule ended."
   archival_footnote: "Eric Lawes, the retired gardener who located the Hoxne Hoard while searching for a lost hammer in November 1992, stopped digging immediately and called archaeologists—preserving the exact stratigraphy of 15,234 coins and 200 gold and silver objects."

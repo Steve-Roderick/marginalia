@@ -3,7 +3,7 @@ volume: 5
 volume_title: "Lost Machines & Dead Maps"
 volume_total: 4
 order: 4
-bm_registration: "ML600001"
+bm_registration: "Museo Larco Collection"
 bm_number: "Museo Larco, Lima"
 title: "The Inca Quipu"
 date_display: "c. AD 1400–1532"
@@ -30,10 +30,10 @@ close_read:
     - id: "primary-cord"
       label: "Top · The Primary Cord & Color Coding"
       camera: { x: 0.5, y: 0.24, scale: 2.3 }
-      text: "Every quipu hangs from a thick horizontal primary cord. Pendant strings loop off it in carefully grouped colors—white, brown, indigo, and barber-pole twists—categorizing maize, llamas, soldiers, or labor tribute."
+      text: "Every quipu hangs from a thick horizontal primary cord. Pendant strings loop off it in carefully grouped colors—solid shades and mottled twists—which Spanish chroniclers noted were used to classify commodities, livestock, and labor tribute."
       highlights:
         - phrase: "grouped colors"
-          note: "Even the twist direction of the yarn (S-spun vs. Z-spun) and whether a pendant loops over the front or back of the main cord carried binary administrative data."
+          note: "Scholars such as Gary Urton have proposed that the spin and ply direction of the yarn (S-spun vs. Z-spun) and the direction of pendant attachment knots functioned as a binary coding system, though this remains an active hypothesis."
 
     - id: "decimal-knots"
       label: "Pendant Cords · Base-10 Positional Knots"
@@ -49,16 +49,16 @@ close_read:
       text: "Spanish chroniclers watched Inca record-keepers (‘quipucamayocs’) run their fingers down non-numeric cords and recite royal genealogies, census verdicts, and legal testimony—a secondary code still only partially reconstructed."
       highlights:
         - phrase: "recite royal genealogies"
-          note: "In 1583, the Third Council of Lima declared quipus ‘books of the devil’ and ordered Catholic priests to burn them—destroying almost the entire state archive of the largest empire in the pre-Columbian Americas."
+          note: "In 1583, the Third Council of Lima condemned khipus associated with indigenous religious practices as instruments of idolatry and ordered them destroyed—though administrative khipus continued to be used in colonial courts and churches for decades."
 
 unreliable_label:
   camera: { x: 0.5, y: 0.5, scale: 1.35 }
   official_text: "Inca quipu (knotted-string recording device) of spun cotton and camelid fiber, Late Horizon (c. AD 1400–1532), Peru."
   redactions:
     - match: "knotted-string recording device"
-      truth: "A portable three-dimensional database that ran an empire of twelve million people without wheels, iron, or an alphabet—and could be rolled into a courier’s pouch and run across mountain suspension bridges."
+      truth: "A portable three-dimensional accounting system that helped administer an empire of millions across the Andes without wheels, iron, or an alphabet—light enough to roll into a courier’s pouch."
     - match: "Late Horizon (c. AD 1400–1532)"
-      truth: "Fewer than 1,000 Inca quipus survive worldwide today, largely because Spanish colonial officials burned tens of thousands of them in 1583 after realizing Indigenous clerks were using them to dispute colonial tax bills."
+      truth: "Roughly 1,400 khipus survive in museums and collections worldwide today; while the 1583 Third Council of Lima ordered religious khipus burned as idolatry, colonial administrative use persisted before the tradition gradually died out."
 
 echo:
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
@@ -68,5 +68,5 @@ echo:
   lines:
     - "It launch’d forth filament, filament, filament, out of itself,"
     - "Ever unreeling them, ever tirelessly speeding them."
-  commentary: "European conquerors assumed a civilization without ink had no records—until modern researchers proved that knotted cotton encoded decimal totals, checksums, and binary twist flags."
-  archival_footnote: "In 2017, Harvard undergraduate Manny Medrano matched six surviving 17th-century quipus from Santa Valley, Peru, to a 1670 Spanish colonial census—proving that cord colors corresponded directly to individual taxpayers’ first names."
+  commentary: "European conquerors assumed a civilization without ink had no records—until modern researchers confirmed that knotted cotton encoded decimal totals and checksums, and began investigating non-numeric color and twist codes."
+  archival_footnote: "In 2017–2018, Harvard researchers Manny Medrano and Gary Urton matched six surviving 17th-century khipus from the Santa Valley, Peru, to a 1670 Spanish colonial census—finding strong correlations suggesting that cord color combinations and attachment styles encoded taxpayers’ first names and social groups."

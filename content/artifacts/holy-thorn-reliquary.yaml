@@ -8,7 +8,7 @@ bm_number: "Waddesdon Bequest 67"
 title: "The Holy Thorn Reliquary"
 date_display: "c. 1390s"
 origin: "Paris, France → Vienna → London"
-dimensions: "30.5 × 15.0 cm · Gold, enamel, rubies, sapphires & pearls"
+dimensions: "30.5 × 14.2 × 6.8 cm · Gold, enamel, rubies, sapphires & pearls"
 license: "CC BY-NC-SA 4.0"
 
 media:
@@ -20,17 +20,17 @@ media:
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "Thirty centimeters of solid gold, white enamel, fourteen rubies, and two sapphires commissioned in Paris around 1390 to house a single thorn. In 1860, a Viennese restorer secretly swapped the entire reliquary for a counterfeit and pawned the real one."
+  prompt: "Thirty centimeters of solid gold, white enamel, fourteen rubies, and two sapphires commissioned in Paris around 1390 to house a single thorn. In 1860, a Viennese restorer secretly swapped the entire reliquary for a counterfeit and sold the real one."
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
 
 close_read:
-  source_language: "French Royal Inventory (1401) & Viennese Police Record (1872)"
+  source_language: "French Royal Inventory (1401) & Waddesdon Archive"
   translator: "John Cherry / British Museum Waddesdon Archive"
   beats:
     - id: "central-thorn"
       label: "Center · The Rock-Crystal Window"
       camera: { x: 0.5, y: 0.46, scale: 2.45 }
-      text: "Behind a clear lens of rock crystal sits a single botanical thorn mounted on a tiny sapphire, framed by enameled figures of Christ, the Virgin Mary, and St. John—commissioned by Jean, Duc de Berry, the wealthiest art collector in medieval France."
+      text: "Behind a clear lens of rock crystal sits a single botanical thorn mounted on a tiny sapphire, framed by enameled figures of Christ, the Virgin Mary, and St. John—commissioned by Jean, Duc de Berry, one of the foremost art patrons of late-medieval France."
       highlights:
         - phrase: "single botanical thorn"
           note: "Louis IX had bought the Crown of Thorns from the bankrupt Latin Emperor of Constantinople in 1239 for 135,000 livres—more than half the annual revenue of the French kingdom."
@@ -38,7 +38,7 @@ close_read:
     - id: "dead-rising"
       label: "Base · The Dead Climbing Out of Graves"
       camera: { x: 0.5, y: 0.76, scale: 2.5 }
-      text: "Below the jewel-encrusted citadel, tiny enameled skeletons push open green-enameled coffin lids on Judgment Day while angels blow golden trumpets above the Duc de Berry’s coat of arms."
+      text: "Below the jewel-encrusted citadel, tiny white-enameled naked figures push open green-enameled coffin lids on Judgment Day while angels blow golden trumpets above the Duc de Berry’s coat of arms."
       highlights:
         - phrase: "push open green-enameled coffin lids"
           note: "The reliquary is one of the finest surviving examples of ronde-bosse enameling—fusing opaque glass directly onto three-dimensional gold figures."
@@ -46,19 +46,19 @@ close_read:
     - id: "weininger-heist"
       label: "Crown · Salomon Weininger’s 1860 Switch"
       camera: { x: 0.5, y: 0.22, scale: 2.35 }
-      text: "When the Habsburg Imperial Treasury in Vienna sent the reliquary out for minor repairs in 1860, art dealer Salomon Weininger hired master goldsmiths to fabricate an exact replica, returned the fake to the Emperor’s vault, and sold the original to Baron Anselm von Rothschild."
+      text: "When the Habsburg Imperial Treasury in Vienna sent the reliquary out for minor repairs in 1860, art dealer Salomon Weininger hired master goldsmiths to fabricate an exact replica, returned the fake to the Emperor’s vault, and sold the original—which Baron Anselm von Rothschild acquired around 1872."
       highlights:
         - phrase: "returned the fake to the Emperor’s vault"
-          note: "The Habsburg court did not realize their prized medieval treasure was a brand-new counterfeit for twelve years—until Rothschild’s own heir compared photographs and exposed the switch."
+          note: "The swap went undetected for over sixty years: Vienna displayed Weininger’s fake as the original while the British Museum initially cataloged the London piece as 16th-century Spanish, until art historian Joseph Destrée exposed the switch in the 1920s (confirmed side-by-side in 1959)."
 
 unreliable_label:
   camera: { x: 0.5, y: 0.5, scale: 1.35 }
   official_text: "Gold and ronde-bosse enamel reliquary of the Holy Thorn (WB.67), set with rubies, sapphires, and pearls, Paris c. 1390–97. Bequeathed to the British Museum by Baron Ferdinand Rothschild in 1898."
   redactions:
     - match: "Bequeathed to the British Museum by Baron Ferdinand Rothschild in 1898"
-      truth: "Baron Anselm von Rothschild bought it unknowingly from the man who stole it from the Austrian Emperor; when the heist came out in 1872, the Habsburgs chose quiet embarrassment over a public scandal and let the Rothschilds keep the real one."
+      truth: "Baron Anselm von Rothschild acquired it unknowingly on the art market around 1872; by the time scholars proved in the 1920s–1959 that London held the genuine medieval reliquary, the Waddesdon Bequest had already bound it permanently to the British Museum."
     - match: "reliquary of the Holy Thorn"
-      truth: "Salomon Weininger was sentenced to five years in prison in 1876 and died behind bars—while his counterfeit remained on display in Vienna’s Geistliche Schatzkammer for decades before being quietly moved to storage."
+      truth: "Salomon Weininger was sentenced to five years in prison in 1876 for other Habsburg art forgeries and died behind bars—while his counterfeit Holy Thorn Reliquary remained on display in Vienna’s Geistliche Schatzkammer for decades."
 
 echo:
   camera: { x: 0.5, y: 0.5, scale: 1.0 }

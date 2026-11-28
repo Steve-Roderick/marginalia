@@ -28,20 +28,20 @@ close_read:
   translator: "Antikythera Mechanism Research Project (2006–2016)"
   beats:
     - id: "main-gear"
-      label: "Fragment A · The 223-Tooth Gearwheel"
+      label: "Fragment A · The Solar & Saros Gearwheels"
       camera: { x: 0.48, y: 0.52, scale: 2.35 }
-      text: "Its largest surviving wheel carries exactly 223 triangular teeth—the exact number of lunar months in the Babylonian Saros eclipse cycle (18 years, 11 days, 8 hours), allowing the operator to turn a hand crank and predict future solar and lunar eclipses."
+      text: "Behind the prominent four-spoked main drive wheel (reconstructed with 224 teeth for the solar year) sits a large 223-tooth gearwheel—matching the exact number of lunar months in the Babylonian Saros eclipse cycle (18 years, 11 days, 8 hours), allowing the operator to turn a hand crank and predict future solar and lunar eclipses."
       highlights:
-        - phrase: "223 triangular teeth"
+        - phrase: "223-tooth gearwheel"
           note: "No comparable precision gear-train is known in Europe until medieval astronomical cathedral clocks appeared more than 1,400 years later."
 
     - id: "pin-and-slot"
       label: "Inner Train · Epicyclic Pin-and-Slot Drive"
       camera: { x: 0.62, y: 0.44, scale: 2.6 }
-      text: "A tiny pin riding inside an off-center slot sped up and slowed down the lunar pointer automatically—mechanically modeling the Moon’s variable elliptical speed around the Earth according to Hipparchus’s lunar theory."
+      text: "A tiny pin riding inside an off-center slot sped up and slowed down the lunar pointer automatically—mechanically modeling the Moon’s variable orbital speed (its first anomaly) according to Hipparchus’s epicyclic lunar theory."
       highlights:
-        - phrase: "variable elliptical speed"
-          note: "Whoever built it did not merely track average cycles; they encoded non-uniform orbital math into brass teeth less than two millimeters wide."
+        - phrase: "variable orbital speed"
+          note: "Whoever built it did not merely track average cycles; they encoded non-uniform orbital math into bronze teeth less than two millimeters wide."
 
     - id: "olympic-dial"
       label: "Back Plate · The Four-Year Games Dial"
@@ -53,12 +53,12 @@ close_read:
 
 unreliable_label:
   camera: { x: 0.5, y: 0.5, scale: 1.35 }
-  official_text: "Fragmentary bronze geared astronomical calculator (NAMA X 15087), recovered from the Antikythera shipwreck off Crete in 1901; Hellenistic period, late 2nd century BC."
+  official_text: "Fragmentary bronze geared astronomical calculator (NAMA X 15087), recovered from the Antikythera shipwreck between the Peloponnese and Crete (1900–1901); Hellenistic period, late 2nd century BC."
   redactions:
-    - match: "recovered from the Antikythera shipwreck off Crete in 1901"
-      truth: "Ignored for eight months in a museum courtyard pile of wet bronze statue limbs until archaeologist Valerios Stais noticed a tiny gearwheel poking out of a split lump of calcified rock in May 1902."
+    - match: "recovered from the Antikythera shipwreck between the Peloponnese and Crete (1900–1901)"
+      truth: "Ignored for months in a museum courtyard pile of wet bronze statue limbs until archaeologist Valerios Stais noticed a tiny gearwheel poking out of a split lump of calcified rock in May 1902."
     - match: "geared astronomical calculator"
-      truth: "For decades, senior classicists insisted the gears must have fallen off a later medieval ship—refusing to believe ancient Greeks built differential-grade mechanical computers."
+      truth: "For decades, many classicists doubted its antiquity or suggested it had fallen from a later ship—reluctant to believe ancient Greeks built precision epicyclic astronomical calculators."
 
 echo:
   camera: { x: 0.5, y: 0.5, scale: 1.0 }

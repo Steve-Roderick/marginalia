@@ -20,7 +20,7 @@ media:
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "Four metric tons of dense flow basalt, 2.42 meters tall, once set waist-deep inside a stone house on the volcanic rim of Orongo. In November 1868, Royal Navy sailors floated it out to HMS Topaze on a timber raft."
+  prompt: "Four metric tons of dense flow basalt, 2.42 meters tall, once set deep in the earth inside a stone house on the volcanic rim of Orongo. In November 1868, Royal Navy sailors floated it out to HMS Topaze on a timber raft."
   camera: { x: 0.5, y: 0.45, scale: 1.0 }
 
 close_read:
@@ -33,30 +33,30 @@ close_read:
       text: "Unlike almost all the other nine hundred moai carved from soft yellow volcanic tuff, Hoa Hakananai’a was cut from dense, steel-hard basalt—originally painted in stark red and white mineral pigments."
       highlights:
         - phrase: "painted in stark red and white"
-          note: "Seawater washed the paint away when British sailors floated him out on a raft to HMS Topaze in November 1868, leaving only sober museum grey."
+          note: "Much of the white and red pigment was washed away during its sea transport and voyage to England, though early photographs still showed faint traces of it."
 
     - id: "sacred-house"
-      label: "Torso · Once Buried Waist-Deep at Orongo"
+      label: "Torso · Once Buried Deep at Orongo"
       camera: { x: 0.5, y: 0.64, scale: 2.2 }
-      text: "He did not stand on an open coastal platform. He stood buried up to his shoulders inside a dark stone house atop the volcanic rim of Orongo, watching over the island’s annual Birdman ceremony."
+      text: "He did not stand on an open coastal platform. Contemporary accounts describe him buried roughly half his height—waist- to shoulder-deep—inside a dark stone house atop the volcanic rim of Orongo, overlooking the island’s annual Birdman ceremony."
       highlights:
         - phrase: "Birdman ceremony"
           note: "Centuries after his first carving, islanders re-carved his back with paddles, frigate birds, and sacred eggs—adapting an old ancestor to a new religion."
 
     - id: "name-meaning"
-      label: "The Name · ‘Lost or Stolen Friend’"
+      label: "The Name · ‘Hidden or Stolen Friend’"
       camera: { x: 0.5, y: 0.42, scale: 1.85 }
-      text: "‘The natives gave us the name of the statue as Hoa-haka-nana-ia,’ noted ship’s surgeon John Linton Palmer in 1868—a Rapa Nui phrase translated ever since as ‘the hidden or stolen friend.’"
+      text: "‘The natives gave us the name of the statue as Hoa-haka-nana-ia,’ noted ship’s surgeon John Linton Palmer in 1868—a Rapa Nui phrase whose exact translation is debated, most often rendered ‘hidden or stolen friend’ (or ‘breaking wave’)."
       highlights:
         - phrase: "hidden or stolen friend"
-          note: "His name already carried the wound of removal before the ship even weighed anchor for England."
+          note: "Linguists note the name may refer to the statue’s semi-buried concealment inside the stone house at Orongo, though it has also been interpreted in relation to its removal."
 
 unreliable_label:
   camera: { x: 0.5, y: 0.46, scale: 1.3 }
   official_text: "Basalt ancestor figure (moai) from Orongo, Rapa Nui (Easter Island). Collected by Commodore Richard Powell of HMS Topaze in 1868 and presented to Queen Victoria, who donated it to the British Museum in 1869."
   redactions:
     - match: "Collected by Commodore Richard Powell of HMS Topaze in 1868"
-      truth: "Levered out of a sacred ceremonial stone house by five hundred sailors and islanders while Rapa Nui’s population was reeling from Peruvian slave raids and smallpox—without any formal treaty or consent."
+      truth: "Excavated from its ceremonial stone house and hauled down Rano Kau on a timber sledge by crew from HMS Topaze with local islanders while Rapa Nui’s population was reeling from Peruvian slave raids and smallpox—without any formal treaty."
     - match: "presented to Queen Victoria, who donated it to the British Museum"
       truth: "In 2018, Rapa Nui elders traveled to London and wept before him, asking for their ancestor’s return—offering to carve an exact replica in his place."
 

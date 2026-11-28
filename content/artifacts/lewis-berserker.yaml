@@ -3,62 +3,62 @@ volume: 2
 volume_title: "Stolen Gods & Borrowed Empires"
 volume_total: 4
 order: 2
-bm_registration: "1831,1101.78"
-bm_number: "M&ME 1831,11-1.78"
-title: "The Lewis Berserker"
+bm_registration: "1831,1101.115–125"
+bm_number: "M&ME 1831,11-1.115–125"
+title: "The Lewis Warders"
 date_display: "c. AD 1150–1200"
-origin: "Trondheim, Norway → Isle of Lewis, Scotland"
-dimensions: "10.2 cm high · Walrus ivory"
+origin: "Probably Norway (often attributed to Trondheim) → Isle of Lewis, Scotland"
+dimensions: "c. 8.2–10.2 cm high · Walrus ivory"
 license: "CC BY-NC-SA 4.0"
 
 media:
   src: "/artifacts/lewis-berserker.webp"
   width: 1092
   height: 1280
-  alt: "Carved walrus-ivory chess warder wearing a conical helmet, biting the top rim of his kite shield with wide staring eyes."
+  alt: "Row of carved walrus-ivory Lewis chess warders wearing conical helmets and holding kite shields, with a bearded, wide-eyed warrior in sharp focus at center."
   photo_credit: "Photograph by Rob Roy (Wikimedia Commons, CC BY 2.0)."
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "Carved from Arctic walrus ivory, 10.2 centimeters tall, showing a helmeted Norse warrior biting the top rim of his kite shield. Ninety-three pieces from four incomplete sets turned up in a Scottish sandbank in 1831."
+  prompt: "Carved from Arctic walrus ivory, roughly eight to ten centimeters tall, depicting helmeted Norse foot-soldiers (warders) with kite shields and swords. Ninety-three objects—78 chessmen from four incomplete sets, 14 tablemen, and a belt buckle—turned up on the Isle of Lewis in 1831."
   camera: { x: 0.5, y: 0.48, scale: 1.0 }
 
 close_read:
   source_language: "Old Norse Saga Tradition (Ynglinga Saga) & Carved Ivory"
-  translator: "Samuel Laing / British Museum Curatorial Notes"
+  translator: "Samuel Laing (1844) / British Museum Curatorial Notes"
   beats:
     - id: "shield-bite"
-      label: "Face · Teeth on the Shield Rim"
+      label: "Face · The Berserker Tradition"
       camera: { x: 0.5, y: 0.34, scale: 2.5 }
-      text: "‘Odin’s men rushed forwards without armor, were as mad as dogs or wolves, bit their shields, and were strong as bears or wild bulls.’"
+      text: "Four of the Lewis warders are depicted biting the rims of their shields—recalling Snorri Sturluson’s account in Ynglinga Saga: ‘[Odin’s] men rushed forwards without armour, were as mad as dogs or wolves, bit their shields, and were strong as bears or wild bulls.’"
       highlights:
         - phrase: "bit their shields"
-          note: "Carved into four inches of Arctic walrus tusk: the Norse berserker battle-trance turned into a tabletop rook."
+          note: "Carved into three to four inches of Arctic walrus tusk: the Norse berserker motif scaled down into a medieval tabletop rook."
 
     - id: "wide-eyes"
       label: "Helmet · Conical Cap & Staring Brow"
       camera: { x: 0.5, y: 0.2, scale: 2.65 }
-      text: "Every figure in the Lewis hoard shares the same bug-eyed, slightly anxious stare—kings clutching swords across their knees, queens resting their chins in their palms as if bracing for a bad move."
+      text: "Every figure in the Lewis hoard shares the same wide-eyed, rigid stare—kings clutching swords across their knees, queens resting their chins in their palms, and bearded warders standing at attention behind conical helmets."
       highlights:
-        - phrase: "slightly anxious stare"
-          note: "Art historians still debate whether the Trondheim workshop carved solemn awe or quiet comic dread into its luxury chessmen."
+        - phrase: "wide-eyed, rigid stare"
+          note: "Art historians still debate whether the Scandinavian carvers intended solemn gravity or understated humor in their luxury chessmen."
 
     - id: "ivory-coat"
       label: "Lower Body · Long Tunic & Kite Shield"
       camera: { x: 0.5, y: 0.68, scale: 2.3 }
-      text: "Originally stained bright red on one side of the board and left cream-white on the other—built from Greenland walrus ivory shipped across the North Atlantic to a Norwegian carving guild."
+      text: "Carved primarily from North Atlantic walrus ivory—most likely in Norway (often attributed to Trondheim, though Iceland has also been proposed)—early nineteenth-century reports noted traces of reddish staining on some pieces to distinguish opposing sides."
       highlights:
-        - phrase: "stained bright red"
-          note: "Microscopic pigment traces show the Viking chessmen weren’t pale ghosts at all: half the army marched across the board in crimson."
+        - phrase: "reddish staining"
+          note: "Antiquary Frederic Madden recorded faint red stain on several pieces in 1832, though modern scientific examination has not confirmed widespread bright crimson pigment across the surviving ivory."
 
 unreliable_label:
   camera: { x: 0.5, y: 0.48, scale: 1.4 }
-  official_text: "Chess-piece (warder/rook); walrus ivory; carved standing warrior with conical helmet, shield, and sword. Found at Uig, Isle of Lewis, 1831; purchased by the British Museum."
+  official_text: "Chess-pieces (warders/rooks); walrus ivory; carved standing warriors with conical helmets, shields, and swords. Found at Uig, Isle of Lewis, 1831; purchased by the British Museum."
   redactions:
     - match: "Found at Uig, Isle of Lewis, 1831"
-      truth: "Uncovered in a sandbank after a Hebridean storm—93 pieces from four incomplete sets, likely stashed by a medieval Norwegian merchant who never came back to collect his inventory."
+      truth: "Uncovered in a sandbank on the Isle of Lewis—93 objects including 78 chessmen from four incomplete sets, widely thought to have been stashed by a medieval merchant who never returned for them."
     - match: "purchased by the British Museum"
-      truth: "Bought in Edinburgh for £84 (splitting the hoard between London and Scotland)—leaving one solitary warder missing until 2019, when a family discovered it sitting in a kitchen drawer and sold it for £735,000."
+      truth: "82 pieces were bought by the British Museum for £84 (with 11 going to Edinburgh)—leaving five chessmen unaccounted for until 2019, when a warder kept in a family drawer since 1964 resurfaced and sold for £735,000."
 
 echo:
   camera: { x: 0.5, y: 0.48, scale: 1.0 }
@@ -70,5 +70,5 @@ echo:
     - "you yourself will also die;"
     - "one thing I know that never dies:"
     - "the judgment on each dead man."
-  commentary: "Carved in twelfth-century Norway from Greenland walrus tusk, the berserker’s battle-trance was scaled down into a luxury tabletop rook."
-  archival_footnote: "Five pieces from the original 1831 hoard remained unaccounted for until 2019, when an Edinburgh family brought a warder kept in a kitchen drawer since 1964 to Sotheby’s—where it sold for £735,000."
+  commentary: "Carved in twelfth-century Scandinavia from Arctic walrus tusk, the Norse warrior and berserker tradition was scaled down into luxury tabletop rooks."
+  archival_footnote: "Five chessmen from the original 1831 hoard remained unaccounted for until 2019, when an Edinburgh family brought a warder kept in a drawer since 1964 to Sotheby’s—where it sold for £735,000."

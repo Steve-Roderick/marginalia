@@ -3,12 +3,12 @@ volume: 6
 volume_title: "Fakes, Hoaxes & Stolen Relics"
 volume_total: 4
 order: 4
-bm_registration: "MHNT.ZOO.2010.0.1"
+bm_registration: "MHNT.ZOO.2012.0.275"
 bm_number: "Muséum de Toulouse"
 title: "The Jenny Haniver"
-date_display: "16th–19th century tradition"
-origin: "Antwerp / Atlantic Ports (Dried Skate Carcass)"
-dimensions: "c. 35 × 22 cm · Desiccated & varnished Rajidae"
+date_display: "18th century (16th–19th century tradition)"
+origin: "Antwerp / Atlantic Ports (Dried Guitarfish Carcass)"
+dimensions: "Desiccated & varnished Rhinobatidae (guitarfish)"
 license: "CC BY-NC-SA 4.0"
 
 media:
@@ -49,14 +49,14 @@ close_read:
       text: "Despite Gessner’s 1558 debunking, Jenny Hanivers kept turning up for another three centuries in aristocratic cabinets of curiosity, Mexican curio shops, and traveling fairs—rebranded as basilisks, mermen, and miniature angels."
       highlights:
         - phrase: "rebranded as basilisks, mermen, and miniature angels"
-          note: "In 1974, a dried ray carcass photographed in Puerto Rico briefly triggered a local newspaper panic as a captured ‘Garadiavolo’ sea-demon before marine biologists identified it in minutes."
+          note: "In the 1970s, Puerto Rican teacher Alfredo García Garamendi published photographs of a supposed sea-creature he named the ‘Garadiávolo’ (1974), which skeptics later identified as a dried ray Jenny Haniver."
 
 unreliable_label:
   camera: { x: 0.5, y: 0.5, scale: 1.35 }
-  official_text: "Desiccated and artificially modified specimen of Rajidae (skate/ray), traditionally termed a ‘Jenny Haniver’, preserved in the historical natural-history collection, Muséum de Toulouse."
+  official_text: "Desiccated and artificially modified specimen of Rhinobatidae (guitarfish), traditionally termed a ‘Jenny Haniver’, preserved in the historical natural-history collection, Muséum de Toulouse."
   redactions:
-    - match: "artificially modified specimen of Rajidae"
-      truth: "A four-hundred-year-old sailor’s hustle: take a fish nobody wanted to eat, cut its fins while wet, dry it on a ship’s rigging, and sell it to a rich landlubber as a dead basilisk."
+    - match: "artificially modified specimen of Rhinobatidae"
+      truth: "A four-hundred-year-old maritime hoax: sailors and apothecaries trimmed, pegged, dried, and varnished ray or guitarfish carcasses to sell to collectors as basilisks or sea-dragons."
     - match: "historical natural-history collection"
       truth: "Museums now preserve Jenny Hanivers right alongside real zoological specimens—not as biology, but as physical evidence of how easily a pocketknife and varnish can manufacture a myth."
 
@@ -66,7 +66,7 @@ echo:
   author: "Alfred, Lord Tennyson"
   year: "1830"
   lines:
-    - "Below the thunders of the upper deep,"
+    - "Below the thunders of the upper deep;"
     - "Far, far beneath in the abysmal sea,"
     - "His ancient, dreamless, uninvaded sleep"
     - "The Kraken sleepeth…"

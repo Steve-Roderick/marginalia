@@ -6,7 +6,7 @@ order: 3
 bm_registration: "1880,0617.1941"
 bm_number: "BM 90920"
 title: "The Cyrus Cylinder"
-date_display: "539 BC"
+date_display: "539–538 BC"
 origin: "Babylon, Iraq"
 dimensions: "22.5 × 10.0 cm · Baked clay"
 license: "CC BY-NC-SA 4.0"
@@ -20,7 +20,7 @@ media:
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "A hollow baked-clay barrel, 22.5 centimeters long, covered in forty-five lines of Babylonian cuneiform. It was never meant to be read in public: builders mortared it inside Babylon’s city wall in 539 BC."
+  prompt: "A hollow baked-clay barrel, 22.5 centimeters long, covered in forty-five lines of Babylonian cuneiform. It was buried as a royal foundation deposit in Babylon (539–538 BC) and excavated in the ruins of the Esagila temple precinct."
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
 
 close_read:
@@ -56,9 +56,9 @@ unreliable_label:
   official_text: "Baked clay barrel cylinder inscribed in Babylonian cuneiform with a foundation inscription of Cyrus II of Persia. Excavated at Babylon by Hormuzd Rassam, 1879."
   redactions:
     - match: "foundation inscription of Cyrus II of Persia"
-      truth: "Buried inside Babylon’s city wall as a time-capsule press release addressed to future kings and gods—rebranded in the 1970s as ‘the world’s first charter of human rights,’ a phrase that appears nowhere in the clay."
+      truth: "Buried as a royal foundation deposit addressed to future kings and gods—rebranded in the 1970s as ‘the world’s first charter of human rights,’ a phrase that appears nowhere in the clay."
     - match: "Excavated at Babylon by Hormuzd Rassam, 1879"
-      truth: "Unearthed by an Assyrian-born archaeologist whose name was often sidelined in Victorian London while British newspapers celebrated the find as proof of the Old Testament."
+      truth: "Unearthed in the Esagila temple precinct by an Assyrian-born archaeologist whose name was often sidelined in Victorian London while British newspapers celebrated the find as proof of the Old Testament."
 
 echo:
   camera: { x: 0.5, y: 0.5, scale: 1.0 }
@@ -67,9 +67,9 @@ echo:
   year: "c. 1885"
   lines:
     - "Fame is a fickle food"
-    - "Upon a shifting plate"
+    - "Upon a shifting plate,"
     - "Whose table once a"
-    - "Guest but not"
-    - "The second time is set."
+    - "Guest, but not"
+    - "The second time, is set."
   commentary: "Written in a conventional Mesopotamian foundation-deposit genre to legitimize a Persian regime change, the cylinder was later reinterpreted in the twentieth century as a universal charter."
-  archival_footnote: "In 2010, British Museum curators identified two tiny cuneiform fragments in Yale University’s Babylonian Collection that came from the same text—confirming the decree was copied onto flat clay tablets for wider circulation alongside the buried barrel."
+  archival_footnote: "In 2010, scholars Wilfred Lambert and Irving Finkel identified two flat clay tablet fragments in the British Museum’s own collection (acquired in 1881) carrying the same text—confirming the decree was also copied onto flat tablets alongside the buried barrel (a missing piece of the cylinder itself had earlier been identified in Yale’s Babylonian Collection in 1970)."

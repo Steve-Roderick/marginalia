@@ -20,49 +20,49 @@ media:
   object_credit: "Object data © The Trustees of the British Museum (CC BY-NC-SA 4.0)."
 
 blind_look:
-  prompt: "Fired clay, 11.6 by 5.0 centimeters, inscribed on both faces and one edge in dense Old Babylonian cuneiform. It survived nearly four millennia because a house fire baked the recipient’s complaint archive solid."
+  prompt: "Baked clay, 11.6 by 5.0 centimeters, inscribed on both faces and two edges in dense Old Babylonian cuneiform. It survived nearly four millennia buried in the ruins of the recipient’s house at Ur."
   camera: { x: 0.5, y: 0.46, scale: 1.0 }
 
 close_read:
   source_language: "Akkadian (Old Babylonian Cuneiform)"
-  translator: "A. Leo Oppenheim (1967)"
+  translator: "A. Leo Oppenheim (1967, abridged)"
   beats:
     - id: "opening-salutation"
       label: "Obverse · Lines 1–9"
       camera: { x: 0.5, y: 0.16, scale: 2.35 }
-      text: "Tell Ea-nasir: Nanni sends the following message. When you came, you said to me as follows: ‘I will give Gimil-Sin fine quality copper ingots.’ You left then, but you did not do what you promised me."
+      text: "Tell Ea-nasir: Nanni sends the following message. When you came, you said to me as follows: ‘I will give Gimil-Sin (when he comes) fine quality copper ingots.’ You left then, but you did not do what you promised me."
       highlights:
         - phrase: "fine quality copper ingots"
-          note: "Nanni opens with strict mercantile courtesy—quoting Ea-nasir’s own promise back to him word for word before the hammer falls."
+          note: "Nanni opens with formal mercantile courtesy—quoting Ea-nasir’s own promise back to him word for word before stating his grievance."
 
     - id: "sarcastic-pivot"
       label: "Obverse · Lines 10–19"
       camera: { x: 0.48, y: 0.41, scale: 2.8 }
-      text: "You put ingots which were not good before my messenger and said: ‘If you want to take them, take them; if you do not want to take them, go away!’ What do you take me for, that you treat somebody like me with such contempt?"
+      text: "You put ingots which were not good before my messenger (Sit-Sin) and said: ‘If you want to take them, take them; if you do not want to take them, go away!’ What do you take me for, that you treat somebody like me with such contempt?"
       highlights:
         - phrase: "take them, take them"
-          note: "Nanni mimics Ea-nasir’s dismissive shrug verbatim—the oldest surviving quote of bad customer service."
+          note: "Nanni quotes Ea-nasir’s dismissive ultimatum directly back at him—one of the oldest surviving customer complaints."
         - phrase: "somebody like me"
-          note: "Nanni drops formal trade etiquette and claims moral rank before mentioning a single weight of silver."
+          note: "Nanni drops formal trade etiquette and appeals to social standing before detailing the disputed silver."
 
     - id: "enemy-territory"
-      label: "Lower Obverse · Lines 20–27"
+      label: "Lower Obverse & Edge · Lines 20–27"
       camera: { x: 0.5, y: 0.7, scale: 2.65 }
-      text: "I have sent as messengers gentlemen like ourselves to collect the bag with my money, but you have treated me with contempt by sending them back to me empty-handed several times, and that through enemy territory."
+      text: "I have sent as messengers gentlemen like ourselves to collect the bag with my money (deposited with you), but you have treated me with contempt by sending them back to me empty-handed several times, and that through enemy territory."
       highlights:
         - phrase: "empty-handed several times"
-          note: "Look at the clay: the cuneiform lines crowd tighter down the tablet as Nanni’s anger outruns the space in his scribe’s hand."
+          note: "Near the bottom of the tablet, the cuneiform lines crowd tighter together and wrap onto the lower and left edges as the scribe fits the remaining text onto the clay."
         - phrase: "through enemy territory"
-          note: "Not merely a bad shipment: Nanni’s envoys had to cross disputed Babylonian borderlands only to be turned away."
+          note: "Not merely a bad shipment: Nanni’s envoys had to cross disputed borderlands only to be turned away."
 
 unreliable_label:
   camera: { x: 0.52, y: 0.46, scale: 1.55 }
   official_text: "Clay tablet; Old Babylonian letter from Nanni to Ea-nasir complaining about copper quality and delivery terms. Excavated at Ur by Sir Leonard Woolley; acquired from the excavation division, 1953. Dimensions: 11.6 × 5.0 × 2.6 cm."
   redactions:
     - match: "complaining about copper quality and delivery terms"
-      truth: "A blistering 42-line tirade calling Ea-nasir a cheat who insulted Nanni’s envoys and refused to return a bag of silver."
+      truth: "A 53-line complaint accusing Ea-nasir of delivering substandard copper, insulting Nanni’s messengers, and refusing to return a bag of silver."
     - match: "Excavated at Ur by Sir Leonard Woolley"
-      truth: "Found inside Ea-nasir’s own house at No. 1 Old Street, stacked beside other unresolved customer complaints—an archive of unanswered rage accidentally baked permanent when the house burned."
+      truth: "Found inside the ruins of Ea-nasir’s house at No. 1 Old Street alongside other unresolved customer complaints—preserved in the soil of ancient Ur for nearly four thousand years."
 
 echo:
   camera: { x: 0.5, y: 0.48, scale: 1.0 }
@@ -76,5 +76,5 @@ echo:
     - "Nothing beside remains. Round the decay"
     - "Of that colossal Wreck, boundless and bare"
     - "The lone and level sands stretch far away."
-  commentary: "Monumental inscriptions were commissioned to outlast empires; this tablet survived by accident in the ashes of a private copper merchant’s house."
-  archival_footnote: "Sir Leonard Woolley’s 1927 excavation of No. 1 Old Street, Ur, recovered multiple complaint tablets addressed to Ea-nasir in the same room—alongside a floor plan showing his house shrank over time as neighboring walls encroached on it."
+  commentary: "Monumental inscriptions were commissioned to outlast empires; this tablet survived buried in the ruins of a private copper merchant’s house."
+  archival_footnote: "Sir Leonard Woolley’s 1930–1931 excavation of No. 1 Old Street, Ur, recovered multiple complaint tablets addressed to Ea-nasir in the same house—alongside a floor plan showing the building shrank over time as neighboring walls encroached on it."
